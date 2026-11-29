@@ -1,8 +1,16 @@
 {
- "stand": "2026-11-28T19:56:54Z",
+ "stand": "2026-11-29T01:14:10Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "The Middle East war - Oil notches first weekly gain in November on supply fears",
+   "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears",
+   "d": "2026-11-28",
+   "q": "thestar.com.my",
+   "type": "energie",
+   "c": "as"
+  },
   {
    "t": "Straße von Hormus aktuell : Live - Karte , Schiffe , Ölpreis am 28 . 11 . 2026",
    "u": "https://www.nwzonline.de/politik/strasse-von-hormus-aktuell-live-karte-schiffe-oelpreis-am-28-11-2026-Z25QTFEN4RFCHM7NS5LPPJZW2A.html",
@@ -52,10 +60,26 @@
    "c": null
   },
   {
+   "t": "Gazprom and Turkey BOTAS Extend Gas Supply Deal for 3 Years",
+   "u": "https://www.kyivpost.com/post/91485",
+   "d": "2026-11-28",
+   "q": "kyivpost.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
    "t": "WHO Calls for End to US Oil Blockade With Cuba Child Cancer Survival Rate Plunging From 85 % to Just 65 %",
    "u": "https://www.ibtimes.co.uk/who-links-cuba-child-cancer-survival-fall-fuel-restrictions-1835349",
    "d": "2026-11-28",
    "q": "ibtimes.co.uk",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Nvidia - Affäre : Racks mit exportbeschränkten Blackwell - GPUs in Singapur",
+   "u": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html",
+   "d": "2026-11-28",
+   "q": "heise.de",
    "type": "politik",
    "c": "na"
   },
@@ -100,6 +124,14 @@
    "c": "as"
   },
   {
+   "t": "Ex - Chelsea - Boss kauft Russlands Öl - Imperium – und die US - Regierung kassiert mit",
+   "u": "https://www.berliner-zeitung.de:443/article/ex-chelsea-boss-kauft-russlands-oel-imperium-und-die-us-regierung-kassiert-mit-10645255",
+   "d": "2026-11-28",
+   "q": "berliner-zeitung.de:443",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Russland : Steigende Gaspreise gefährden Putins Pipeline - Projekt mit China",
    "u": "https://www.az-online.de/wirtschaft/russland-steigende-gaspreise-gefaehrden-putins-pipeline-projekt-mit-china-zr-94612739.html",
    "d": "2026-11-28",
@@ -132,12 +164,28 @@
    "c": null
   },
   {
+   "t": "Gujarat Refinery acquires 200 acres land for new projects",
+   "u": "https://timesofindia.indiatimes.com/city/vadodara/gujarat-refinery-acquires-200-acres-land-for-new-projects/articleshow/136232237.cms",
+   "d": "2026-11-28",
+   "q": "timesofindia.indiatimes.com",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "European wheat prices hit one - month high amid Black Sea shipping disruptions",
    "u": "https://sana.sy/en/economic/2362458/",
    "d": "2026-11-28",
    "q": "sana.sy",
    "type": "rohstoffe",
    "c": "eu"
+  },
+  {
+   "t": "Exportverbot : DR Kongo kämpft für höhere Kobaltpreise",
+   "u": "https://orf.at/stories/3449357/",
+   "d": "2026-11-28",
+   "q": "orf.at",
+   "type": "politik",
+   "c": "af"
   },
   {
    "t": "Iran war : US forces disable another ship that tried to breach blockade",
@@ -265,6 +313,22 @@
    "d": "2026-11-27",
    "q": "tribune.com.pk",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Stronger year ahead for Alberta energy industry : report | The Stettler Independent",
+   "u": "https://stettlerindependent.com/2026/11/27/stronger-year-ahead-for-albertas-energy-industry-report/",
+   "d": "2026-11-27",
+   "q": "stettlerindependent.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Stronger year ahead for energy industry : report",
+   "u": "https://reddeeradvocate.com/2026/11/27/stronger-year-ahead-for-energy-industry-report/",
+   "d": "2026-11-27",
+   "q": "reddeeradvocate.com",
+   "type": "energie",
    "c": null
   },
   {
@@ -1289,126 +1353,6 @@
    "d": "2026-11-24",
    "q": "tribune.com.pk",
    "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "RATES UNCHANGED : Bank Of Israel Holds Interest At 3 . 25 % As Inflation Drops To 1 . 1 %",
-   "u": "https://www.theyeshivaworld.com/news/israel-news/2627045/rates-unchanged-bank-of-israel-holds-interest-at-3-25-as-inflation-drops-to-1-1.html",
-   "d": "2026-11-23",
-   "q": "theyeshivaworld.com",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "CALL TO ATTACK : Iranian Regime Newspaper Urges Tehran To Strike First , Portrays President Trump As Hitler",
-   "u": "https://www.theyeshivaworld.com/news/israel-news/2627040/call-to-attack-iranian-regime-newspaper-urges-tehran-to-strike-first-portrays-president-trump-as-hitler.html",
-   "d": "2026-11-23",
-   "q": "theyeshivaworld.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "HORMUZ SHOWDOWN : UAE Oil Giant Runs U . S .- Protected Tanker Convoys Despite Repeated Iranian Attacks",
-   "u": "https://www.theyeshivaworld.com/news/israel-news/2626959/hormuz-showdown-uae-oil-giant-runs-u-s-protected-tanker-convoys-despite-repeated-iranian-attacks.html",
-   "d": "2026-11-23",
-   "q": "theyeshivaworld.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Record grain harvest tests southern Australia supply chain | The Land",
-   "u": "https://www.theland.com.au/story/9396240/record-grain-harvest-tests-southern-australias-supply-chain/",
-   "d": "2026-11-23",
-   "q": "theland.com.au",
-   "type": "rohstoffe",
-   "c": "oc"
-  },
-  {
-   "t": "Canadian dollar on its longest daily losing streak in more than a decade",
-   "u": "https://www.theglobeandmail.com/investing/article-canadian-dollar-on-its-longest-daily-losing-streak-in-more-than-a/",
-   "d": "2026-11-23",
-   "q": "theglobeandmail.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Unglückliche Kommunikation : Verlag bewirbt Essay mit Nacktbildern von Gisèle Pelicot",
-   "u": "https://www.n-tv.de/panorama/Verlag-bewirbt-Essay-mit-Nacktbildern-von-Gisele-Pelicot-id31569142.html",
-   "d": "2026-11-23",
-   "q": "n-tv.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "It time for monetary policy in India to act and contain inflationary expectations",
-   "u": "https://www.livemint.com/opinion/online-views/its-time-for-monetary-policy-in-india-to-act-and-contain-inflationary-expectations-11795361112974.html",
-   "d": "2026-11-23",
-   "q": "livemint.com",
-   "type": "rohstoffe",
-   "c": "as"
-  },
-  {
-   "t": "S . Korea asks Qatar to prioritize LNG supplies once production , shipping normalize",
-   "u": "https://www.koreaherald.com/article/10945883",
-   "d": "2026-11-23",
-   "q": "koreaherald.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Loukus Technologies Aluminum – Cerium Alloy project has support from the Department of Energy",
-   "u": "https://www.kbear102.com/2026/11/23/loukus-technologies-aluminum-cerium-alloy-project-has-support-from-the-department-of-energy/",
-   "d": "2026-11-23",
-   "q": "kbear102.com",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "NVIDIA Jensen Huang Will Testify Publicly Before Senators On December 3",
-   "u": "https://www.engadget.com/2325655/nvidia-jensen-huang-will-testify-publlicly-before-senators-on-december-3/",
-   "d": "2026-11-23",
-   "q": "engadget.com",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "FOMC meet : Why Bill Ackman wants the Fed to abandon its outdated 2 % inflation target now",
-   "u": "https://www.businesstoday.in/world/story/fomc-meet-why-bill-ackman-wants-the-fed-to-abandon-its-outdated-2-inflation-target-now-568967-2026-11-23",
-   "d": "2026-11-23",
-   "q": "businesstoday.in",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Investigation is underway following Alabama natural gas pipeline fire",
-   "u": "https://www.apr.org/news/2026-11-22/investigation-is-underway-following-alabama-natural-gas-pipeline-fire",
-   "d": "2026-11-23",
-   "q": "apr.org",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Jeffries Slams Jensen Huang  Indefensible  Return",
-   "u": "https://politicalwire.com/2026/11/23/jeffries-slams-jensen-huangs-indefensible-return/",
-   "d": "2026-11-23",
-   "q": "politicalwire.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "These Safety Risks Go Beyond Just Children Toys , South Jersey Doctor Says",
-   "u": "https://patch.com/new-jersey/westdeptford/batteries-magnets-pose-safety-hazards-popular-childrens-toys",
-   "d": "2026-11-23",
-   "q": "patch.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Heizen mit Brennholz und Pellets : So sparen Verbraucher",
-   "u": "http://www.kreisbote.de/ratgeber/verbraucher/heizen-mit-brennholz-und-pellets-so-sparen-verbraucher-zr-94604750.html",
-   "d": "2026-11-23",
-   "q": "kreisbote.de",
-   "type": "energie",
    "c": null
   }
  ]
