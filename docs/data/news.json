@@ -1,8 +1,24 @@
 {
- "stand": "2026-11-29T10:11:34Z",
+ "stand": "2026-11-29T14:28:27Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Lessons from a 35 % drop in gold , 65 % crash in silver - The HinduBusinessLine",
+   "u": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
+   "d": "2026-11-29",
+   "q": "thehindubusinessline.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Global central banks pushed back into rate hikes amid energy crisis",
+   "u": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis",
+   "d": "2026-11-29",
+   "q": "dailysabah.com",
+   "type": "finanz",
+   "c": null
+  },
   {
    "t": "The Middle East war - Oil notches first weekly gain in November on supply fears",
    "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears",
