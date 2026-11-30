@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T11:27:58Z",
+ "stand": "2026-11-30T17:07:20Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,11 +12,27 @@
    "c": null
   },
   {
+   "t": "Höhere Lebensversicherungszinsen - Allianz über vier Prozent",
+   "u": "http://www.kreisbote.de/wirtschaft/hoehere-lebensversicherungszinsen-allianz-ueber-vier-prozent-zr-94614690.html",
+   "d": "2026-11-30",
+   "q": "kreisbote.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Lessons from a 35 % drop in gold , 65 % crash in silver - The HinduBusinessLine",
    "u": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
    "d": "2026-11-29",
    "q": "thehindubusinessline.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Even hardy crops like ragi fail as Karnataka faces one of its worst droughts",
+   "u": "https://www.thehindu.com/news/national/karnataka/even-hardy-crops-like-ragi-fail-as-karnataka-faces-one-of-its-worst-droughts/article71751401.ece",
+   "d": "2026-11-29",
+   "q": "thehindu.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -34,6 +50,14 @@
    "q": "boerse-express.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "The Supermarket Squeeze : How Romania Capped Grocery Markups and Fed the Farm Gate Directly",
+   "u": "https://english.pravda.ru/news/world/174772-romania-grocery-price-caps-farmer-subsidy/",
+   "d": "2026-11-29",
+   "q": "english.pravda.ru",
+   "type": "rohstoffe",
+   "c": "na"
   },
   {
    "t": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
@@ -66,6 +90,14 @@
    "q": "tagesanzeiger.ch",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "114 - year - old Cotswolds flour mill wins prestigious award",
+   "u": "https://www.oxfordmail.co.uk/news/26771448.114-year-old-cotswolds-flour-mill-wins-prestigious-award/",
+   "d": "2026-11-28",
+   "q": "oxfordmail.co.uk",
+   "type": "rohstoffe",
+   "c": "na"
   },
   {
    "t": "Straße von Hormus aktuell : Live - Karte , Schiffe , Ölpreis am 28 . 11 . 2026",
@@ -346,6 +378,14 @@
    "q": "independent.co.uk",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Critical minerals , business , investment | Homeland Security Newswire",
+   "u": "https://www.homelandsecuritynewswire.com/dr20261127-new-processes-for-recovering-rare-earth-elements-from-magnets",
+   "d": "2026-11-27",
+   "q": "homelandsecuritynewswire.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Vogelfutter mit Chili mischen : Warum das jetzt empfehlenswert ist",
