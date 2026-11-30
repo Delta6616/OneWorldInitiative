@@ -1,8 +1,16 @@
 {
- "stand": "2026-11-30T01:18:50Z",
+ "stand": "2026-11-30T11:27:58Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "S & P 500 bis Ende 2027 : Was das UBS - Kursziel von 8 . 200 Punkten für Anleger bedeutet",
+   "u": "https://www.finanzen.net/nachricht/aktien/chancen-und-risiken-aktien-prognose-2027-ubs-sieht-den-s-p-500-bei-8-200-punkten-bleibt-aber-vorsichtig-00-16090336",
+   "d": "2026-11-30",
+   "q": "finanzen.net",
+   "type": "finanz",
+   "c": null
+  },
   {
    "t": "Lessons from a 35 % drop in gold , 65 % crash in silver - The HinduBusinessLine",
    "u": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
@@ -20,6 +28,14 @@
    "c": null
   },
   {
+   "t": "Gold : Saxo - Experte sieht noch keinen Boden",
+   "u": "https://www.boerse-express.com/news/articles/gold-saxo-experte-sieht-noch-keinen-boden-967852",
+   "d": "2026-11-29",
+   "q": "boerse-express.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
    "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
    "d": "2026-11-29",
@@ -28,12 +44,28 @@
    "c": "as"
   },
   {
+   "t": "Goldmarkt : Ist das die Wende ?: Goldpreis - Prognose : Dieser Paukenschlag könnte jetzt für Gold alles verändern  | wallstreetONLINE",
+   "u": "https://www.wallstreet-online.de/nachricht/21761422-goldmarkt-wende-goldpreis-prognose-paukenschlag-gold-veraendern",
+   "d": "2026-11-28",
+   "q": "wallstreet-online.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "The Middle East war - Oil notches first weekly gain in November on supply fears",
    "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears",
    "d": "2026-11-28",
    "q": "thestar.com.my",
    "type": "energie",
    "c": "as"
+  },
+  {
+   "t": "EZB : Hernández de Cos macht den Euro zur Gummiwährung",
+   "u": "https://www.tagesanzeiger.ch/ezb-hernandez-de-cos-macht-den-euro-zur-gummiwaehrung-895971934977",
+   "d": "2026-11-28",
+   "q": "tagesanzeiger.ch",
+   "type": "finanz",
+   "c": "eu"
   },
   {
    "t": "Straße von Hormus aktuell : Live - Karte , Schiffe , Ölpreis am 28 . 11 . 2026",
@@ -116,6 +148,14 @@
    "c": null
   },
   {
+   "t": "Interview mit Kurier",
+   "u": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.de.html",
+   "d": "2026-11-28",
+   "q": "ecb.europa.eu",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "US military says it disabled another ship that tried to breach naval blockade on Iranian ports",
    "u": "https://www.decaturdaily.com/news/other_news/international/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian/article_f3a1f7bb-d335-4c80-9aa5-b1073bc61503.html",
    "d": "2026-11-28",
@@ -129,6 +169,14 @@
    "d": "2026-11-28",
    "q": "dailymirror.lk",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Gold : Verlustserie nach zwei Wochen beendet",
+   "u": "https://www.boerse-express.com/news/articles/gold-verlustserie-nach-zwei-wochen-beendet-967541",
+   "d": "2026-11-28",
+   "q": "boerse-express.com",
+   "type": "finanz",
    "c": null
   },
   {
@@ -146,6 +194,14 @@
    "q": "berliner-zeitung.de:443",
    "type": "energie",
    "c": "as"
+  },
+  {
+   "t": "Paraguay : Ex - Wirtschaftsminister stellt sich im Ueno - Bankenskandal",
+   "u": "https://www.berliner-zeitung.de:443/article/paraguay-ueno-bank-carlos-fernandez-valdovinos-10644006",
+   "d": "2026-11-28",
+   "q": "berliner-zeitung.de:443",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Ex - Chelsea - Boss kauft Russlands Öl - Imperium – und die US - Regierung kassiert mit",
@@ -322,6 +378,14 @@
    "q": "deutschlandfunk.de",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Nach Sturz des Präsidenten : Auch Paraguays Ex - Wirtschaftsminister im Bankenskandal festgenommen",
+   "u": "https://www.berliner-zeitung.de:443/article/nach-sturz-des-praesidenten-auch-paraguays-ex-wirtschaftsminister-im-bankenskandal-festgenommen-10644006",
+   "d": "2026-11-27",
+   "q": "berliner-zeitung.de:443",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Trump new tariffs aim to prise global trade from China grip",
