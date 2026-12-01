@@ -1,8 +1,72 @@
 {
- "stand": "2026-12-01T01:48:50Z",
+ "stand": "2026-12-01T19:05:21Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Why toy prices are rising at an unusually high rate",
+   "u": "https://www.wesh.com/article/why-toy-prices-are-rising-at-an-unusually-high-rate/74570063",
+   "d": "2026-12-01",
+   "q": "wesh.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Trump Admin Warns US Businesses of Growing Risks in China",
+   "u": "https://www.theepochtimes.com/china/trump-admin-warns-us-businesses-of-growing-risks-in-china-over-new-decrees-6131261",
+   "d": "2026-12-01",
+   "q": "theepochtimes.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Warum der Diesel - Ersatz HVO100 teurer als fossiler Diesel ist",
+   "u": "https://www.mdr.de/ratgeber/mobilitaet/klima-kraftstoff-teurer,hvo100-diesel-100.html",
+   "d": "2026-12-01",
+   "q": "mdr.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Trump threats and trade wars have united Canada like never before , former prime ministers say",
+   "u": "https://www.hindustantimes.com/world-news/trumps-threats-trade-war-have-united-canada-like-never-before-former-prime-ministers-say-101796102877241.html",
+   "d": "2026-12-01",
+   "q": "hindustantimes.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "US  impressed  with Singapore export control cooperation",
+   "u": "https://www.businesstimes.com.sg/singapore/us-impressed-singapores-export-control-cooperation",
+   "d": "2026-12-01",
+   "q": "businesstimes.com.sg",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Dangote - Raffinerie : Grter Börsengang Afrikas",
+   "u": "https://orf.at/stories/3449782/",
+   "d": "2026-12-01",
+   "q": "orf.at",
+   "type": "energie",
+   "c": "af"
+  },
+  {
+   "t": "Gigabyte Says Blackwell Racks Were Shipped to Malaysia Under an Export License",
+   "u": "https://econotimes.com/Gigabyte-Says-Blackwell-Racks-Were-Shipped-to-Malaysia-Under-an-Export-License-1781938",
+   "d": "2026-12-01",
+   "q": "econotimes.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Energie in Herzberg : So macht sich Sanddorn vom Erdgas unabhängig",
+   "u": "https://www.lr-online.de/lausitz/herzberg/energie-in-herzberg-so-macht-sich-sanddorn-vom-erdgas-unabhaengig-79716106.html",
+   "d": "2026-11-30",
+   "q": "lr-online.de",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "S & P 500 bis Ende 2027 : Was das UBS - Kursziel von 8 . 200 Punkten für Anleger bedeutet",
    "u": "https://www.finanzen.net/nachricht/aktien/chancen-und-risiken-aktien-prognose-2027-ubs-sieht-den-s-p-500-bei-8-200-punkten-bleibt-aber-vorsichtig-00-16090336",
@@ -17,6 +81,22 @@
    "d": "2026-11-30",
    "q": "kreisbote.de",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Schluß mit dem CO2 - Ablaßhandel : Visegrád - Länder proben den Aufstand",
+   "u": "https://zuerst.de/schluss-mit-dem-co2-ablasshandel-visegrad-laender-proben-den-aufstand/",
+   "d": "2026-11-29",
+   "q": "zuerst.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Südkaporwale in Patagonien und der Gasexport",
+   "u": "https://www.tierwelt.ch/artikel/wildtiere-zoo/suedkaporwale-in-patagonien-gasexport-plaene-bereiten-walbeobachtern-sorge",
+   "d": "2026-11-29",
+   "q": "tierwelt.ch",
+   "type": "energie",
    "c": null
   },
   {
@@ -36,6 +116,54 @@
    "c": null
   },
   {
+   "t": "Notes from Central Taiwan : US tariff uncertainty could push Taiwanese firms to diversify production",
+   "u": "https://www.taipeitimes.com/News/feat/archives/2026/11/30/2003868611",
+   "d": "2026-11-29",
+   "q": "taipeitimes.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Dekret schreibt „ dringende Maßnahmen  vor : Selenskyj weitet Militärzensur in der Ukraine aus",
+   "u": "https://www.tagesspiegel.de/internationales/liveblog/dekret-schreibt-dringende-massnahmen-vor-selenskyj-weitet-militarzensur-in-der-ukraine-aus-16206302.html",
+   "d": "2026-11-29",
+   "q": "tagesspiegel.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Straße von Hormus aktuell : Live - Karte , Schiffe , Ölpreis am 29 . 11 . 2026",
+   "u": "https://www.ndz.de/politik/strasse-von-hormus-aktuell-live-karte-schiffe-oelpreis-am-29-11-2026-Z25QTFEN4RFCHM7NS5LPPJZW2A.html",
+   "d": "2026-11-29",
+   "q": "ndz.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Gasversorgung in Deutschland : Tägliches Update zu Preisen , Speichern , Import und Verbrauch ( Stand : 29 . 11 . 2026 )",
+   "u": "https://www.ndz.de/politik/gasversorgung-in-deutschland-taegliches-update-zu-preisen-speichern-import-und-verbrauch-stand-29-11-GYGJF6NA3FHIPJ4CEZ2K23H2JU.html",
+   "d": "2026-11-29",
+   "q": "ndz.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "International Business : Iran currency plunges to record low",
+   "u": "https://www.gdnonline.com:443/Details/1414257/Iran-currency-plunges-to-record-low",
+   "d": "2026-11-29",
+   "q": "gdnonline.com:443",
+   "type": "politik",
+   "c": "as"
+  },
+  {
+   "t": "Saudi - Arabien : Minus 3 , 8 Prozent – was jetzt für KI und Gold ?",
+   "u": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/saudi-arabien-minus-38-prozent-was-jetzt-fuer-ki-und-gold-20455022.html",
+   "d": "2026-11-29",
+   "q": "deraktionaer.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Global central banks pushed back into rate hikes amid energy crisis",
    "u": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis",
    "d": "2026-11-29",
@@ -52,6 +180,14 @@
    "c": null
   },
   {
+   "t": "Pacheco : Xi gains advantage in Trump - Putin Shenzhen summit",
+   "u": "https://www.abqjournal.com/business/pacheco-in-shenzhen-trump-gets-a-hug-and-xi-gets-the-win/3168892",
+   "d": "2026-11-29",
+   "q": "abqjournal.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "The Supermarket Squeeze : How Romania Capped Grocery Markups and Fed the Farm Gate Directly",
    "u": "https://english.pravda.ru/news/world/174772-romania-grocery-price-caps-farmer-subsidy/",
    "d": "2026-11-29",
@@ -60,12 +196,36 @@
    "c": "na"
   },
   {
+   "t": "Nvidia CEO Jensen Huang to Testify Before Senate Banking Committee on Dec . 3",
+   "u": "https://econotimes.com/Nvidia-CEO-Jensen-Huang-to-Testify-Before-Senate-Banking-Committee-on-Dec-3-1781474",
+   "d": "2026-11-29",
+   "q": "econotimes.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
    "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
    "d": "2026-11-29",
    "q": "economictimes.indiatimes.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "WHO Chief Urges US to Lift Sanctions on Cuba",
+   "u": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
+   "d": "2026-11-29",
+   "q": "arynews.tv",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Hoyer - Chef mit 6 Milliarden Umsatz will den letzten Liter Öl verkaufen",
+   "u": "http://www.hna.de/niedersachsen/hoyer-chef-mit-milliarden-umsatz-will-den-letzten-liter-oel-verkaufen-94607579.html",
+   "d": "2026-11-29",
+   "q": "hna.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Goldmarkt : Ist das die Wende ?: Goldpreis - Prognose : Dieser Paukenschlag könnte jetzt für Gold alles verändern  | wallstreetONLINE",
