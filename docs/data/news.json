@@ -1,8 +1,48 @@
 {
- "stand": "2026-12-02T00:02:43Z",
+ "stand": "2026-12-02T15:35:48Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "US issues warning for American businesses operating with or doing business in China",
+   "u": "https://www.ktvu.com/news/us-issues-warning-american-businesses-china",
+   "d": "2026-12-02",
+   "q": "ktvu.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "China pushes back after US warns of growing risks for American firms",
+   "u": "https://www.dailyexcelsior.com/china-pushes-back-after-us-warns-of-growing-risks-for-american-firms/",
+   "d": "2026-12-02",
+   "q": "dailyexcelsior.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Realty Income Aktie : Abraham räumt Ende 2026 den Posten",
+   "u": "https://www.boerse-express.com/news/articles/realty-income-aktie-abraham-raeumt-ende-2026-den-posten-968605",
+   "d": "2026-12-02",
+   "q": "boerse-express.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "China says US business risk advisory distorts facts",
+   "u": "https://www.asiaone.com:443/china/china-says-us-business-risk-advisory-distorts-facts",
+   "d": "2026-12-02",
+   "q": "asiaone.com:443",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "U . S . Agencies Warn China Decrees Raise Legal Risks for American Firms",
+   "u": "https://econotimes.com/U-S-Agencies-Warn-China-Decrees-Raise-Legal-Risks-for-American-Firms-1782388",
+   "d": "2026-12-02",
+   "q": "econotimes.com",
+   "type": "politik",
+   "c": null
+  },
   {
    "t": "Why toy prices are rising at an unusually high rate",
    "u": "https://www.wesh.com/article/why-toy-prices-are-rising-at-an-unusually-high-rate/74570063",
