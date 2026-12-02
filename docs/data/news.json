@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T19:05:21Z",
+ "stand": "2026-12-02T00:02:43Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,12 +12,28 @@
    "c": null
   },
   {
+   "t": "Energy Minister Says Beijing Wants Canadian Energy to Help China  Win  AI Race",
+   "u": "https://www.theepochtimes.com/world/energy-minister-says-beijing-wants-canadian-energy-to-help-china-win-ai-race-6131146",
+   "d": "2026-12-01",
+   "q": "theepochtimes.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
    "t": "Trump Admin Warns US Businesses of Growing Risks in China",
    "u": "https://www.theepochtimes.com/china/trump-admin-warns-us-businesses-of-growing-risks-in-china-over-new-decrees-6131261",
    "d": "2026-12-01",
    "q": "theepochtimes.com",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Nach Bankenskandal : Paraguays frühere First Lady festgenommen",
+   "u": "https://www.stuttgarter-nachrichten.de/politik/nach-bankenskandal-paraguays-fruehere-first-lady-festgenommen-79806445.html",
+   "d": "2026-12-01",
+   "q": "stuttgarter-nachrichten.de",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Warum der Diesel - Ersatz HVO100 teurer als fossiler Diesel ist",
@@ -36,11 +52,51 @@
    "c": "na"
   },
   {
+   "t": "EZB - Präsidentin : Lagarde soll am Freitag zur WEF - Präsidentin gewählt werden",
+   "u": "https://www.handelsblatt.com/politik/international/ezb-praesidentin-lagarde-soll-am-freitag-zur-wef-praesidentin-gewaehlt-werden/100274087.html",
+   "d": "2026-12-01",
+   "q": "handelsblatt.com",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Inflation : Preise im Euro - Raum steigen im November um 3 , 7 Prozent",
+   "u": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
+   "d": "2026-12-01",
+   "q": "handelsblatt.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Referenzzinssatz bleibt bei 1 , 25 Prozent",
+   "u": "https://www.fuw.ch/referenzzinssatz-bleibt-bei-1-25-prozent-462770095707",
+   "d": "2026-12-01",
+   "q": "fuw.ch",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "US  impressed  with Singapore export control cooperation",
    "u": "https://www.businesstimes.com.sg/singapore/us-impressed-singapores-export-control-cooperation",
    "d": "2026-12-01",
    "q": "businesstimes.com.sg",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "5 Prozent Zinsen bei Trade Republic : Das müssen Sparer zum Tagesgeld wissen",
+   "u": "https://www.boerse-online.de/nachrichten/geldundvorsorge/5-prozent-zinsen-bei-trade-republic-das-muessen-sparer-zum-tagesgeld-wissen-20456708.html",
+   "d": "2026-12-01",
+   "q": "boerse-online.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
+   "u": "https://www.boerse-online.de/dpa-afx/analyse-flash-mpcm-hebt-ziel-fuer-daimler-truck-auf-55-euro-buy-569898.html",
+   "d": "2026-12-01",
+   "q": "boerse-online.de",
+   "type": "finanz",
    "c": null
   },
   {
@@ -50,6 +106,30 @@
    "q": "orf.at",
    "type": "energie",
    "c": "af"
+  },
+  {
+   "t": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+   "u": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+   "d": "2026-12-01",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Targa to Buy Kinetik for $13 . 3 Billion in Permian Gas Megadeal",
+   "u": "https://oilprice.com/Company-News/Targa-to-Buy-Kinetik-for-133-Billion-in-Permian-Gas-Megadeal.html",
+   "d": "2026-12-01",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Alvopetro Announces Amended Loan",
+   "u": "https://investingnews.com/alvopetro-announces-amended-loan/",
+   "d": "2026-12-01",
+   "q": "investingnews.com",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Gigabyte Says Blackwell Racks Were Shipped to Malaysia Under an Export License",
@@ -74,6 +154,22 @@
    "q": "finanzen.net",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "LNG buildout could mean $19B annual boost to Canada GDP , report says",
+   "u": "https://www.cbc.ca/news/canada/calgary/lng-exports-bc-alberta-9.7442119",
+   "d": "2026-11-30",
+   "q": "cbc.ca",
+   "type": "energie",
+   "c": "na"
+  },
+  {
+   "t": "KN Energies signs term sheet for minority stake in Vietnamese LNG station",
+   "u": "https://vir.com.vn/kn-energies-signs-term-sheet-for-minority-stake-in-vietnamese-lng-station-166144.html",
+   "d": "2026-11-30",
+   "q": "vir.com.vn",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Höhere Lebensversicherungszinsen - Allianz über vier Prozent",
@@ -148,12 +244,36 @@
    "c": "eu"
   },
   {
+   "t": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
+   "u": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
+   "d": "2026-11-29",
+   "q": "insidermonkey.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Daily natural gas output at Xinjiang Oilfield , Northwest China , exceeds 17 million cubic meters , hitting a record high",
+   "u": "https://www.globaltimes.cn/page/202611/1375254.shtml",
+   "d": "2026-11-29",
+   "q": "globaltimes.cn",
+   "type": "energie",
+   "c": "as"
+  },
+  {
    "t": "International Business : Iran currency plunges to record low",
    "u": "https://www.gdnonline.com:443/Details/1414257/Iran-currency-plunges-to-record-low",
    "d": "2026-11-29",
    "q": "gdnonline.com:443",
    "type": "politik",
    "c": "as"
+  },
+  {
+   "t": "Enterprise Products : 3 Key Takeaways for Long - Term Investors",
+   "u": "https://www.fool.com/earnings/takeaways/2026/11/29/enterprise-products-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+   "d": "2026-11-29",
+   "q": "fool.com",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Saudi - Arabien : Minus 3 , 8 Prozent – was jetzt für KI und Gold ?",
@@ -648,310 +768,6 @@
    "u": "http://www.bignewsnetwork.com/news/279464412/iran-vows-to-break-us-naval-blockade-claims-full-control-over-strait-of-hormuz-mp-esmaeil-kowsari",
    "d": "2026-11-27",
    "q": "bignewsnetwork.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Kim Jong - un fordert Ausbau von Nordkoreas Atomprogramm",
-   "u": "https://www.vol.at/kim-jong-un-will-ausbau-von-nuklearprogramm/11510405",
-   "d": "2026-11-26",
-   "q": "vol.at",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Kim Jong - un will Ausbau von Nuklearprogramm | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
-   "u": "https://www.tt.com/artikel/30947740/kim-jong-un-will-ausbau-von-nuklearprogramm",
-   "d": "2026-11-26",
-   "q": "tt.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Trump ramps up his trade war on the world",
-   "u": "https://www.theage.com.au/business/the-economy/trump-strikes-again-even-as-america-feels-the-pain-20261126-p61hen.html",
-   "d": "2026-11-26",
-   "q": "theage.com.au",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Mit unterschiedlichen Profilen : Kim Jong - un fordert breiteren Einsatz taktischer Atomwaffen",
-   "u": "https://www.tagesspiegel.de/internationales/dpa-mit-unterschiedlichen-profilen-kim-jong-un-fordert-breiteren-einsatz-taktischer-atomwaffen-16326991.html",
-   "d": "2026-11-26",
-   "q": "tagesspiegel.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Aufrüstung : Kim Jong Un fordert breiteren Einsatz taktischer Atomwaffen",
-   "u": "https://www.rhein-zeitung.de/deutschland-welt/politik/kim-jong-un-fordert-breiteren-einsatz-taktischer-atomwaffen_arid-4173155.html",
-   "d": "2026-11-26",
-   "q": "rhein-zeitung.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "GM wheat lines move closer to reality as FSANZ opens consultation | Queensland Country Life",
-   "u": "https://www.queenslandcountrylife.com.au/story/9398628/gm-wheat-lines-move-closer-to-reality-as-fsanz-opens-consultation/",
-   "d": "2026-11-26",
-   "q": "queenslandcountrylife.com.au",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "„ Aufstieg , Absturz , Auferstehung : MDR erzählt spektakuläre Geschichte von Mey & ...",
-   "u": "https://www.presseportal.de/pm/7880/6398605",
-   "d": "2026-11-26",
-   "q": "presseportal.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "US - geführtes Konsortium gibt Vereinbarung zur Übernahme des Global Energy Portfolio von LUKOIL International bekannt",
-   "u": "https://www.onvista.de/news/2026/11-25-us-gefuehrtes-konsortium-gibt-vereinbarung-zur-uebernahme-des-global-energy-portfolio-von-lukoil-international-bekannt-0-5-26580605",
-   "d": "2026-11-26",
-   "q": "onvista.de",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "GM wheat lines move closer to reality as FSANZ opens consultation | North Queensland Register",
-   "u": "https://www.northqueenslandregister.com.au/story/9398628/gm-wheat-lines-move-closer-to-reality-as-fsanz-opens-consultation/",
-   "d": "2026-11-26",
-   "q": "northqueenslandregister.com.au",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Kim Jong Un fordert breiteren Einsatz taktischer Atomwaffen",
-   "u": "https://www.nordkurier.de/politik/kim-jong-un-fordert-breiteren-einsatz-taktischer-atomwaffen-5038813",
-   "d": "2026-11-26",
-   "q": "nordkurier.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Cyclic Materials kündigt Expansion in Europa an und gibt Standort für Europas erste Anlage zur Rückgewinnung von Seltenerdmagneten bekannt : Pressemeldung",
-   "u": "https://www.news.de/pressemeldungen/860222593/pressemeldung-cyclic-materials-kuendigt-expansion-in-europa-an-und-gibt-standort-fuer-europas-erste-anlage-zur-rueckgewinnung-von-seltenerdmagneten-bekannt/1/",
-   "d": "2026-11-26",
-   "q": "news.de",
-   "type": "rohstoffe",
-   "c": "eu"
-  },
-  {
-   "t": "TC Energy announces second Indigenous investment in Coastal GasLink",
-   "u": "https://www.manilatimes.net/2026/11/27/tmt-newswire/globenewswire/tc-energy-announces-second-indigenous-investment-in-coastal-gaslink/2478788",
-   "d": "2026-11-26",
-   "q": "manilatimes.net",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Nordkorea : Kim Jong Un fordert Ausbau taktischer Atomwaffen",
-   "u": "https://www.ksta.de:443/politik/nordkorea-kim-jong-un-fordert-ausbau-taktischer-atomwaffen-1425435",
-   "d": "2026-11-26",
-   "q": "ksta.de:443",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Avalon Advanced Materials Announces Closing of Additional C$1 . 0 Million Flow - Through Financing , Bringing Total Proceeds to C$5 . 0 Million",
-   "u": "https://www.juniorminingnetwork.com/junior-miner-news/press-releases/1221-tsx/avl/215463-avalon-advanced-materials-announces-closing-of-additional-c-1-0-million-flow-through-financing-bringing-total-proceeds-to-c-5-0-million.html",
-   "d": "2026-11-26",
-   "q": "juniorminingnetwork.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Global shipping changing map : Where trade connections are growing and vulnerabilities are deepening",
-   "u": "https://www.hellenicshippingnews.com/global-shippings-changing-map-where-trade-connections-are-growing-and-vulnerabilities-are-deepening/",
-   "d": "2026-11-26",
-   "q": "hellenicshippingnews.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty",
-   "u": "https://www.hellenicshippingnews.com/global-maritime-trade-set-to-stall-in-2026-amid-shipping-disruptions-and-trade-uncertainty/",
-   "d": "2026-11-26",
-   "q": "hellenicshippingnews.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Zwei Techniker von Rheinmetall Italia bei Drohnenangriff in Kuwait getötet",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-11/70240169-zwei-techniker-von-rheinmetall-italia-bei-drohnenangriff-in-kuwait-getoetet-015.htm",
-   "d": "2026-11-26",
-   "q": "finanznachrichten.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Immobilienkredit : Wie ein Eigentümer bei der Anschlussfinanzierung fast 50 . 000 Euro sparte",
-   "u": "https://www.faz.net/aktuell/finanzen/immobilienkredit-wie-ein-eigentuemer-bei-der-anschlussfinanzierung-fast-50-000-euro-sparte-accg-201602175.html",
-   "d": "2026-11-26",
-   "q": "faz.net",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Neue EZB - Führung : Spanier soll Präsident , Deutscher Chefvolkswirt werden",
-   "u": "https://www.epochtimes.de/politik/ausland/neue-ezb-fuehrung-spanier-soll-praesident-deutscher-chefvolkswirt-werden-a5674542.html",
-   "d": "2026-11-26",
-   "q": "epochtimes.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Bundestagspräsidentin - Klöckner will Sanktionen nach Blockade durch Linke - Politikerinnen im Bundestag",
-   "u": "https://www.deutschlandfunk.de/kloeckner-will-sanktionen-nach-blockade-durch-linke-politikerinnen-im-bundestag-102.html",
-   "d": "2026-11-26",
-   "q": "deutschlandfunk.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "CBRT pauses 1 - week repo auctions , raises lira reserve remuneration",
-   "u": "https://www.dailysabah.com/business/economy/cbrt-pauses-1-week-repo-auctions-raises-lira-reserve-remuneration",
-   "d": "2026-11-26",
-   "q": "dailysabah.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Brent settles higher as mine strikes , refinery attack stoke Middle East supply concerns",
-   "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/brent-settles-higher-mine-strikes-refinery-attack-stoke-middle-east-supply-concerns",
-   "d": "2026-11-26",
-   "q": "businesstimes.com.sg",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Oil prices rise on supply concerns as Iran claims mine strikes on ships",
-   "u": "https://www.business-standard.com/markets/commodities/oil-prices-rise-on-supply-concerns-as-iran-claims-mine-strikes-on-ships-126112600085_1.html",
-   "d": "2026-11-26",
-   "q": "business-standard.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "EU - Gipfel : Spanier Hernández de Cos soll EZB - Chef werden",
-   "u": "https://www.az-online.de/wirtschaft/eu-gipfel-spanier-hernandez-de-cos-soll-ezb-chef-werden-zr-94609698.html",
-   "d": "2026-11-26",
-   "q": "az-online.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Oil edges down as supply glut prospect offsets Middle East disruption fears",
-   "u": "https://www.asiaone.com:443/money/oil-prices-dip-supply-glut-middle-east",
-   "d": "2026-11-26",
-   "q": "asiaone.com:443",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Evolution of Energy Markets in 2026 : Supply Bottlenecks and the Search for Problem - Free Barrels",
-   "u": "https://peakoil.com/publicpolicy/evolution-of-energy-markets-in-2026-supply-bottlenecks-and-the-search-for-problem-free-barrels",
-   "d": "2026-11-26",
-   "q": "peakoil.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Energy price cap : The Iran war is being blamed for raising bills – here why | Peak Oil News and Message Boards",
-   "u": "https://peakoil.com/consumption/energy-price-cap-the-iran-war-is-being-blamed-for-raising-bills-heres-why",
-   "d": "2026-11-26",
-   "q": "peakoil.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Labor Shortages Could Derail Canada Oil and Gas Growth Momentum",
-   "u": "https://oilprice.com/Energy/Energy-General/Labor-Shortages-Could-Derail-Canadas-Oil-and-Gas-Growth-Momentum.html",
-   "d": "2026-11-26",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Trump wants to demonstrate he is still the boss : Foreign affairs expert Sushant Sareen on proposed US tariffs",
-   "u": "https://news.webindia123.com/news/Articles/World/20261126/4524586.html",
-   "d": "2026-11-26",
-   "q": "news.webindia123.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Global maritime trade set for zero growth in 2026 : U . N .",
-   "u": "https://japantoday.com/category/business/global-maritime-trade-set-for-zero-growth-in-2026-un",
-   "d": "2026-11-26",
-   "q": "japantoday.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "South Korea central bank raises key interest rate to fight inflation",
-   "u": "https://isp.netscape.com:443/pf/story/0001/20261126/b9cef57c80c2ceb5e273b71b9a32c9d9",
-   "d": "2026-11-26",
-   "q": "isp.netscape.com:443",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "The RBA three  star are fuzzier than they look : what it means for AUD and stocks",
-   "u": "https://investinglive.com/education/the-rba-s-three-stars-are-fuzzier-than-they-look-what-it-means-for-aud-and-stocks/",
-   "d": "2026-11-26",
-   "q": "investinglive.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "James Rose , Author at Financial Post",
-   "u": "https://financialpost.com/author/james-rose/",
-   "d": "2026-11-26",
-   "q": "financialpost.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Third annual Elements of Change summit highlights Nevada leadership in critical minerals",
-   "u": "https://elynews.com/2026/11/25/third-annual-elements-of-change-summit-highlights-nevadas-leadership-in-critical-minerals/",
-   "d": "2026-11-26",
-   "q": "elynews.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Pablo Hernandez de Cos set to become next European Central Bank president",
-   "u": "https://econotimes.com/Pablo-Hernandez-de-Cos-set-to-become-next-European-Central-Bank-president-1780844",
-   "d": "2026-11-26",
-   "q": "econotimes.com",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Spanish economist de Cos to succeed Lagarde as head of ECB",
-   "u": "http://www.irishsun.com/news/279459752/spanish-economist-de-cos-to-succeed-lagarde-as-head-of-ecb",
-   "d": "2026-11-26",
-   "q": "irishsun.com",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Korea base rate climbs to two - year high of 3 . 25 %",
-   "u": "http://english.hani.co.kr/arti/english_edition/e_business/1289203.html",
-   "d": "2026-11-26",
-   "q": "english.hani.co.kr",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "Hormuz tensions rise as US - Iran standoff deepens",
-   "u": "http://eng.chinamil.com.cn/2025xb/W/N/16502087.html",
-   "d": "2026-11-26",
-   "q": "eng.chinamil.com.cn",
    "type": "logistik",
    "c": "as"
   }
