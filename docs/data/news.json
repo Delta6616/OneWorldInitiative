@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-03T05:13:04Z",
+ "stand": "2026-12-03T18:04:39Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Oil flows continue despite West Asia tensions",
+   "u": "https://dailypioneer.com/world/oil-flows-continue-despite-west-asia-tensions",
+   "d": "2026-12-03",
+   "q": "dailypioneer.com",
+   "type": "logistik",
+   "c": "as"
+  },
   {
    "t": "US issues warning for American businesses operating with or doing business in China",
    "u": "https://www.ktvu.com/news/us-issues-warning-american-businesses-china",
@@ -10,6 +18,14 @@
    "q": "ktvu.com",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+   "u": "https://www.emirates247.com/business/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/8379",
+   "d": "2026-12-02",
+   "q": "emirates247.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "China pushes back after US warns of growing risks for American firms",
@@ -44,12 +60,36 @@
    "c": null
   },
   {
+   "t": "India , France need stronger naval coordination amid West Asia conflict : French admiral",
+   "u": "https://economictimes.indiatimes.com/news/defence/india-france-need-stronger-naval-coordination-amid-west-asia-conflict-french-admiral/articleshow/136360843.cms",
+   "d": "2026-12-02",
+   "q": "economictimes.indiatimes.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Oil is still flowing from the Mideast . But the situation is fragile and vulnerable to escalation",
+   "u": "http://www.goskagit.com/news/world/oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile-and-vulnerable-to/article_ed34fa57-a515-526b-bc7f-dc2cb22bd86e.html",
+   "d": "2026-12-02",
+   "q": "goskagit.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Why toy prices are rising at an unusually high rate",
    "u": "https://www.wesh.com/article/why-toy-prices-are-rising-at-an-unusually-high-rate/74570063",
    "d": "2026-12-01",
    "q": "wesh.com",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Iran vows to break US blockade as Trump holds back on strikes",
+   "u": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
+   "d": "2026-12-01",
+   "q": "washingtonexaminer.com",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "Energy Minister Says Beijing Wants Canadian Energy to Help China  Win  AI Race",
@@ -164,6 +204,14 @@
    "c": null
   },
   {
+   "t": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
+   "u": "https://komonews.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
+   "d": "2026-12-01",
+   "q": "komonews.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
    "t": "Alvopetro Announces Amended Loan",
    "u": "https://investingnews.com/alvopetro-announces-amended-loan/",
    "d": "2026-12-01",
@@ -178,6 +226,22 @@
    "q": "econotimes.com",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "More Hormuz Cat -&- Mouse : US Strikes IRGC Mine - Laying Vessel Amid Fresh Tanker Explosions",
+   "u": "http://www.zerohedge.com/geopolitical/more-hormuz-cat-and-mouse-us-strikes-irgc-mine-laying-vessel-amid-more-tanker",
+   "d": "2026-12-01",
+   "q": "zerohedge.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Yemen : The 2026 Yemen War",
+   "u": "http://www.strategypage.com/%5Cqnd%5Cyemen%5Carticles%5C20261129110839.aspx",
+   "d": "2026-12-01",
+   "q": "strategypage.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Energie in Herzberg : So macht sich Sanddorn vom Erdgas unabhängig",
