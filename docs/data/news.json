@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T06:29:48Z",
+ "stand": "2026-12-04T09:37:55Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,11 +12,43 @@
    "c": "na"
   },
   {
+   "t": "Big Hits : Core cranks up NT lithium , AIC and Normandy deliver Aussie gold",
+   "u": "https://www.smh.com.au/business/companies/big-hits-core-cranks-up-nt-lithium-aic-and-normandy-deliver-aussie-gold-20261204-p61jz7.html",
+   "d": "2026-12-04",
+   "q": "smh.com.au",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Ontario gas prices to fall Saturday : Toronto - area forecast",
+   "u": "https://www.mississauga.com/news/ontario-gas-price-prediction-for-dec-4-5/article_acab3784-1b8e-551c-8fc5-407c7e1cdfc9.html",
+   "d": "2026-12-04",
+   "q": "mississauga.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Indonesia discovers rare earth reserves worth over $200 billion , president says - International",
    "u": "https://www.dailymirror.lk/international/Indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says/107-356408",
    "d": "2026-12-04",
    "q": "dailymirror.lk",
    "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "Indonesia discovers over $200 billion in rare earth reserves : Prabowo",
+   "u": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+   "d": "2026-12-04",
+   "q": "cnbc.com",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "Iran welcomes regional security framework addressing concerns of all countries : Ghalibaf",
+   "u": "https://tribune.com.pk/story/2643860/iran-welcomes-regional-security-framework-addressing-concerns-of-all-countries-ghalibaf",
+   "d": "2026-12-04",
+   "q": "tribune.com.pk",
+   "type": "logistik",
    "c": "as"
   },
   {
@@ -26,6 +58,14 @@
    "q": "jamestown.org",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Iran blames US for navigation disruptions in Persian Gulf and Strait of Hormuz ; condemns",
+   "u": "http://www.bignewsnetwork.com/news/279482873/iran-blames-us-for-navigation-disruptions-in-persian-gulf-and-strait-of-hormuz-condemns-unlawful-blockade",
+   "d": "2026-12-04",
+   "q": "bignewsnetwork.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "The end of American primacy : Dem agenda could include normalizing relations with Iran , pushing for Palestinian  state  * WorldNetDaily * by WND Staff",
@@ -41,6 +81,14 @@
    "d": "2026-12-03",
    "q": "stuttgartdailyleader.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Ontario gas prices to jump Thursday and Friday : GTA forecast",
+   "u": "https://www.northbaynipissing.com/news/ontario-gas-price-prediction-for-dec-3-4/article_32fedbf5-6c89-59e1-8f60-b96ab16dff3e.html",
+   "d": "2026-12-03",
+   "q": "northbaynipissing.com",
+   "type": "logistik",
    "c": null
   },
   {
@@ -84,6 +132,30 @@
    "c": null
   },
   {
+   "t": "Ölpreise sinken - Welche Folgen das für Sprit und Heizöl hat",
+   "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b0f919639eb86163fa32b62/oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat.html",
+   "d": "2026-12-02",
+   "q": "welt.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Wann sinken die Heizkosten wieder",
+   "u": "https://www.proplanta.de/agrar-nachrichten/energie/wann-sinken-die-heizkosten-wieder_article1796190130.html",
+   "d": "2026-12-02",
+   "q": "proplanta.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Mecklenburg - Vorpommern : Vermieter warnen vor weiter steigenden Heizkosten",
+   "u": "https://www.n-tv.de/regionales/mecklenburg-vorpommern/Vermieter-warnen-vor-weiter-steigenden-Heizkosten-id31600695.html",
+   "d": "2026-12-02",
+   "q": "n-tv.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah",
    "u": "https://www.mining.com/energy-fuels-reaches-rare-earth-magnets-milestone-at-white-mesa-mill-in-utah/",
    "d": "2026-12-02",
@@ -116,6 +188,14 @@
    "c": "as"
   },
   {
+   "t": "Energie : Ölpreise sinken - Welche Folgen das für Sprit und Heizöl hat",
+   "u": "https://www.handelsblatt.com/politik/deutschland/energie-oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat/100274306.html",
+   "d": "2026-12-02",
+   "q": "handelsblatt.com",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
    "u": "https://www.emirates247.com/business/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/8379",
    "d": "2026-12-02",
@@ -138,6 +218,14 @@
    "q": "boerse-express.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "10 , 3 Milliarden Euro für Russlands LNG : EU - Importe aus Yamal explodieren – Verbot in 30 Tagen",
+   "u": "https://www.berliner-zeitung.de:443/article/103-milliarden-euro-fuer-russlands-lng-eu-importe-aus-yamal-explodieren-verbot-in-31-tagen-10656179",
+   "d": "2026-12-02",
+   "q": "berliner-zeitung.de:443",
+   "type": "energie",
+   "c": "eu"
   },
   {
    "t": "China says US business risk advisory distorts facts",
