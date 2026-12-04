@@ -1,8 +1,72 @@
 {
- "stand": "2026-12-03T18:04:39Z",
+ "stand": "2026-12-04T06:29:48Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Lost Places - Panama Nazi Conspiracy",
+   "u": "https://www.tele.at/tv-programm/sendungen/117238/lost-places-panamas-nazi-conspiracy",
+   "d": "2026-12-04",
+   "q": "tele.at",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Indonesia discovers rare earth reserves worth over $200 billion , president says - International",
+   "u": "https://www.dailymirror.lk/international/Indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says/107-356408",
+   "d": "2026-12-04",
+   "q": "dailymirror.lk",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "PRC Influence in Tajikistan  Green Mineral Sector Growing",
+   "u": "https://jamestown.org/prc-influence-in-tajikistans-green-minerals-sector-growing/",
+   "d": "2026-12-04",
+   "q": "jamestown.org",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "The end of American primacy : Dem agenda could include normalizing relations with Iran , pushing for Palestinian  state  * WorldNetDaily * by WND Staff",
+   "u": "https://www.wnd.com/2026/12/end-american-primacy-dems-agenda-could-include-normalizing/",
+   "d": "2026-12-03",
+   "q": "wnd.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Extended drought raising questions about winter forage in Arkansas",
+   "u": "https://www.stuttgartdailyleader.com/extended-drought-raising-questions-about-winter-forage-in-arkansas/",
+   "d": "2026-12-03",
+   "q": "stuttgartdailyleader.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "EQS Newswire : WORMS SAFETY : WORMS SAFETY ernennt Christophe Roussel zum Chief Executive Officer",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70290682-eqs-newswire-worms-safety-worms-safety-ernennt-christophe-roussel-zum-chief-executive-officer-022.htm",
+   "d": "2026-12-03",
+   "q": "finanznachrichten.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Above the Below ( 2026 ) - Film",
+   "u": "https://www.cinema.de/film/above-the-below,13469678.html",
+   "d": "2026-12-03",
+   "q": "cinema.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Granola Biscotti",
+   "u": "https://www.bonappetit.com/recipe/granola-biscotti",
+   "d": "2026-12-03",
+   "q": "bonappetit.com",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Oil flows continue despite West Asia tensions",
    "u": "https://dailypioneer.com/world/oil-flows-continue-despite-west-asia-tensions",
@@ -12,12 +76,44 @@
    "c": "as"
   },
   {
+   "t": "The AI race must not derail a just green transition - Academia",
+   "u": "http://www.thejakartapost.com/opinion/2026/12/03/the-ai-race-must-not-derail-a-just-green-transition",
+   "d": "2026-12-03",
+   "q": "thejakartapost.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah",
+   "u": "https://www.mining.com/energy-fuels-reaches-rare-earth-magnets-milestone-at-white-mesa-mill-in-utah/",
+   "d": "2026-12-02",
+   "q": "mining.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "US issues warning for American businesses operating with or doing business in China",
    "u": "https://www.ktvu.com/news/us-issues-warning-american-businesses-china",
    "d": "2026-12-02",
    "q": "ktvu.com",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Russland importiert Benzin aus Ägypten nach Drohnenangriffen",
+   "u": "https://www.hna.de/wirtschaft/raffinerien-russland-importiert-benzin-aegypten-drohnenangriffe-ukraine-krieg-oelindustrie-zr-94616784.html",
+   "d": "2026-12-02",
+   "q": "hna.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "China beschränkt Export humanoider Roboter sowie einiger Bauteile und Software",
+   "u": "https://www.heise.de/news/China-beschraenkt-Export-humanoider-Roboter-sowie-einiger-Bauteile-und-Software-11545227.html",
+   "d": "2026-12-02",
+   "q": "heise.de",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
@@ -92,6 +188,14 @@
    "c": "na"
   },
   {
+   "t": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
+   "u": "https://www.theland.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/",
+   "d": "2026-12-01",
+   "q": "theland.com.au",
+   "type": "rohstoffe",
+   "c": "oc"
+  },
+  {
    "t": "Energy Minister Says Beijing Wants Canadian Energy to Help China  Win  AI Race",
    "u": "https://www.theepochtimes.com/world/energy-minister-says-beijing-wants-canadian-energy-to-help-china-win-ai-race-6131146",
    "d": "2026-12-01",
@@ -116,11 +220,35 @@
    "c": null
   },
   {
+   "t": "SolarMars Cyber - Week - Angebot : Balkonkraftwerk mit 5 - kWh - Anker - Speicher jetzt 970 € reduziert",
+   "u": "https://www.rundschau-online.de:443/shoppingwelt/solarmars-black-week-angebot-balkonkraftwerk-mit-5-kwh-anker-speicher-jetzt-970-reduziert-6-1425330",
+   "d": "2026-12-01",
+   "q": "rundschau-online.de:443",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "GRAND THEFT GAMBLING : YIELD SEC - Gründer ISMAIL VALI gründet GAMBLING INTEL , um die unregulierte Online - Glücksspielwirtschaft mit einem Volumen von 5 , 9 Billionen US - Dollar anzugehen .",
+   "u": "https://www.prnewswire.com/news-releases/grand-theft-gambling-yield-sec-grunder-ismail-vali-grundet-gambling-intel-um-die-unregulierte-online-glucksspielwirtschaft-mit-einem-volumen-von-5-9-billionen-us-dollar-anzugehen-302953201.html",
+   "d": "2026-12-01",
+   "q": "prnewswire.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
    "t": "Warum der Diesel - Ersatz HVO100 teurer als fossiler Diesel ist",
    "u": "https://www.mdr.de/ratgeber/mobilitaet/klima-kraftstoff-teurer,hvo100-diesel-100.html",
    "d": "2026-12-01",
    "q": "mdr.de",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "SolarMars Black - Week - Angebot : Balkonkraftwerk mit 5 - kWh - Anker - Speicher jetzt 970 € reduziert",
+   "u": "https://www.ksta.de:443/shoppingwelt/solarmars-black-week-angebot-balkonkraftwerk-mit-5-kwh-anker-speicher-jetzt-970-reduziert-5-1425330",
+   "d": "2026-12-01",
+   "q": "ksta.de:443",
+   "type": "logistik",
    "c": null
   },
   {
@@ -154,6 +282,14 @@
    "q": "fuw.ch",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "WA soft wheat draws Chinese interest as Asian demand grows | Farm Weekly",
+   "u": "https://www.farmweekly.com.au/story/9400583/wa-soft-wheat-draws-chinese-interest-as-asian-demand-grows/",
+   "d": "2026-12-01",
+   "q": "farmweekly.com.au",
+   "type": "rohstoffe",
+   "c": "as"
   },
   {
    "t": "US  impressed  with Singapore export control cooperation",
@@ -228,6 +364,14 @@
    "c": null
   },
   {
+   "t": "Japan is Just  Months  Away From Running Out of a Critical Rare Earth Mineral . Here Why Rare Earths are Becoming AI Biggest Bottleneck .",
+   "u": "https://247wallst.com/investing/2026/10/21/japan-is-just-months-away-from-running-out-of-a-critical-rare-earth-mineral-heres-why-rare-earths-are-becoming-ais-biggest-bottleneck/",
+   "d": "2026-12-01",
+   "q": "247wallst.com",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
    "t": "More Hormuz Cat -&- Mouse : US Strikes IRGC Mine - Laying Vessel Amid Fresh Tanker Explosions",
    "u": "http://www.zerohedge.com/geopolitical/more-hormuz-cat-and-mouse-us-strikes-irgc-mine-laying-vessel-amid-more-tanker",
    "d": "2026-12-01",
@@ -242,6 +386,14 @@
    "q": "strategypage.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "When the government becomes a shareholder : How to read a State deal in a mining stock",
+   "u": "http://www.kitco.com/opinion/2026-12-01/when-government-becomes-shareholder-how-read-state-deal-mining-stock",
+   "d": "2026-12-01",
+   "q": "kitco.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Energie in Herzberg : So macht sich Sanddorn vom Erdgas unabhängig",
@@ -449,246 +601,6 @@
    "d": "2026-11-29",
    "q": "hna.de",
    "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Goldmarkt : Ist das die Wende ?: Goldpreis - Prognose : Dieser Paukenschlag könnte jetzt für Gold alles verändern  | wallstreetONLINE",
-   "u": "https://www.wallstreet-online.de/nachricht/21761422-goldmarkt-wende-goldpreis-prognose-paukenschlag-gold-veraendern",
-   "d": "2026-11-28",
-   "q": "wallstreet-online.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "The Middle East war - Oil notches first weekly gain in November on supply fears",
-   "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears",
-   "d": "2026-11-28",
-   "q": "thestar.com.my",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "EZB : Hernández de Cos macht den Euro zur Gummiwährung",
-   "u": "https://www.tagesanzeiger.ch/ezb-hernandez-de-cos-macht-den-euro-zur-gummiwaehrung-895971934977",
-   "d": "2026-11-28",
-   "q": "tagesanzeiger.ch",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "114 - year - old Cotswolds flour mill wins prestigious award",
-   "u": "https://www.oxfordmail.co.uk/news/26771448.114-year-old-cotswolds-flour-mill-wins-prestigious-award/",
-   "d": "2026-11-28",
-   "q": "oxfordmail.co.uk",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Straße von Hormus aktuell : Live - Karte , Schiffe , Ölpreis am 28 . 11 . 2026",
-   "u": "https://www.nwzonline.de/politik/strasse-von-hormus-aktuell-live-karte-schiffe-oelpreis-am-28-11-2026-Z25QTFEN4RFCHM7NS5LPPJZW2A.html",
-   "d": "2026-11-28",
-   "q": "nwzonline.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Russlands Wirtschaft unter Druck : 66 - Milliarden - Euro - Problem bei Staatsaufträgen",
-   "u": "https://www.merkur.de/wirtschaft/russlands-wirtschaft-unter-druck-66-milliarden-euro-problem-bei-staatsauftraegen-zr-94612552.html",
-   "d": "2026-11-28",
-   "q": "merkur.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Opinion : The looming global food crisis is a myth",
-   "u": "https://www.mercurynews.com/2026/11/28/javier-blas-the-looming-global-food-crisis-is-a-myth/",
-   "d": "2026-11-28",
-   "q": "mercurynews.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Gold rally puzzles investors : Prices rise despite stronger dollar and higher yields ; expert sees ₹1 . 50 lakh in one year",
-   "u": "https://www.livemint.com/money/personal-finance/gold-rally-puzzles-investors-prices-rise-despite-stronger-dollar-and-higher-yields-expert-sees-1-50-lakh-in-one-year-11795846655349.html",
-   "d": "2026-11-28",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Gold and silver prices recover , but Fed rate - hike risks persist : Where could prices head in six months ? Expert views",
-   "u": "https://www.livemint.com/money/personal-finance/gold-and-silver-prices-recover-but-fed-rate-hike-risks-persist-where-could-prices-head-in-six-months-expert-views-11795851043267.html",
-   "d": "2026-11-28",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Gold price prediction 2027 : Should investors buy yellow metal after the recent correction ? Expert views",
-   "u": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-should-investors-buy-yellow-metal-after-the-recent-correction-experts-views-11795848428672.html",
-   "d": "2026-11-28",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Gazprom and Turkey BOTAS Extend Gas Supply Deal for 3 Years",
-   "u": "https://www.kyivpost.com/post/91485",
-   "d": "2026-11-28",
-   "q": "kyivpost.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "WHO Calls for End to US Oil Blockade With Cuba Child Cancer Survival Rate Plunging From 85 % to Just 65 %",
-   "u": "https://www.ibtimes.co.uk/who-links-cuba-child-cancer-survival-fall-fuel-restrictions-1835349",
-   "d": "2026-11-28",
-   "q": "ibtimes.co.uk",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Nvidia - Affäre : Racks mit exportbeschränkten Blackwell - GPUs in Singapur",
-   "u": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html",
-   "d": "2026-11-28",
-   "q": "heise.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "International Business : New US tariffs  aim to challenge China dominance in world trade",
-   "u": "https://www.gdnonline.com:443/Details/1414178",
-   "d": "2026-11-28",
-   "q": "gdnonline.com:443",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Interview mit Kurier",
-   "u": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.de.html",
-   "d": "2026-11-28",
-   "q": "ecb.europa.eu",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "US military says it disabled another ship that tried to breach naval blockade on Iranian ports",
-   "u": "https://www.decaturdaily.com/news/other_news/international/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian/article_f3a1f7bb-d335-4c80-9aa5-b1073bc61503.html",
-   "d": "2026-11-28",
-   "q": "decaturdaily.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Small - scale but attractive : Geopolitical factors shaping Sri Lanka critical minerals prospects - Opinion",
-   "u": "https://www.dailymirror.lk/opinion/Small-scale-but-attractive-Geopolitical-factors-shaping-Sri-Lankas-critical-minerals-prospects/172-355976",
-   "d": "2026-11-28",
-   "q": "dailymirror.lk",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Gold : Verlustserie nach zwei Wochen beendet",
-   "u": "https://www.boerse-express.com/news/articles/gold-verlustserie-nach-zwei-wochen-beendet-967541",
-   "d": "2026-11-28",
-   "q": "boerse-express.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Benzin und Diesel : Tankwart warnt vor „ drastischen Erhöhungen  der Preise | Politik",
-   "u": "https://www.bild.de/politik/inland/benzin-und-diesel-tankwart-warnt-vor-drastischen-erhoehungen-der-preise-6b094a6c4f5d4fcd0acd2d67",
-   "d": "2026-11-28",
-   "q": "bild.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Saudi - Arabien meldet erneuten Angriff der Huthis auf Riad",
-   "u": "https://www.berliner-zeitung.de:443/article/saudi-arabien-meldet-erneuten-angriff-der-huthis-auf-riad-10644558",
-   "d": "2026-11-28",
-   "q": "berliner-zeitung.de:443",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Paraguay : Ex - Wirtschaftsminister stellt sich im Ueno - Bankenskandal",
-   "u": "https://www.berliner-zeitung.de:443/article/paraguay-ueno-bank-carlos-fernandez-valdovinos-10644006",
-   "d": "2026-11-28",
-   "q": "berliner-zeitung.de:443",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Ex - Chelsea - Boss kauft Russlands Öl - Imperium – und die US - Regierung kassiert mit",
-   "u": "https://www.berliner-zeitung.de:443/article/ex-chelsea-boss-kauft-russlands-oel-imperium-und-die-us-regierung-kassiert-mit-10645255",
-   "d": "2026-11-28",
-   "q": "berliner-zeitung.de:443",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Russland : Steigende Gaspreise gefährden Putins Pipeline - Projekt mit China",
-   "u": "https://www.az-online.de/wirtschaft/russland-steigende-gaspreise-gefaehrden-putins-pipeline-projekt-mit-china-zr-94612739.html",
-   "d": "2026-11-28",
-   "q": "az-online.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "US disables vessel in Gulf of Oman | The Arkansas Democrat - Gazette - Arkansa Best News Source",
-   "u": "https://www.arkansasonline.com/news/2026/nov/28/us-disables-vessel-in-gulf-of-oman/",
-   "d": "2026-11-28",
-   "q": "arkansasonline.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Snails cause harvest headache for South Australian grain farmers",
-   "u": "https://www.abc.net.au/news/2026-11-28/snails-south-australia-harvest-eyre-yorke-peninsula/107420962",
-   "d": "2026-11-28",
-   "q": "abc.net.au",
-   "type": "rohstoffe",
-   "c": "oc"
-  },
-  {
-   "t": "Cowley County drought : 84 % in moderate drought",
-   "u": "https://winfieldcourier.com/cowley-county-drought-monitor-november-2026/",
-   "d": "2026-11-28",
-   "q": "winfieldcourier.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Gujarat Refinery acquires 200 acres land for new projects",
-   "u": "https://timesofindia.indiatimes.com/city/vadodara/gujarat-refinery-acquires-200-acres-land-for-new-projects/articleshow/136232237.cms",
-   "d": "2026-11-28",
-   "q": "timesofindia.indiatimes.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "European wheat prices hit one - month high amid Black Sea shipping disruptions",
-   "u": "https://sana.sy/en/economic/2362458/",
-   "d": "2026-11-28",
-   "q": "sana.sy",
-   "type": "rohstoffe",
-   "c": "eu"
-  },
-  {
-   "t": "Exportverbot : DR Kongo kämpft für höhere Kobaltpreise",
-   "u": "https://orf.at/stories/3449357/",
-   "d": "2026-11-28",
-   "q": "orf.at",
-   "type": "politik",
-   "c": "af"
-  },
-  {
-   "t": "Iran war : US forces disable another ship that tried to breach blockade",
-   "u": "https://hayspost.com/posts/43e525c3-f16c-4991-a60e-0fd854ccafcb",
-   "d": "2026-11-28",
-   "q": "hayspost.com",
-   "type": "logistik",
    "c": null
   }
  ]
