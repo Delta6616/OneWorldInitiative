@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-04T18:55:48Z",
+ "stand": "2026-12-05T01:44:05Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions – Winnipeg Free Press",
+   "u": "https://www.winnipegfreepress.com/world/2026/12/04/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions",
+   "d": "2026-12-04",
+   "q": "winnipegfreepress.com",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "Lost Places - Panama Nazi Conspiracy",
    "u": "https://www.tele.at/tv-programm/sendungen/117238/lost-places-panamas-nazi-conspiracy",
@@ -28,6 +36,22 @@
    "c": null
   },
   {
+   "t": "Schlechte Nachrichten für alle , die in Zukunft Pokémon - Karten kaufen wollen",
+   "u": "https://www.giga.de/tech/schlechte-nachrichten-fuer-alle-die-in-zukunft-pokemon-karten-kaufen-wollen--01M9010EF8S9J4EPXS69427WCM",
+   "d": "2026-12-04",
+   "q": "giga.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Nestlé - Aktie : Konzern einigt sich mit mexikanischen Kaffeebauern auf höhere Preise",
+   "u": "https://www.finanzen.ch/nachrichten/aktien/nestle-aktie-konzern-einigt-sich-mit-mexikanischen-kaffeebauern-auf-hoehere-preise-1036823759",
+   "d": "2026-12-04",
+   "q": "finanzen.ch",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Indonesia discovers rare earth reserves worth over $200 billion , president says - International",
    "u": "https://www.dailymirror.lk/international/Indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says/107-356408",
    "d": "2026-12-04",
@@ -44,12 +68,28 @@
    "c": "as"
   },
   {
+   "t": "BGH sieht „ Partnerapotheken  kritisch",
+   "u": "https://www.apotheke-adhoc.de/nachrichten/detail/markt/bgh-sieht-partnerapotheken-kritisch/",
+   "d": "2026-12-04",
+   "q": "apotheke-adhoc.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Iran welcomes regional security framework addressing concerns of all countries : Ghalibaf",
    "u": "https://tribune.com.pk/story/2643860/iran-welcomes-regional-security-framework-addressing-concerns-of-all-countries-ghalibaf",
    "d": "2026-12-04",
    "q": "tribune.com.pk",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Good weather , rough economy hitting Texas Christmas Tree farms",
+   "u": "https://news4sanantonio.com/news/local/good-weather-rough-economy-hitting-texas-christmas-tree-farms",
+   "d": "2026-12-04",
+   "q": "news4sanantonio.com",
+   "type": "rohstoffe",
+   "c": "na"
   },
   {
    "t": "PRC Influence in Tajikistan  Green Mineral Sector Growing",
@@ -76,12 +116,28 @@
    "c": null
   },
   {
+   "t": "Alberta pipeline bill passes in legislature , gets support from TC , Canadian Utilities",
+   "u": "https://www.therecord.com/business/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities/article_803d2bfc-afee-5fc7-b356-2a53b006616f.html",
+   "d": "2026-12-03",
+   "q": "therecord.com",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Extended drought raising questions about winter forage in Arkansas",
    "u": "https://www.stuttgartdailyleader.com/extended-drought-raising-questions-about-winter-forage-in-arkansas/",
    "d": "2026-12-03",
    "q": "stuttgartdailyleader.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "ROUNDUP : Harte Fragen für Nvidia - Chef Huang im US - Senat",
+   "u": "https://www.onvista.de/news/2026/12-03-roundup-harte-fragen-fuer-nvidia-chef-huang-im-us-senat-0-10-26586141",
+   "d": "2026-12-03",
+   "q": "onvista.de",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "Ontario gas prices to jump Thursday and Friday : GTA forecast",
@@ -116,6 +172,30 @@
    "c": null
   },
   {
+   "t": "Experts react : How the just - passed BAAJA permitting bill will change US energy",
+   "u": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
+   "d": "2026-12-03",
+   "q": "atlanticcouncil.org",
+   "type": "energie",
+   "c": "na"
+  },
+  {
+   "t": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
+   "u": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
+   "d": "2026-12-03",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "India – USA : Strategic Partnership or Managed Dependence ?",
+   "u": "https://newsindiatimes.com/india-usa-strategic-partnership-or-managed-dependence/",
+   "d": "2026-12-03",
+   "q": "newsindiatimes.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Oil flows continue despite West Asia tensions",
    "u": "https://dailypioneer.com/world/oil-flows-continue-despite-west-asia-tensions",
    "d": "2026-12-03",
@@ -132,11 +212,27 @@
    "c": null
   },
   {
+   "t": "Texas industry lauds DOE increasing LNG exports from Corpus",
+   "u": "https://www.wyomingnewsnow.tv/news/national/texas-industry-lauds-doe-increasing-lng-exports-from-corpus/article_69140a9b-8e55-5fdf-b60b-6617c9abeab8.html",
+   "d": "2026-12-02",
+   "q": "wyomingnewsnow.tv",
+   "type": "energie",
+   "c": "na"
+  },
+  {
    "t": "Ölpreise sinken - Welche Folgen das für Sprit und Heizöl hat",
    "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b0f919639eb86163fa32b62/oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat.html",
    "d": "2026-12-02",
    "q": "welt.de",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Mallorca führt eine neue Gebühr ein : Das gilt ab 2027 für Urlauber",
+   "u": "https://www.t-online.de/mobilitaet/aktuelles/id_101554466/mallorca-fuehrt-eine-neue-gebuehr-ein-das-gilt-ab-2027-fuer-urlauber.html",
+   "d": "2026-12-02",
+   "q": "t-online.de",
+   "type": "logistik",
    "c": null
   },
   {
@@ -170,6 +266,22 @@
    "q": "ktvu.com",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Rancho Cordova auto parts fire complicated by batteries",
+   "u": "https://www.kcra.com/article/rancho-cordova-auto-parts-fire-lithium-batteries/74581730",
+   "d": "2026-12-02",
+   "q": "kcra.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Eon Resources Inc . ( EONR ) - Insider Monkey",
+   "u": "https://www.insidermonkey.com/insider-trading/company/eon+resources+inc/1842556/",
+   "d": "2026-12-02",
+   "q": "insidermonkey.com",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Russland importiert Benzin aus Ägypten nach Drohnenangriffen",
@@ -212,6 +324,14 @@
    "c": "na"
   },
   {
+   "t": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes : source",
+   "u": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-source",
+   "d": "2026-12-02",
+   "q": "businesstimes.com.sg",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "Realty Income Aktie : Abraham räumt Ende 2026 den Posten",
    "u": "https://www.boerse-express.com/news/articles/realty-income-aktie-abraham-raeumt-ende-2026-den-posten-968605",
    "d": "2026-12-02",
@@ -228,12 +348,52 @@
    "c": "eu"
   },
   {
+   "t": "Commerce group head downplays threat of trade war from latest Trump tariffs",
+   "u": "https://www.asiaone.com:443/world/commerce-group-head-downplays-threat-trade-war-latest-trump-tariffs",
+   "d": "2026-12-02",
+   "q": "asiaone.com:443",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "China says US business risk advisory distorts facts",
    "u": "https://www.asiaone.com:443/china/china-says-us-business-risk-advisory-distorts-facts",
    "d": "2026-12-02",
    "q": "asiaone.com:443",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Wont be stealing our jobs anymore : Trump hails tariffs , says US factories booming",
+   "u": "https://timesofindia.indiatimes.com/business/international-business/wont-be-stealing-our-jobs-anymore-trump-hails-tariffs-says-us-factories-booming/articleshow/136360007.cms",
+   "d": "2026-12-02",
+   "q": "timesofindia.indiatimes.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "How soaring diesel prices have raised costs across the US oil patch  | Peak Oil News and Message Boards",
+   "u": "https://peakoil.com/production/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch",
+   "d": "2026-12-02",
+   "q": "peakoil.com",
+   "type": "energie",
+   "c": "na"
+  },
+  {
+   "t": "ExxonMobil Eyes Record Output and $20 Billion in Buybacks for 2027",
+   "u": "https://oilprice.com/Company-News/ExxonMobil-Eyes-Record-Output-and-20-Billion-in-Buybacks-for-2027.html",
+   "d": "2026-12-02",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "BP Expands Venezuelan Offshore Portfolio With New Exploration License",
+   "u": "https://oilprice.com/Company-News/BP-Expands-Venezuelan-Offshore-Portfolio-With-New-Exploration-License.html",
+   "d": "2026-12-02",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "sa"
   },
   {
    "t": "U . S . Agencies Warn China Decrees Raise Legal Risks for American Firms",
@@ -250,6 +410,14 @@
    "q": "economictimes.indiatimes.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Punjab keeps sufficient wheat stocks until next harvest",
+   "u": "https://dailytimes.com.pk/1589971/punjab-keeps-sufficient-wheat-stocks-until-next-harvest/",
+   "d": "2026-12-02",
+   "q": "dailytimes.com.pk",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Oil is still flowing from the Mideast . But the situation is fragile and vulnerable to escalation",
@@ -412,22 +580,6 @@
    "c": "af"
   },
   {
-   "t": "El Niño Is Spoiling the Party for Natural Gas Bulls",
-   "u": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
-   "d": "2026-12-01",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Targa to Buy Kinetik for $13 . 3 Billion in Permian Gas Megadeal",
-   "u": "https://oilprice.com/Company-News/Targa-to-Buy-Kinetik-for-133-Billion-in-Permian-Gas-Megadeal.html",
-   "d": "2026-12-01",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": null
-  },
-  {
    "t": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
    "u": "https://komonews.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
    "d": "2026-12-01",
@@ -521,174 +673,6 @@
    "d": "2026-11-30",
    "q": "kreisbote.de",
    "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Schluß mit dem CO2 - Ablaßhandel : Visegrád - Länder proben den Aufstand",
-   "u": "https://zuerst.de/schluss-mit-dem-co2-ablasshandel-visegrad-laender-proben-den-aufstand/",
-   "d": "2026-11-29",
-   "q": "zuerst.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Südkaporwale in Patagonien und der Gasexport",
-   "u": "https://www.tierwelt.ch/artikel/wildtiere-zoo/suedkaporwale-in-patagonien-gasexport-plaene-bereiten-walbeobachtern-sorge",
-   "d": "2026-11-29",
-   "q": "tierwelt.ch",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Lessons from a 35 % drop in gold , 65 % crash in silver - The HinduBusinessLine",
-   "u": "https://www.thehindubusinessline.com/portfolio/personal-finance/lessons-from-a-35-drop-in-gold-65-crash-in-silver/article71756971.ece",
-   "d": "2026-11-29",
-   "q": "thehindubusinessline.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Even hardy crops like ragi fail as Karnataka faces one of its worst droughts",
-   "u": "https://www.thehindu.com/news/national/karnataka/even-hardy-crops-like-ragi-fail-as-karnataka-faces-one-of-its-worst-droughts/article71751401.ece",
-   "d": "2026-11-29",
-   "q": "thehindu.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Notes from Central Taiwan : US tariff uncertainty could push Taiwanese firms to diversify production",
-   "u": "https://www.taipeitimes.com/News/feat/archives/2026/11/30/2003868611",
-   "d": "2026-11-29",
-   "q": "taipeitimes.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Dekret schreibt „ dringende Maßnahmen  vor : Selenskyj weitet Militärzensur in der Ukraine aus",
-   "u": "https://www.tagesspiegel.de/internationales/liveblog/dekret-schreibt-dringende-massnahmen-vor-selenskyj-weitet-militarzensur-in-der-ukraine-aus-16206302.html",
-   "d": "2026-11-29",
-   "q": "tagesspiegel.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Straße von Hormus aktuell : Live - Karte , Schiffe , Ölpreis am 29 . 11 . 2026",
-   "u": "https://www.ndz.de/politik/strasse-von-hormus-aktuell-live-karte-schiffe-oelpreis-am-29-11-2026-Z25QTFEN4RFCHM7NS5LPPJZW2A.html",
-   "d": "2026-11-29",
-   "q": "ndz.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Gasversorgung in Deutschland : Tägliches Update zu Preisen , Speichern , Import und Verbrauch ( Stand : 29 . 11 . 2026 )",
-   "u": "https://www.ndz.de/politik/gasversorgung-in-deutschland-taegliches-update-zu-preisen-speichern-import-und-verbrauch-stand-29-11-GYGJF6NA3FHIPJ4CEZ2K23H2JU.html",
-   "d": "2026-11-29",
-   "q": "ndz.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
-   "u": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
-   "d": "2026-11-29",
-   "q": "insidermonkey.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Daily natural gas output at Xinjiang Oilfield , Northwest China , exceeds 17 million cubic meters , hitting a record high",
-   "u": "https://www.globaltimes.cn/page/202611/1375254.shtml",
-   "d": "2026-11-29",
-   "q": "globaltimes.cn",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "International Business : Iran currency plunges to record low",
-   "u": "https://www.gdnonline.com:443/Details/1414257/Iran-currency-plunges-to-record-low",
-   "d": "2026-11-29",
-   "q": "gdnonline.com:443",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Enterprise Products : 3 Key Takeaways for Long - Term Investors",
-   "u": "https://www.fool.com/earnings/takeaways/2026/11/29/enterprise-products-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
-   "d": "2026-11-29",
-   "q": "fool.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Saudi - Arabien : Minus 3 , 8 Prozent – was jetzt für KI und Gold ?",
-   "u": "https://www.deraktionaer.de/artikel/maerkte-forex-zinsen/saudi-arabien-minus-38-prozent-was-jetzt-fuer-ki-und-gold-20455022.html",
-   "d": "2026-11-29",
-   "q": "deraktionaer.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Global central banks pushed back into rate hikes amid energy crisis",
-   "u": "https://www.dailysabah.com/business/economy/global-central-banks-pushed-back-into-rate-hikes-amid-energy-crisis",
-   "d": "2026-11-29",
-   "q": "dailysabah.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Gold : Saxo - Experte sieht noch keinen Boden",
-   "u": "https://www.boerse-express.com/news/articles/gold-saxo-experte-sieht-noch-keinen-boden-967852",
-   "d": "2026-11-29",
-   "q": "boerse-express.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Pacheco : Xi gains advantage in Trump - Putin Shenzhen summit",
-   "u": "https://www.abqjournal.com/business/pacheco-in-shenzhen-trump-gets-a-hug-and-xi-gets-the-win/3168892",
-   "d": "2026-11-29",
-   "q": "abqjournal.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "The Supermarket Squeeze : How Romania Capped Grocery Markups and Fed the Farm Gate Directly",
-   "u": "https://english.pravda.ru/news/world/174772-romania-grocery-price-caps-farmer-subsidy/",
-   "d": "2026-11-29",
-   "q": "english.pravda.ru",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Nvidia CEO Jensen Huang to Testify Before Senate Banking Committee on Dec . 3",
-   "u": "https://econotimes.com/Nvidia-CEO-Jensen-Huang-to-Testify-Before-Senate-Banking-Committee-on-Dec-3-1781474",
-   "d": "2026-11-29",
-   "q": "econotimes.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
-   "d": "2026-11-29",
-   "q": "economictimes.indiatimes.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "WHO Chief Urges US to Lift Sanctions on Cuba",
-   "u": "https://arynews.tv/who-chief-urges-us-lift-sanctions-cuba",
-   "d": "2026-11-29",
-   "q": "arynews.tv",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Hoyer - Chef mit 6 Milliarden Umsatz will den letzten Liter Öl verkaufen",
-   "u": "http://www.hna.de/niedersachsen/hoyer-chef-mit-milliarden-umsatz-will-den-letzten-liter-oel-verkaufen-94607579.html",
-   "d": "2026-11-29",
-   "q": "hna.de",
-   "type": "energie",
    "c": null
   }
  ]
