@@ -1,8 +1,56 @@
 {
- "stand": "2026-12-05T10:31:44Z",
+ "stand": "2026-12-05T14:31:20Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Irankrieg : Trumps Haltung verschärft Risiken für die US - Landwirtschaft",
+   "u": "https://www.topagrar.com/markt/news/irankrieg-trumps-haltung-verscharft-risiken-fur-die-us-landwirtschaft-20031894.html",
+   "d": "2026-12-05",
+   "q": "topagrar.com",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
+   "t": "Düngermarkt bleibt angespannt",
+   "u": "https://www.topagrar.com/markt/news/dungermarkt-bleibt-angespannt-20031905.html",
+   "d": "2026-12-05",
+   "q": "topagrar.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Festkörperbatterie : Autobauer wollen weg von China",
+   "u": "https://www.merkur.de/wirtschaft/festkoerperbatterie-autobauer-wollen-weg-von-china-94624460.html",
+   "d": "2026-12-05",
+   "q": "merkur.de",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "Weihnachtsbaum - Ernte nach Hitze : Verband gibt Entwarnung",
+   "u": "https://www.merkur.de/welt/weihnachtsbaumerzeuger-berichten-von-hitzeschaeden-bei-jungpflanzen-zr-94622417.html",
+   "d": "2026-12-05",
+   "q": "merkur.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "US F - 16 aircraft downed near Hormuz : What happened and how ?",
+   "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+   "d": "2026-12-05",
+   "q": "aljazeera.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "New details on crash of F - 16 fighter jet over the Strait of Hormuz",
+   "u": "https://jcpost.com/posts/dd8de2cb-2189-4f1c-824e-f746ba8294d3",
+   "d": "2026-12-05",
+   "q": "jcpost.com",
+   "type": "logistik",
+   "c": "as"
+  },
   {
    "t": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions – Winnipeg Free Press",
    "u": "https://www.winnipegfreepress.com/world/2026/12/04/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions",
@@ -28,6 +76,22 @@
    "c": null
   },
   {
+   "t": "Rekord : Fast zwei Drittel des Stroms aus erneuerbaren Energien",
+   "u": "https://www.rundschau-online.de:443/wirtschaft/rekord-fast-zwei-drittel-des-stroms-aus-erneuerbaren-energien-1432269",
+   "d": "2026-12-04",
+   "q": "rundschau-online.de:443",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
+   "t": "Nvidia halted Megaspeed sales after chip checks",
+   "u": "https://www.prokerala.com/news/articles/a1844552.html",
+   "d": "2026-12-04",
+   "q": "prokerala.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Ontario gas prices to fall Saturday : Toronto - area forecast",
    "u": "https://www.mississauga.com/news/ontario-gas-price-prediction-for-dec-4-5/article_acab3784-1b8e-551c-8fc5-407c7e1cdfc9.html",
    "d": "2026-12-04",
@@ -49,6 +113,14 @@
    "d": "2026-12-04",
    "q": "giga.de",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "How the Nvidia scandal exposes Chinese access to US chips",
+   "u": "https://www.freemalaysiatoday.com/category/business/2026/12/04/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips",
+   "d": "2026-12-04",
+   "q": "freemalaysiatoday.com",
+   "type": "politik",
    "c": null
   },
   {
@@ -84,11 +156,35 @@
    "c": "as"
   },
   {
+   "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
+   "u": "https://www.boerse-online.de/dpa-afx/irw-news-eau-lithium-ltd-eau-lithium-schliesst-verhandlungsvereinbarung-mit-ylb-570677.html",
+   "d": "2026-12-04",
+   "q": "boerse-online.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Trump , admit your defeat  - IRGC shock in Hormuz , hell for 150 tankers - The US split in three over Iran and the $100  bomb",
+   "u": "https://www.bankingnews.gr/diethni/articles/914930/trump-admit-your-defeat-irgc-shock-in-hormuz-hell-for-150-tankers-the-us-split-in-three-over-iran-and-the-100-bomb%20title=",
+   "d": "2026-12-04",
+   "q": "bankingnews.gr",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "BGH sieht „ Partnerapotheken  kritisch",
    "u": "https://www.apotheke-adhoc.de/nachrichten/detail/markt/bgh-sieht-partnerapotheken-kritisch/",
    "d": "2026-12-04",
    "q": "apotheke-adhoc.de",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Not about the gotcha moment : Political commentator breaks down Nvidia CEO testimony",
+   "u": "https://turnto10.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
+   "d": "2026-12-04",
+   "q": "turnto10.com",
+   "type": "politik",
    "c": null
   },
   {
@@ -122,14 +218,6 @@
    "q": "jamestown.org",
    "type": "rohstoffe",
    "c": null
-  },
-  {
-   "t": "Iran blames US for navigation disruptions in Persian Gulf and Strait of Hormuz ; condemns",
-   "u": "http://www.bignewsnetwork.com/news/279482873/iran-blames-us-for-navigation-disruptions-in-persian-gulf-and-strait-of-hormuz-condemns-unlawful-blockade",
-   "d": "2026-12-04",
-   "q": "bignewsnetwork.com",
-   "type": "logistik",
-   "c": "as"
   },
   {
    "t": "The end of American primacy : Dem agenda could include normalizing relations with Iran , pushing for Palestinian  state  * WorldNetDaily * by WND Staff",
@@ -172,6 +260,14 @@
    "c": null
   },
   {
+   "t": "Gnadenfrist endet – 15 . 000 € Strafe ! Ab 1 . Jänner gilt neues Vape - Verbot",
+   "u": "https://www.heute.at/s/15000-strafe-ab-1-jaenner-gilt-neues-vape-verbot-120291430",
+   "d": "2026-12-03",
+   "q": "heute.at",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "EQS Newswire : WORMS SAFETY : WORMS SAFETY ernennt Christophe Roussel zum Chief Executive Officer",
    "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70290682-eqs-newswire-worms-safety-worms-safety-ernennt-christophe-roussel-zum-chief-executive-officer-022.htm",
    "d": "2026-12-03",
@@ -201,6 +297,14 @@
    "d": "2026-12-03",
    "q": "atlanticcouncil.org",
    "type": "energie",
+   "c": "na"
+  },
+  {
+   "t": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes , source says",
+   "u": "https://www.asiaone.com/world/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-source-says",
+   "d": "2026-12-03",
+   "q": "asiaone.com",
+   "type": "politik",
    "c": "na"
   },
   {
@@ -344,14 +448,6 @@
    "u": "https://www.dailyexcelsior.com/china-pushes-back-after-us-warns-of-growing-risks-for-american-firms/",
    "d": "2026-12-02",
    "q": "dailyexcelsior.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes : source",
-   "u": "https://www.businesstimes.com.sg/companies-markets/telcos-media-tech/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-source",
-   "d": "2026-12-02",
-   "q": "businesstimes.com.sg",
    "type": "politik",
    "c": "na"
   },
@@ -582,14 +678,6 @@
   {
    "t": "5 Prozent Zinsen bei Trade Republic : Das müssen Sparer zum Tagesgeld wissen",
    "u": "https://www.boerse-online.de/nachrichten/geldundvorsorge/5-prozent-zinsen-bei-trade-republic-das-muessen-sparer-zum-tagesgeld-wissen-20456708.html",
-   "d": "2026-12-01",
-   "q": "boerse-online.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
-   "u": "https://www.boerse-online.de/dpa-afx/analyse-flash-mpcm-hebt-ziel-fuer-daimler-truck-auf-55-euro-buy-569898.html",
    "d": "2026-12-01",
    "q": "boerse-online.de",
    "type": "finanz",
