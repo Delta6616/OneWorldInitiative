@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-05T19:13:50Z",
+ "stand": "2026-12-06T01:38:38Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -8,7 +8,7 @@
    "u": "https://www.topagrar.com/markt/news/irankrieg-trumps-haltung-verscharft-risiken-fur-die-us-landwirtschaft-20031894.html",
    "d": "2026-12-05",
    "q": "topagrar.com",
-   "type": "rohstoffe",
+   "type": "energie",
    "c": "na"
   },
   {
@@ -20,12 +20,28 @@
    "c": null
   },
   {
+   "t": "Spüle reinigen in der Küche : Hausmittel für den schnellen Glanz",
+   "u": "https://www.t-online.de/heim-garten/haushaltstipps/id_62394760/spuele-reinigen-in-der-kueche-hausmittel-fuer-den-schnellen-glanz.html",
+   "d": "2026-12-05",
+   "q": "t-online.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Festkörperbatterie : Autobauer wollen weg von China",
    "u": "https://www.merkur.de/wirtschaft/festkoerperbatterie-autobauer-wollen-weg-von-china-94624460.html",
    "d": "2026-12-05",
    "q": "merkur.de",
-   "type": "rohstoffe",
+   "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Blackrock : So weit sind Deutsche bei der Rente hinter Holländern",
+   "u": "https://www.merkur.de/wirtschaft/blackrock-so-weit-sind-deutsche-bei-der-rente-hinter-hollandern-94623857.html",
+   "d": "2026-12-05",
+   "q": "merkur.de",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Weihnachtsbaum - Ernte nach Hitze : Verband gibt Entwarnung",
@@ -60,6 +76,14 @@
    "c": "as"
   },
   {
+   "t": "EZB - Forschungschef : Europas Techbranche besser als ihr Ruf - Wirtschaft",
+   "u": "https://www.zvw.de/mehr-nachrichten/wirtschaft/ezb-forschungschef-europas-techbranche-besser-als-ihr-ruf_arid-1107681",
+   "d": "2026-12-04",
+   "q": "zvw.de",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
    "t": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions – Winnipeg Free Press",
    "u": "https://www.winnipegfreepress.com/world/2026/12/04/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions",
    "d": "2026-12-04",
@@ -84,11 +108,27 @@
    "c": "na"
   },
   {
+   "t": "Rezept : Gefüllte Sellerie - Käse - Schnitzel mit Haselnusspanade und Endiviensalat",
+   "u": "https://www.swr.de/leben/rezepte/gefuellte-sellerie-kaese-schnitzel-mit-haselnusspanade-und-endiviensalat-100.html",
+   "d": "2026-12-04",
+   "q": "swr.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Big Hits : Core cranks up NT lithium , AIC and Normandy deliver Aussie gold",
    "u": "https://www.smh.com.au/business/companies/big-hits-core-cranks-up-nt-lithium-aic-and-normandy-deliver-aussie-gold-20261204-p61jz7.html",
    "d": "2026-12-04",
    "q": "smh.com.au",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Dunkelflaute und teures Gas treiben Strompreise in die Höhe",
+   "u": "https://www.schwaebische.de/wirtschaft/dunkelflaute-und-teures-gas-treiben-strompreise-in-die-hoehe-5058583",
+   "d": "2026-12-04",
+   "q": "schwaebische.de",
+   "type": "energie",
    "c": null
   },
   {
@@ -108,12 +148,36 @@
    "c": null
   },
   {
+   "t": "Rain expandiert nach Europa und bietet seine Dienste über eine globale Plattform in mehr als 100 Ländern an",
+   "u": "https://www.prnewswire.com/news-releases/rain-expandiert-nach-europa-und-bietet-seine-dienste-uber-eine-globale-plattform-in-mehr-als-100-landern-an-302957894.html",
+   "d": "2026-12-04",
+   "q": "prnewswire.com",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
    "t": "Inflation eases to 7 . 4 % in November 2026",
    "u": "https://www.philstar.com/business/2026/12/04/2574575/inflation-eases-74-november-2026",
    "d": "2026-12-04",
    "q": "philstar.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "EZB - Forschungschef : Europas Techbranche besser als ihr Ruf",
+   "u": "https://www.noz.de/deutschland-welt/wirtschaft/artikel/ezb-forschungschef-europas-techbranche-besser-als-ihr-ruf-51848315",
+   "d": "2026-12-04",
+   "q": "noz.de",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Westen will stärker gegen Russlands Schattenflotte vorgehen",
+   "u": "https://www.noz.de/deutschland-welt/politik/artikel/westen-will-staerker-gegen-russlands-schattenflotte-vorgehen-51846945",
+   "d": "2026-12-04",
+   "q": "noz.de",
+   "type": "energie",
+   "c": "eu"
   },
   {
    "t": "RBI raises repo rate by 50 bps to 6 %: What bond investors should know before investing",
@@ -172,6 +236,30 @@
    "c": null
   },
   {
+   "t": "EQS - Adhoc : Nakiki SE : NAKIKI SE beschließt Begebung von zwei Wandelanleiheserien über bis zu 1 , 1 Mio . EUR",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70305773-eqs-adhoc-nakiki-se-nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-1-1-mio-eur-022.htm",
+   "d": "2026-12-04",
+   "q": "finanznachrichten.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Warteck Invest AG : Warteck Invest verkauft Gewerbeliegenschaft in Gossau SG",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70302730-warteck-invest-ag-warteck-invest-verkauft-gewerbeliegenschaft-in-gossau-sg-022.htm",
+   "d": "2026-12-04",
+   "q": "finanznachrichten.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "EQS - Adhoc : NAKIKI SE beschließt Begebung von zwei Wandelanleiheserien über bis zu 1 , 1 Mio . EUR",
+   "u": "https://www.finanzen.net/nachricht/aktien/eqs-adhoc-nakiki-se-beschlie-t-begebung-von-zwei-wandelanleiheserien-ber-bis-zu-1-1-mio-eur-16102390",
+   "d": "2026-12-04",
+   "q": "finanzen.net",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Nestlé - Aktie : Konzern einigt sich mit mexikanischen Kaffeebauern auf höhere Preise",
    "u": "https://www.finanzen.ch/nachrichten/aktien/nestle-aktie-konzern-einigt-sich-mit-mexikanischen-kaffeebauern-auf-hoehere-preise-1036823759",
    "d": "2026-12-04",
@@ -180,20 +268,20 @@
    "c": null
   },
   {
-   "t": "Indian Shares Snap Three - day Losing Streak",
-   "u": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
-   "d": "2026-12-04",
-   "q": "finanzen.ch",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
    "t": "DFB - Trainingskollektion im adidas Sale reduziert : Deutschland 26 Tiro im Angebot",
    "u": "https://www.express.de:443/shoppingwelt/dfb-tiro-trainingsoberteil-praesentationsjacke-trainingstrikot-adidas-angebot-reduziert-sparen-1432088",
    "d": "2026-12-04",
    "q": "express.de:443",
    "type": "logistik",
    "c": "eu"
+  },
+  {
+   "t": "Treffen in Paris - Länder beraten bei internationaler Konferenz zu Vorgehen gegen russische Schattenflotte",
+   "u": "https://www.deutschlandfunk.de/laender-beraten-bei-internationaler-konferenz-zu-vorgehen-gegen-russische-schattenflotte-100.html",
+   "d": "2026-12-04",
+   "q": "deutschlandfunk.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Indonesia discovers rare earth reserves worth over $200 billion , president says - International",
@@ -210,14 +298,6 @@
    "q": "cnbc.com",
    "type": "rohstoffe",
    "c": "as"
-  },
-  {
-   "t": "Gold falls along with stocks after crypto - driven haven rally",
-   "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-falls-along-stocks-after-crypto-driven-haven-rally",
-   "d": "2026-12-04",
-   "q": "businesstimes.com.sg",
-   "type": "finanz",
-   "c": null
   },
   {
    "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
@@ -284,12 +364,12 @@
    "c": null
   },
   {
-   "t": "S & P Warns AI Buildout Could Raise Credit Risks in 2027",
-   "u": "https://econotimes.com/S-P-Warns-AI-Buildout-Could-Raise-Credit-Risks-in-2027-1783285",
+   "t": "Ölpreise fallen : US - Rekordförderung drückt Brent und WTI",
+   "u": "http://www.soester-anzeiger.de/wirtschaft/oelpreise-fallen-us-rekordfoerderung-drueckt-brent-und-wti-zr-94622515.html",
    "d": "2026-12-04",
-   "q": "econotimes.com",
-   "type": "finanz",
-   "c": null
+   "q": "soester-anzeiger.de",
+   "type": "energie",
+   "c": "na"
   },
   {
    "t": "The end of American primacy : Dem agenda could include normalizing relations with Iran , pushing for Palestinian  state  * WorldNetDaily * by WND Staff",
@@ -297,6 +377,14 @@
    "d": "2026-12-03",
    "q": "wnd.com",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Eurozone : Erzeugerpreise steigen um 13 , 1 Prozent",
+   "u": "https://www.trend.at/news/eurozone-starkster-anstieg-der-erzeugerpreise-seit",
+   "d": "2026-12-03",
+   "q": "trend.at",
+   "type": "finanz",
    "c": null
   },
   {
@@ -321,6 +409,22 @@
    "d": "2026-12-03",
    "q": "onvista.de",
    "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "IRW - News : SOUTHERN SILVER EXPLORATION CORP : Santacruz Silver übernimmt Southern Silver und schafft damit einen wachstumsorientierten lateinamerikanischen Silberproduzenten",
+   "u": "https://www.onvista.de/news/2026/12-03-irw-news-southern-silver-exploration-corp-santacruz-silver-uebernimmt-southern-silver-und-schafft-damit-einen-wachstumsorientierten-lateinamerikanischen-silberproduzenten-0-10-26586143",
+   "d": "2026-12-03",
+   "q": "onvista.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Devisen : Eurokurs gibt weiter nach - Starke US - Konjunkturdaten",
+   "u": "https://www.onvista.de/news/2026/12-03-devisen-eurokurs-gibt-weiter-nach-starke-us-konjunkturdaten-0-10-26586139",
+   "d": "2026-12-03",
+   "q": "onvista.de",
+   "type": "finanz",
    "c": "na"
   },
   {
@@ -841,46 +945,6 @@
    "d": "2026-12-01",
    "q": "kitco.com",
    "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Energie in Herzberg : So macht sich Sanddorn vom Erdgas unabhängig",
-   "u": "https://www.lr-online.de/lausitz/herzberg/energie-in-herzberg-so-macht-sich-sanddorn-vom-erdgas-unabhaengig-79716106.html",
-   "d": "2026-11-30",
-   "q": "lr-online.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "S & P 500 bis Ende 2027 : Was das UBS - Kursziel von 8 . 200 Punkten für Anleger bedeutet",
-   "u": "https://www.finanzen.net/nachricht/aktien/chancen-und-risiken-aktien-prognose-2027-ubs-sieht-den-s-p-500-bei-8-200-punkten-bleibt-aber-vorsichtig-00-16090336",
-   "d": "2026-11-30",
-   "q": "finanzen.net",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "LNG buildout could mean $19B annual boost to Canada GDP , report says",
-   "u": "https://www.cbc.ca/news/canada/calgary/lng-exports-bc-alberta-9.7442119",
-   "d": "2026-11-30",
-   "q": "cbc.ca",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "KN Energies signs term sheet for minority stake in Vietnamese LNG station",
-   "u": "https://vir.com.vn/kn-energies-signs-term-sheet-for-minority-stake-in-vietnamese-lng-station-166144.html",
-   "d": "2026-11-30",
-   "q": "vir.com.vn",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Höhere Lebensversicherungszinsen - Allianz über vier Prozent",
-   "u": "http://www.kreisbote.de/wirtschaft/hoehere-lebensversicherungszinsen-allianz-ueber-vier-prozent-zr-94614690.html",
-   "d": "2026-11-30",
-   "q": "kreisbote.de",
-   "type": "finanz",
    "c": null
   }
  ]
