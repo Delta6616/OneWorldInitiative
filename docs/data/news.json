@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-06T14:33:05Z",
+ "stand": "2026-12-06T19:12:26Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Nikolaus & Co .: Schokolade bleibt ein teurer Spaß",
+   "u": "https://orf.at/stories/3449007/",
+   "d": "2026-12-06",
+   "q": "orf.at",
+   "type": "rohstoffe",
+   "c": "na"
+  },
   {
    "t": "Five More Oil Tankers Explode In Eastern Strait Of Hormuz On Saturday : IRGC",
    "u": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc",
