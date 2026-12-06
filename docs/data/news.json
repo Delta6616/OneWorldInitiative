@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-06T01:38:38Z",
+ "stand": "2026-12-06T10:14:54Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Five More Oil Tankers Explode In Eastern Strait Of Hormuz On Saturday : IRGC",
+   "u": "https://www.zerohedge.com/geopolitical/five-more-oil-tankers-explode-eastern-strait-hormuz-saturday-irgc",
+   "d": "2026-12-05",
+   "q": "zerohedge.com",
+   "type": "logistik",
+   "c": "as"
+  },
   {
    "t": "Irankrieg : Trumps Haltung verschärft Risiken für die US - Landwirtschaft",
    "u": "https://www.topagrar.com/markt/news/irankrieg-trumps-haltung-verscharft-risiken-fur-die-us-landwirtschaft-20031894.html",
@@ -18,6 +26,14 @@
    "q": "topagrar.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
+   "u": "https://www.theyeshivaworld.com/news/israel-news/2632604/iran-standoff-foreign-minister-admits-u-s-sanctions-are-hurting-tehran-warns-renewed-war-could-erupt-at-any-moment.html",
+   "d": "2026-12-05",
+   "q": "theyeshivaworld.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Spüle reinigen in der Küche : Hausmittel für den schnellen Glanz",
@@ -52,6 +68,14 @@
    "c": null
   },
   {
+   "t": "Strompreis - Explosion an Strombörse : Was Kunden wissen müssen",
+   "u": "https://www.hna.de/verbraucher/strompreis-explosion-an-stromboerse-was-kunden-wissen-muessen-94624739.html",
+   "d": "2026-12-05",
+   "q": "hna.de",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "US F - 16 aircraft downed near Hormuz : What happened and how ?",
    "u": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
    "d": "2026-12-05",
@@ -76,6 +100,14 @@
    "c": "as"
   },
   {
+   "t": "Strompreis - Rekord an der Börse : Bis zu 1 Euro pro kWh",
+   "u": "http://www.fnp.de/verbraucher/strompreis-rekord-an-der-boerse-bis-zu-euro-pro-kwh-zr-94624690.html",
+   "d": "2026-12-05",
+   "q": "fnp.de",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "EZB - Forschungschef : Europas Techbranche besser als ihr Ruf - Wirtschaft",
    "u": "https://www.zvw.de/mehr-nachrichten/wirtschaft/ezb-forschungschef-europas-techbranche-besser-als-ihr-ruf_arid-1107681",
    "d": "2026-12-04",
@@ -90,6 +122,14 @@
    "q": "winnipegfreepress.com",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "Ukraine - Krieg : Westen will stärker gegen Russlands Schattenflotte vorgehen",
+   "u": "https://www.volksstimme.de/deutschland-und-welt/politik/westen-will-starker-gegen-russlands-schattenflotte-vorgehen-4367708",
+   "d": "2026-12-04",
+   "q": "volksstimme.de",
+   "type": "politik",
+   "c": "eu"
   },
   {
    "t": "Gold holds gains as AI - driven crypto rout revives haven demand",
@@ -132,6 +172,14 @@
    "c": null
   },
   {
+   "t": "Westen will stärker gegen Russlands Schattenflotte vorgehen",
+   "u": "https://www.schwaebische.de/politik/westen-will-staerker-gegen-russlands-schattenflotte-vorgehen-5058942",
+   "d": "2026-12-04",
+   "q": "schwaebische.de",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
    "t": "Rekord : Fast zwei Drittel des Stroms aus erneuerbaren Energien",
    "u": "https://www.rundschau-online.de:443/wirtschaft/rekord-fast-zwei-drittel-des-stroms-aus-erneuerbaren-energien-1432269",
    "d": "2026-12-04",
@@ -169,14 +217,6 @@
    "d": "2026-12-04",
    "q": "noz.de",
    "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Westen will stärker gegen Russlands Schattenflotte vorgehen",
-   "u": "https://www.noz.de/deutschland-welt/politik/artikel/westen-will-staerker-gegen-russlands-schattenflotte-vorgehen-51846945",
-   "d": "2026-12-04",
-   "q": "noz.de",
-   "type": "energie",
    "c": "eu"
   },
   {
