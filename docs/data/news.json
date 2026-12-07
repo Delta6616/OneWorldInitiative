@@ -1,8 +1,24 @@
 {
- "stand": "2026-12-06T19:12:26Z",
+ "stand": "2026-12-07T01:52:31Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+   "u": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+   "d": "2026-12-06",
+   "q": "fool.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "easyJet confirms  maximum of 2 rule  for hand luggage item on flights",
+   "u": "https://www.express.co.uk/travel/articles/2272040/easyjet-confirms-maximum-2-rule",
+   "d": "2026-12-06",
+   "q": "express.co.uk",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Nikolaus & Co .: Schokolade bleibt ein teurer Spaß",
    "u": "https://orf.at/stories/3449007/",
@@ -10,6 +26,14 @@
    "q": "orf.at",
    "type": "rohstoffe",
    "c": "na"
+  },
+  {
+   "t": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+   "u": "http://www.jpost.com/middle-east/iran-news/article-917289",
+   "d": "2026-12-06",
+   "q": "jpost.com",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Five More Oil Tankers Explode In Eastern Strait Of Hormuz On Saturday : IRGC",
@@ -34,6 +58,14 @@
    "q": "topagrar.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Pipeline feeding xAI Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes 3 . 4 - mile plume equals the emissions of 3 , 900 cars",
+   "u": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+   "d": "2026-12-05",
+   "q": "tomshardware.com",
+   "type": "energie",
+   "c": "na"
   },
   {
    "t": "IRAN STANDOFF : Foreign Minister Admits U . S . Sanctions Are Hurting Tehran , Warns Renewed War Could Erupt At Any Moment",
@@ -81,6 +113,22 @@
    "d": "2026-12-05",
    "q": "hna.de",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Hungary plans to end Russian natural gas imports by November 2027",
+   "u": "https://www.azernews.az/region/268748.html",
+   "d": "2026-12-05",
+   "q": "azernews.az",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "What $5 , 000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+   "u": "https://www.aol.com/articles/5-000-invested-enterprise-products-202002000.html",
+   "d": "2026-12-05",
+   "q": "aol.com",
+   "type": "energie",
    "c": null
   },
   {
@@ -148,12 +196,28 @@
    "c": "eu"
   },
   {
+   "t": "Looking back to El Nino events in recent times",
+   "u": "https://www.thenational.com.pg/looking-back-to-el-nino-events-in-recent-times/",
+   "d": "2026-12-04",
+   "q": "thenational.com.pg",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Gold holds gains as AI - driven crypto rout revives haven demand",
    "u": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
    "d": "2026-12-04",
    "q": "thehindubusinessline.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Crude oil price today : Brent futures fall as US production increases",
+   "u": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
+   "d": "2026-12-04",
+   "q": "thehindubusinessline.com",
+   "type": "energie",
+   "c": "na"
   },
   {
    "t": "Lost Places - Panama Nazi Conspiracy",
@@ -210,6 +274,14 @@
    "q": "prokerala.com",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Trump says Keystone XL pipeline will be completed as he signs permitting overhaul",
+   "u": "https://www.prokerala.com/news/articles/a1844550.html",
+   "d": "2026-12-04",
+   "q": "prokerala.com",
+   "type": "energie",
+   "c": "na"
   },
   {
    "t": "Rain expandiert nach Europa und bietet seine Dienste über eine globale Plattform in mehr als 100 Ländern an",
@@ -425,6 +497,30 @@
    "d": "2026-12-04",
    "q": "jamestown.org",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Where to Find Every New Resource in Subnautica 2 Early Access 2 . 0",
+   "u": "https://hardcoregamer.com/subnautica-2-new-resources-tar-trek-update/",
+   "d": "2026-12-04",
+   "q": "hardcoregamer.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "US Congress embraces oversight of Nvidia after years of deference to Trump",
+   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump/articleshow/136437438.cms",
+   "d": "2026-12-04",
+   "q": "economictimes.indiatimes.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Rewriting ASEAN AI order after the Nvidia scandal - Academia",
+   "u": "http://www.thejakartapost.com/opinion/2026/12/04/rewriting-aseans-ai-order-after-the-nvidia-scandal",
+   "d": "2026-12-04",
+   "q": "thejakartapost.com",
+   "type": "politik",
    "c": null
   },
   {
@@ -809,206 +905,6 @@
    "d": "2026-12-02",
    "q": "goskagit.com",
    "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Why toy prices are rising at an unusually high rate",
-   "u": "https://www.wesh.com/article/why-toy-prices-are-rising-at-an-unusually-high-rate/74570063",
-   "d": "2026-12-01",
-   "q": "wesh.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Iran vows to break US blockade as Trump holds back on strikes",
-   "u": "https://www.washingtonexaminer.com/news/world/4817632/iran-vows-break-us-blockade-trump-holds-back-strikes-urges-israel-to-refrain-too/",
-   "d": "2026-12-01",
-   "q": "washingtonexaminer.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Weak Australian dollar and Black Sea issues buoy grain prices | The Land",
-   "u": "https://www.theland.com.au/story/9401491/weak-australian-dollar-and-black-sea-issues-buoy-grain-prices/",
-   "d": "2026-12-01",
-   "q": "theland.com.au",
-   "type": "rohstoffe",
-   "c": "oc"
-  },
-  {
-   "t": "Energy Minister Says Beijing Wants Canadian Energy to Help China  Win  AI Race",
-   "u": "https://www.theepochtimes.com/world/energy-minister-says-beijing-wants-canadian-energy-to-help-china-win-ai-race-6131146",
-   "d": "2026-12-01",
-   "q": "theepochtimes.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Trump Admin Warns US Businesses of Growing Risks in China",
-   "u": "https://www.theepochtimes.com/china/trump-admin-warns-us-businesses-of-growing-risks-in-china-over-new-decrees-6131261",
-   "d": "2026-12-01",
-   "q": "theepochtimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Nach Bankenskandal : Paraguays frühere First Lady festgenommen",
-   "u": "https://www.stuttgarter-nachrichten.de/politik/nach-bankenskandal-paraguays-fruehere-first-lady-festgenommen-79806445.html",
-   "d": "2026-12-01",
-   "q": "stuttgarter-nachrichten.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "SolarMars Cyber - Week - Angebot : Balkonkraftwerk mit 5 - kWh - Anker - Speicher jetzt 970 € reduziert",
-   "u": "https://www.rundschau-online.de:443/shoppingwelt/solarmars-black-week-angebot-balkonkraftwerk-mit-5-kwh-anker-speicher-jetzt-970-reduziert-6-1425330",
-   "d": "2026-12-01",
-   "q": "rundschau-online.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "GRAND THEFT GAMBLING : YIELD SEC - Gründer ISMAIL VALI gründet GAMBLING INTEL , um die unregulierte Online - Glücksspielwirtschaft mit einem Volumen von 5 , 9 Billionen US - Dollar anzugehen .",
-   "u": "https://www.prnewswire.com/news-releases/grand-theft-gambling-yield-sec-grunder-ismail-vali-grundet-gambling-intel-um-die-unregulierte-online-glucksspielwirtschaft-mit-einem-volumen-von-5-9-billionen-us-dollar-anzugehen-302953201.html",
-   "d": "2026-12-01",
-   "q": "prnewswire.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Warum der Diesel - Ersatz HVO100 teurer als fossiler Diesel ist",
-   "u": "https://www.mdr.de/ratgeber/mobilitaet/klima-kraftstoff-teurer,hvo100-diesel-100.html",
-   "d": "2026-12-01",
-   "q": "mdr.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "SolarMars Black - Week - Angebot : Balkonkraftwerk mit 5 - kWh - Anker - Speicher jetzt 970 € reduziert",
-   "u": "https://www.ksta.de:443/shoppingwelt/solarmars-black-week-angebot-balkonkraftwerk-mit-5-kwh-anker-speicher-jetzt-970-reduziert-5-1425330",
-   "d": "2026-12-01",
-   "q": "ksta.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Trump threats and trade wars have united Canada like never before , former prime ministers say",
-   "u": "https://www.hindustantimes.com/world-news/trumps-threats-trade-war-have-united-canada-like-never-before-former-prime-ministers-say-101796102877241.html",
-   "d": "2026-12-01",
-   "q": "hindustantimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "EZB - Präsidentin : Lagarde soll am Freitag zur WEF - Präsidentin gewählt werden",
-   "u": "https://www.handelsblatt.com/politik/international/ezb-praesidentin-lagarde-soll-am-freitag-zur-wef-praesidentin-gewaehlt-werden/100274087.html",
-   "d": "2026-12-01",
-   "q": "handelsblatt.com",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Inflation : Preise im Euro - Raum steigen im November um 3 , 7 Prozent",
-   "u": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-preise-im-euro-raum-steigen-im-november-um-37-prozent/100271254.html",
-   "d": "2026-12-01",
-   "q": "handelsblatt.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Referenzzinssatz bleibt bei 1 , 25 Prozent",
-   "u": "https://www.fuw.ch/referenzzinssatz-bleibt-bei-1-25-prozent-462770095707",
-   "d": "2026-12-01",
-   "q": "fuw.ch",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "WA soft wheat draws Chinese interest as Asian demand grows | Farm Weekly",
-   "u": "https://www.farmweekly.com.au/story/9400583/wa-soft-wheat-draws-chinese-interest-as-asian-demand-grows/",
-   "d": "2026-12-01",
-   "q": "farmweekly.com.au",
-   "type": "rohstoffe",
-   "c": "as"
-  },
-  {
-   "t": "US  impressed  with Singapore export control cooperation",
-   "u": "https://www.businesstimes.com.sg/singapore/us-impressed-singapores-export-control-cooperation",
-   "d": "2026-12-01",
-   "q": "businesstimes.com.sg",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "5 Prozent Zinsen bei Trade Republic : Das müssen Sparer zum Tagesgeld wissen",
-   "u": "https://www.boerse-online.de/nachrichten/geldundvorsorge/5-prozent-zinsen-bei-trade-republic-das-muessen-sparer-zum-tagesgeld-wissen-20456708.html",
-   "d": "2026-12-01",
-   "q": "boerse-online.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Dangote - Raffinerie : Grter Börsengang Afrikas",
-   "u": "https://orf.at/stories/3449782/",
-   "d": "2026-12-01",
-   "q": "orf.at",
-   "type": "energie",
-   "c": "af"
-  },
-  {
-   "t": "Trump urges Israel to delay Iran strikes as Tehran warns of economic retaliation",
-   "u": "https://komonews.com/news/nation-world/trump-urges-israel-to-delay-iran-strikes-as-tehran-warns-of-economic-retaliation-netanyahu",
-   "d": "2026-12-01",
-   "q": "komonews.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Alvopetro Announces Amended Loan",
-   "u": "https://investingnews.com/alvopetro-announces-amended-loan/",
-   "d": "2026-12-01",
-   "q": "investingnews.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Gigabyte Says Blackwell Racks Were Shipped to Malaysia Under an Export License",
-   "u": "https://econotimes.com/Gigabyte-Says-Blackwell-Racks-Were-Shipped-to-Malaysia-Under-an-Export-License-1781938",
-   "d": "2026-12-01",
-   "q": "econotimes.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Japan is Just  Months  Away From Running Out of a Critical Rare Earth Mineral . Here Why Rare Earths are Becoming AI Biggest Bottleneck .",
-   "u": "https://247wallst.com/investing/2026/10/21/japan-is-just-months-away-from-running-out-of-a-critical-rare-earth-mineral-heres-why-rare-earths-are-becoming-ais-biggest-bottleneck/",
-   "d": "2026-12-01",
-   "q": "247wallst.com",
-   "type": "rohstoffe",
-   "c": "as"
-  },
-  {
-   "t": "More Hormuz Cat -&- Mouse : US Strikes IRGC Mine - Laying Vessel Amid Fresh Tanker Explosions",
-   "u": "http://www.zerohedge.com/geopolitical/more-hormuz-cat-and-mouse-us-strikes-irgc-mine-laying-vessel-amid-more-tanker",
-   "d": "2026-12-01",
-   "q": "zerohedge.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Yemen : The 2026 Yemen War",
-   "u": "http://www.strategypage.com/%5Cqnd%5Cyemen%5Carticles%5C20261129110839.aspx",
-   "d": "2026-12-01",
-   "q": "strategypage.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "When the government becomes a shareholder : How to read a State deal in a mining stock",
-   "u": "http://www.kitco.com/opinion/2026-12-01/when-government-becomes-shareholder-how-read-state-deal-mining-stock",
-   "d": "2026-12-01",
-   "q": "kitco.com",
-   "type": "rohstoffe",
    "c": null
   }
  ]
