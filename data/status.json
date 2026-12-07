@@ -1,37 +1,35 @@
 {
  "worldbank": {
   "ok": true,
-  "zeit": "2026-12-06T14:29:28Z",
+  "zeit": "2026-12-07T17:11:15Z",
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 27975,
   "warnungen": []
  },
  "portwatch": {
   "ok": true,
-  "zeit": "2026-12-06T14:29:38Z",
+  "zeit": "2026-12-07T17:11:28Z",
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 89376,
   "warnungen": []
  },
  "gdelt": {
   "ok": true,
-  "zeit": "2026-12-07T11:19:27Z",
-  "neu_oder_geaendert": 14,
-  "zeilen_gesamt": 1846,
+  "zeit": "2026-12-07T17:12:10Z",
+  "neu_oder_geaendert": 22,
+  "zeilen_gesamt": 1868,
   "warnungen": [
-   "energie/english: HTTP 429",
-   "finanz/english: HTTP 429",
+   "politik/english: HTTP 429",
    "rohstoffe/english: HTTP 429",
    "logistik/german: HTTP 429",
    "energie/german: HTTP 429",
-   "finanz/german: HTTP 429",
    "politik/german: HTTP 429",
    "rohstoffe/german: HTTP 429"
   ]
  },
  "rohstoffe": {
   "ok": true,
-  "zeit": "2026-12-06T14:29:47Z",
+  "zeit": "2026-12-07T17:11:41Z",
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 6851,
   "warnungen": []

@@ -1,14 +1,118 @@
 {
- "stand": "2026-12-07T11:22:09Z",
+ "stand": "2026-12-07T17:15:18Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
+   "u": "https://www.wmal.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
+   "d": "2026-12-07",
+   "q": "wmal.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Hydrogen pipeline leak , fire closes parts of Rotterdam port",
+   "u": "https://www.wgal.com/article/hydrogen-pipeline-leak-firerotterdam-port-halts-trains/74627294",
+   "d": "2026-12-07",
+   "q": "wgal.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Konsumkredite auf Rekordkurs : Österreicher achten auf Kosten und persönliche Beratung",
+   "u": "https://www.ots.at/presseaussendung/OTS_20261207_OTS0010/konsumkredite-auf-rekordkurs-oesterreicher-achten-auf-kosten-und-persoenliche-beratung",
+   "d": "2026-12-07",
+   "q": "ots.at",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Im Überblick : Beliebte Aktien -/ Index - Anleihen der LBBW",
+   "u": "https://www.onvista.de/news/2026/12-07-im-ueberblick-beliebte-aktien-index-anleihen-der-lbbw-0-51-26587967",
+   "d": "2026-12-07",
+   "q": "onvista.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "VPF vs fixed deposits : Where should salaried investors invest ₹1 lakh for better returns over 10 , 20 and 30 years ?",
+   "u": "https://www.livemint.com/money/personal-finance/vpf-vs-fixed-deposits-where-should-salaried-investors-invest-1-lakh-for-better-returns-over-10-20-and-30-years-11796641601287.html",
+   "d": "2026-12-07",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Search Funds : Wie junge Manager Mittelständler ohne Erben übernehmen",
+   "u": "https://www.handelsblatt.com/unternehmen/mittelstand/search-funds-wie-junge-manager-mittelstaendler-ohne-erben-uebernehmen/100272132.html",
+   "d": "2026-12-07",
+   "q": "handelsblatt.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Bulls Extend Winning Streak As Sensex Surges 681 Points , Nifty Eyes 26 , 000 Amid IT - Led Rally",
+   "u": "https://www.freepressjournal.in/business/bulls-extend-winning-streak-as-sensex-surges-681-points-nifty-eyes-26000-amid-it-led-rally",
+   "d": "2026-12-07",
+   "q": "freepressjournal.in",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "What is happening in the US Treasury bond market ?",
+   "u": "https://www.aol.com/articles/happening-us-treasury-bond-market-110059000.html",
+   "d": "2026-12-07",
+   "q": "aol.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
+   "u": "https://www.aol.com/articles/ftse-100-near-record-highs-110401000.html",
+   "d": "2026-12-07",
+   "q": "aol.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "AM Markets Need to Know : Trump demands Fed rate cuts , Blue Origin raises $10B , and more",
+   "u": "https://seekingalpha.com/news/4679883-am-markets-need-to-know-trump-demands-fed-rate-cuts-blue-origin-raises-10b-and-more",
+   "d": "2026-12-07",
+   "q": "seekingalpha.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Nigeria $1 Billion Azikel Refinery targets March 2027 start as state oil firm takes bulk of output",
+   "u": "https://nationalaccordnewspaper.com/nigerias-1-billion-azikel-refinery-targets-march-2027-start-as-state-oil-firm-takes-bulk-of-output/",
+   "d": "2026-12-07",
+   "q": "nationalaccordnewspaper.com",
+   "type": "energie",
+   "c": "af"
+  },
+  {
+   "t": "QatarEnergy North Field West Expansion Faces",
+   "u": "https://aogdigital.com/news/544829-qatarenergys-north-field-west-expansion-faces-hormuzrelated-setback",
+   "d": "2026-12-07",
+   "q": "aogdigital.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "Indian Oil board approves four green energy , refining and petrochemical projects worth Rs 16 , 649 crore",
+   "u": "http://www.calcuttanews.net/news/279485465/indian-oil-board-approves-four-green-energy-refining-and-petrochemical-projects-worth-rs-16649-crore",
+   "d": "2026-12-07",
+   "q": "calcuttanews.net",
+   "type": "energie",
+   "c": "as"
+  },
   {
    "t": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
    "u": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
    "d": "2026-12-06",
    "q": "theguardian.com",
-   "type": "logistik",
+   "type": "energie",
    "c": "as"
   },
   {
@@ -17,6 +121,14 @@
    "d": "2026-12-06",
    "q": "sundaytimes.lk",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Rate hike respite on the cards as economic risks remain",
+   "u": "https://www.standard.net.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+   "d": "2026-12-06",
+   "q": "standard.net.au",
+   "type": "finanz",
    "c": null
   },
   {
@@ -124,6 +236,14 @@
    "c": "as"
   },
   {
+   "t": "India hikes rates sharply as inflation risks mount",
+   "u": "https://www.thedailystar.net/business/global-economy/news/india-hikes-rates-sharply-inflation-risks-mount-4353621",
+   "d": "2026-12-05",
+   "q": "thedailystar.net",
+   "type": "finanz",
+   "c": "as"
+  },
+  {
    "t": "Spüle reinigen in der Küche : Hausmittel für den schnellen Glanz",
    "u": "https://www.t-online.de/heim-garten/haushaltstipps/id_62394760/spuele-reinigen-in-der-kueche-hausmittel-fuer-den-schnellen-glanz.html",
    "d": "2026-12-05",
@@ -180,6 +300,14 @@
    "c": null
   },
   {
+   "t": "Geldanlage : Schweizer setzen auf Säule 3a und Sparkonto",
+   "u": "https://www.bilanz.ch/invest/geldanlage-schweizer-setzen-auf-saeule-3a-und-sparkonto/3e2qkrc",
+   "d": "2026-12-05",
+   "q": "bilanz.ch",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Hungary plans to end Russian natural gas imports by November 2027",
    "u": "https://www.azernews.az/region/268748.html",
    "d": "2026-12-05",
@@ -218,6 +346,14 @@
    "q": "krdo.com",
    "type": "rohstoffe",
    "c": "as"
+  },
+  {
+   "t": "Kenya Pipeline projects Sh93 . 68 billion over 25 ‑ year crude storage deal with Gulf Energy",
+   "u": "https://kenya-today.com/report-kenya-pipeline-projects-sh9368-billion-over-25year-crude-storage-deal-with-gulf-energy-38536/",
+   "d": "2026-12-05",
+   "q": "kenya-today.com",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Global Food Price Index Falls for Second Month as Maize and Sugar Prices Drop",
