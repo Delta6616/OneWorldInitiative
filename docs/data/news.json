@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T13:06:21Z",
+ "stand": "2026-12-08T16:54:14Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -60,6 +60,14 @@
    "c": null
   },
   {
+   "t": "Wer einen Hund hat , sollte jetzt bei Lidl reinschauen : Die Millionenidee hinter dem Flexxgrip - Halsband",
+   "u": "https://www.netzwelt.de/schnaeppchen/261806-hund-sollte-lidl-reinschauen-millionenidee-flexxgrip-halsband.html",
+   "d": "2026-12-07",
+   "q": "netzwelt.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Alle 3 bis 4 Wochen ins Nagelstudio ? Diese 4 Fehler können deine Nägel brüchig machen",
    "u": "https://www.myself.de/beauty/naegel/gelnaegel-fehler-bruechige-naegel-verursachen-c/",
    "d": "2026-12-07",
@@ -116,11 +124,27 @@
    "c": null
   },
   {
+   "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
+   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=abfjnrhi0a0030gn22el1csq62",
+   "d": "2026-12-07",
+   "q": "funkytaurusmedia.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
    "t": "Bulls Extend Winning Streak As Sensex Surges 681 Points , Nifty Eyes 26 , 000 Amid IT - Led Rally",
    "u": "https://www.freepressjournal.in/business/bulls-extend-winning-streak-as-sensex-surges-681-points-nifty-eyes-26000-amid-it-led-rally",
    "d": "2026-12-07",
    "q": "freepressjournal.in",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Diese Aktie steigt : +56 % in einer Woche und Armee - Aufträge aus Korea !",
+   "u": "https://www.boersennews.de/nachrichten/partner/mediafeed/diese-aktie-steigt-56-in-einer-woche-und-armee-auftraege-aus-korea/5381293/",
+   "d": "2026-12-07",
+   "q": "boersennews.de",
+   "type": "logistik",
    "c": null
   },
   {
@@ -234,6 +258,30 @@
    "q": "laola1.at",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "SolarMars Cyber - Week - Angebot : Balkonkraftwerk mit 5 - kWh - Anker - Speicher jetzt 970 € reduziert",
+   "u": "https://www.ksta.de:443/shoppingwelt/solarmars-black-week-angebot-balkonkraftwerk-mit-5-kwh-anker-speicher-jetzt-970-reduziert-11-1425330",
+   "d": "2026-12-06",
+   "q": "ksta.de:443",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Makita - Sale bei OTTO : Jetzt auf Werkzeug bis zu 61 % Rabatt im Baumarkt - und Garten - Angeboten entdeckt",
+   "u": "https://www.ksta.de:443/shoppingwelt/makita-werkzeug-otto-baumarkt-sale-angebote-198-1199254",
+   "d": "2026-12-06",
+   "q": "ksta.de:443",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Funky Taurus Media - Music Photo Agency & Products",
+   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=3&XTCsid=j3l2vl19kmd029brpnc6uoo575",
+   "d": "2026-12-06",
+   "q": "funkytaurusmedia.com",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
