@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T01:49:43Z",
+ "stand": "2026-12-08T13:06:21Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -44,12 +44,36 @@
    "c": null
   },
   {
+   "t": "EQS - News : Natives Olivenöl extra : Unaprol und France Olive Production gemeinsam für den Gesundheitsschutz und die Exzellenz der Lieferkette",
+   "u": "https://www.onvista.de/news/2026/12-07-eqs-news-natives-olivenoel-extra-unaprol-und-france-olive-production-gemeinsam-fuer-den-gesundheitsschutz-und-die-exzellenz-der-lieferkette-0-37-26588032",
+   "d": "2026-12-07",
+   "q": "onvista.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "Trump War on Friendly Fire Should Extend to Ukraine",
    "u": "https://www.newsweek.com/trump-war-friendly-fire-ukraine-russia-putin-12799425",
    "d": "2026-12-07",
    "q": "newsweek.com",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Alle 3 bis 4 Wochen ins Nagelstudio ? Diese 4 Fehler können deine Nägel brüchig machen",
+   "u": "https://www.myself.de/beauty/naegel/gelnaegel-fehler-bruechige-naegel-verursachen-c/",
+   "d": "2026-12-07",
+   "q": "myself.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees",
+   "u": "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html",
+   "d": "2026-12-07",
+   "q": "livemint.com",
+   "type": "politik",
+   "c": "as"
   },
   {
    "t": "VPF vs fixed deposits : Where should salaried investors invest ₹1 lakh for better returns over 10 , 20 and 30 years ?",
@@ -73,6 +97,22 @@
    "d": "2026-12-07",
    "q": "handelsblatt.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Niederlande : Großbrand mit Wasserstoff legt Hafen von Rotterdam lahm",
+   "u": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-hafen-von-rotterdam-lahm/100275648.html",
+   "d": "2026-12-07",
+   "q": "handelsblatt.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Immobilien : „ Höhere Gaspreise erreichen Haushalte oft erst verzögert",
+   "u": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-hoehere-gaspreise-erreichen-haushalte-oft-erst-verzoegert/100271996.html",
+   "d": "2026-12-07",
+   "q": "handelsblatt.com",
+   "type": "energie",
    "c": null
   },
   {
@@ -132,6 +172,14 @@
    "c": "as"
   },
   {
+   "t": "Russlands Wirtschaft im Visier : Ukraine plant Angriffe auf 600 Ziele",
+   "u": "http://www.merkur.de/politik/attacke-auf-wirtschaft-kiews-angriffsliste-ueber-600-ziele-in-russland-im-visier-zr-94626292.html",
+   "d": "2026-12-07",
+   "q": "merkur.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "Indian Oil board approves four green energy , refining and petrochemical projects worth Rs 16 , 649 crore",
    "u": "http://www.calcuttanews.net/news/279485465/indian-oil-board-approves-four-green-energy-refining-and-petrochemical-projects-worth-rs-16649-crore",
    "d": "2026-12-07",
@@ -161,6 +209,14 @@
    "d": "2026-12-06",
    "q": "standard.net.au",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Italien : 21 Millionen Olivenbäume gefällt – jetzt werden Avocados angebaut",
+   "u": "https://www.otz.de/wirtschaft/article413695901/italien-21-millionen-olivenbaeume-gefaellt-jetzt-werden-avocados-angebaut.html",
+   "d": "2026-12-06",
+   "q": "otz.de",
+   "type": "energie",
    "c": null
   },
   {
@@ -324,11 +380,27 @@
    "c": null
   },
   {
+   "t": "Cannabis - Rauchen wohl krebserregend : WHO stuft Risiko ein",
+   "u": "https://www.merkur.de/welt/cannabis-rauchen-wohl-krebserregend-who-stuft-risiko-ein-zr-94624729.html",
+   "d": "2026-12-05",
+   "q": "merkur.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Strompreis - Explosion an Strombörse : Was Kunden wissen müssen",
    "u": "https://www.hna.de/verbraucher/strompreis-explosion-an-stromboerse-was-kunden-wissen-muessen-94624739.html",
    "d": "2026-12-05",
    "q": "hna.de",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "„ Ich bin fast am Kotzen ! Opening zu „ Wetten , dass ..? schlägt Bill Kaulitz auf den Magen",
+   "u": "https://www.hna.de/leute/ich-bin-fast-am-kotzen-opening-zu-wetten-dass-schlaegt-bill-kaulitz-auf-den-magen-zr-94624727.html",
+   "d": "2026-12-05",
+   "q": "hna.de",
+   "type": "energie",
    "c": null
   },
   {
