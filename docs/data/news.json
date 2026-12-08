@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T17:15:18Z",
+ "stand": "2026-12-08T01:49:43Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -20,6 +20,14 @@
    "c": null
   },
   {
+   "t": "China vows to engage both US parties in Congress as chip curbs loom",
+   "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/china-vows-to-engage-both-us-parties-in-congress-as-chip-curbs-loom",
+   "d": "2026-12-07",
+   "q": "thestar.com.my",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Konsumkredite auf Rekordkurs : Österreicher achten auf Kosten und persönliche Beratung",
    "u": "https://www.ots.at/presseaussendung/OTS_20261207_OTS0010/konsumkredite-auf-rekordkurs-oesterreicher-achten-auf-kosten-und-persoenliche-beratung",
    "d": "2026-12-07",
@@ -36,12 +44,28 @@
    "c": null
   },
   {
+   "t": "Trump War on Friendly Fire Should Extend to Ukraine",
+   "u": "https://www.newsweek.com/trump-war-friendly-fire-ukraine-russia-putin-12799425",
+   "d": "2026-12-07",
+   "q": "newsweek.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "VPF vs fixed deposits : Where should salaried investors invest ₹1 lakh for better returns over 10 , 20 and 30 years ?",
    "u": "https://www.livemint.com/money/personal-finance/vpf-vs-fixed-deposits-where-should-salaried-investors-invest-1-lakh-for-better-returns-over-10-20-and-30-years-11796641601287.html",
    "d": "2026-12-07",
    "q": "livemint.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Ukraine - Verhandlungen : Wadephul und Rubio warnen vor Putin",
+   "u": "https://www.kreiszeitung.de/politik/ukraine-verhandlungen-wadephul-und-rubio-warnen-vor-putin-94626404.html",
+   "d": "2026-12-07",
+   "q": "kreiszeitung.de",
+   "type": "politik",
+   "c": "eu"
   },
   {
    "t": "Search Funds : Wie junge Manager Mittelständler ohne Erben übernehmen",
@@ -82,6 +106,14 @@
    "q": "seekingalpha.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Nvidia shares fall amid delayed SEC filing",
+   "u": "https://seekingalpha.com/news/4679878-nvidia-shares-fall-amid-delayed-sec-filing",
+   "d": "2026-12-07",
+   "q": "seekingalpha.com",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "Nigeria $1 Billion Azikel Refinery targets March 2027 start as state oil firm takes bulk of output",
@@ -137,6 +169,14 @@
    "d": "2026-12-06",
    "q": "netnewsledger.com",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Durchgehend gelogen : Ganzer Bericht im City - Fall veröffentlicht",
+   "u": "https://www.laola1.at/de/red/fussball/international/england/premier-league/news/-durchgehend-gelogen---ganzer-bericht-im-city-fall-veroeffentlicht/",
+   "d": "2026-12-06",
+   "q": "laola1.at",
+   "type": "politik",
    "c": null
   },
   {
@@ -929,214 +969,6 @@
    "d": "2026-12-03",
    "q": "thejakartapost.com",
    "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Texas industry lauds DOE increasing LNG exports from Corpus",
-   "u": "https://www.wyomingnewsnow.tv/news/national/texas-industry-lauds-doe-increasing-lng-exports-from-corpus/article_69140a9b-8e55-5fdf-b60b-6617c9abeab8.html",
-   "d": "2026-12-02",
-   "q": "wyomingnewsnow.tv",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Ölpreise sinken - Welche Folgen das für Sprit und Heizöl hat",
-   "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b0f919639eb86163fa32b62/oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat.html",
-   "d": "2026-12-02",
-   "q": "welt.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Mallorca führt eine neue Gebühr ein : Das gilt ab 2027 für Urlauber",
-   "u": "https://www.t-online.de/mobilitaet/aktuelles/id_101554466/mallorca-fuehrt-eine-neue-gebuehr-ein-das-gilt-ab-2027-fuer-urlauber.html",
-   "d": "2026-12-02",
-   "q": "t-online.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Wann sinken die Heizkosten wieder",
-   "u": "https://www.proplanta.de/agrar-nachrichten/energie/wann-sinken-die-heizkosten-wieder_article1796190130.html",
-   "d": "2026-12-02",
-   "q": "proplanta.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Mecklenburg - Vorpommern : Vermieter warnen vor weiter steigenden Heizkosten",
-   "u": "https://www.n-tv.de/regionales/mecklenburg-vorpommern/Vermieter-warnen-vor-weiter-steigenden-Heizkosten-id31600695.html",
-   "d": "2026-12-02",
-   "q": "n-tv.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Energy Fuels reaches rare earth magnets milestone at White Mesa Mill in Utah",
-   "u": "https://www.mining.com/energy-fuels-reaches-rare-earth-magnets-milestone-at-white-mesa-mill-in-utah/",
-   "d": "2026-12-02",
-   "q": "mining.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "US issues warning for American businesses operating with or doing business in China",
-   "u": "https://www.ktvu.com/news/us-issues-warning-american-businesses-china",
-   "d": "2026-12-02",
-   "q": "ktvu.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Rancho Cordova auto parts fire complicated by batteries",
-   "u": "https://www.kcra.com/article/rancho-cordova-auto-parts-fire-lithium-batteries/74581730",
-   "d": "2026-12-02",
-   "q": "kcra.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Eon Resources Inc . ( EONR ) - Insider Monkey",
-   "u": "https://www.insidermonkey.com/insider-trading/company/eon+resources+inc/1842556/",
-   "d": "2026-12-02",
-   "q": "insidermonkey.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Russland importiert Benzin aus Ägypten nach Drohnenangriffen",
-   "u": "https://www.hna.de/wirtschaft/raffinerien-russland-importiert-benzin-aegypten-drohnenangriffe-ukraine-krieg-oelindustrie-zr-94616784.html",
-   "d": "2026-12-02",
-   "q": "hna.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "China beschränkt Export humanoider Roboter sowie einiger Bauteile und Software",
-   "u": "https://www.heise.de/news/China-beschraenkt-Export-humanoider-Roboter-sowie-einiger-Bauteile-und-Software-11545227.html",
-   "d": "2026-12-02",
-   "q": "heise.de",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Energie : Ölpreise sinken - Welche Folgen das für Sprit und Heizöl hat",
-   "u": "https://www.handelsblatt.com/politik/deutschland/energie-oelpreise-sinken-welche-folgen-das-fuer-sprit-und-heizoel-hat/100274306.html",
-   "d": "2026-12-02",
-   "q": "handelsblatt.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
-   "u": "https://www.emirates247.com/business/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz/8379",
-   "d": "2026-12-02",
-   "q": "emirates247.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "China pushes back after US warns of growing risks for American firms",
-   "u": "https://www.dailyexcelsior.com/china-pushes-back-after-us-warns-of-growing-risks-for-american-firms/",
-   "d": "2026-12-02",
-   "q": "dailyexcelsior.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Realty Income Aktie : Abraham räumt Ende 2026 den Posten",
-   "u": "https://www.boerse-express.com/news/articles/realty-income-aktie-abraham-raeumt-ende-2026-den-posten-968605",
-   "d": "2026-12-02",
-   "q": "boerse-express.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "10 , 3 Milliarden Euro für Russlands LNG : EU - Importe aus Yamal explodieren – Verbot in 30 Tagen",
-   "u": "https://www.berliner-zeitung.de:443/article/103-milliarden-euro-fuer-russlands-lng-eu-importe-aus-yamal-explodieren-verbot-in-31-tagen-10656179",
-   "d": "2026-12-02",
-   "q": "berliner-zeitung.de:443",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Commerce group head downplays threat of trade war from latest Trump tariffs",
-   "u": "https://www.asiaone.com:443/world/commerce-group-head-downplays-threat-trade-war-latest-trump-tariffs",
-   "d": "2026-12-02",
-   "q": "asiaone.com:443",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "China says US business risk advisory distorts facts",
-   "u": "https://www.asiaone.com:443/china/china-says-us-business-risk-advisory-distorts-facts",
-   "d": "2026-12-02",
-   "q": "asiaone.com:443",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Wont be stealing our jobs anymore : Trump hails tariffs , says US factories booming",
-   "u": "https://timesofindia.indiatimes.com/business/international-business/wont-be-stealing-our-jobs-anymore-trump-hails-tariffs-says-us-factories-booming/articleshow/136360007.cms",
-   "d": "2026-12-02",
-   "q": "timesofindia.indiatimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "How soaring diesel prices have raised costs across the US oil patch  | Peak Oil News and Message Boards",
-   "u": "https://peakoil.com/production/how-soaring-diesel-prices-have-raised-costs-across-the-us-oil-patch",
-   "d": "2026-12-02",
-   "q": "peakoil.com",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "ExxonMobil Eyes Record Output and $20 Billion in Buybacks for 2027",
-   "u": "https://oilprice.com/Company-News/ExxonMobil-Eyes-Record-Output-and-20-Billion-in-Buybacks-for-2027.html",
-   "d": "2026-12-02",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "BP Expands Venezuelan Offshore Portfolio With New Exploration License",
-   "u": "https://oilprice.com/Company-News/BP-Expands-Venezuelan-Offshore-Portfolio-With-New-Exploration-License.html",
-   "d": "2026-12-02",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": "sa"
-  },
-  {
-   "t": "U . S . Agencies Warn China Decrees Raise Legal Risks for American Firms",
-   "u": "https://econotimes.com/U-S-Agencies-Warn-China-Decrees-Raise-Legal-Risks-for-American-Firms-1782388",
-   "d": "2026-12-02",
-   "q": "econotimes.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "India , France need stronger naval coordination amid West Asia conflict : French admiral",
-   "u": "https://economictimes.indiatimes.com/news/defence/india-france-need-stronger-naval-coordination-amid-west-asia-conflict-french-admiral/articleshow/136360843.cms",
-   "d": "2026-12-02",
-   "q": "economictimes.indiatimes.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Punjab keeps sufficient wheat stocks until next harvest",
-   "u": "https://dailytimes.com.pk/1589971/punjab-keeps-sufficient-wheat-stocks-until-next-harvest/",
-   "d": "2026-12-02",
-   "q": "dailytimes.com.pk",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Oil is still flowing from the Mideast . But the situation is fragile and vulnerable to escalation",
-   "u": "http://www.goskagit.com/news/world/oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile-and-vulnerable-to/article_ed34fa57-a515-526b-bc7f-dc2cb22bd86e.html",
-   "d": "2026-12-02",
-   "q": "goskagit.com",
-   "type": "logistik",
    "c": null
   }
  ]
