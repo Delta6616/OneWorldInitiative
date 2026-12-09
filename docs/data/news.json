@@ -1,14 +1,46 @@
 {
- "stand": "2026-12-09T00:02:31Z",
+ "stand": "2026-12-09T11:02:48Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Schluss mit Begrenzungskabel und Rasenmähen : Praktisches Weihnachtsgeschenk mit Testnote 1 , 6 bei Amazon reduziert",
+   "u": "https://www.netzwelt.de/schnaeppchen/261850-schluss-begrenzungskabel-rasenmaehen-praktisches-weihnachtsgeschenk-testnote-16-amazon-reduziert.html",
+   "d": "2026-12-09",
+   "q": "netzwelt.de",
+   "type": "logistik",
+   "c": "sa"
+  },
+  {
+   "t": "Iran - Krieg : CIA erwartet Totalausfall der Öleinnahmen",
+   "u": "https://www.kreiszeitung.de/wirtschaft/iran-krieg-cia-erwartet-totalausfall-der-oeleinnahmen-zr-94629879.html",
+   "d": "2026-12-09",
+   "q": "kreiszeitung.de",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Weihnachtspakete rechtzeitig verschicken",
+   "u": "https://wien.orf.at/stories/3382821/",
+   "d": "2026-12-09",
+   "q": "wien.orf.at",
+   "type": "logistik",
+   "c": null
+  },
   {
    "t": "Record Natural Gas Output Could Ease Farm Costs",
    "u": "https://www.rfdtv.com/record-natural-gas-output-could-ease-farm-costs",
    "d": "2026-12-08",
    "q": "rfdtv.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Stimmung in der maritimen Wirtschaft hellt sich auf",
+   "u": "https://www.noz.de/deutschland-welt/niedersachsen/artikel/stimmung-in-der-maritimen-wirtschaft-hellt-sich-auf-51868414",
+   "d": "2026-12-08",
+   "q": "noz.de",
+   "type": "logistik",
    "c": null
   },
   {
@@ -42,6 +74,14 @@
    "q": "mining.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Tilray Brands , Inc .: Tilray stärkt europäische Marktführerschaft und baut Präsenz im italienischen öffentlichen Gesundheitswesen durch Zuschlag bei Ausschreibung für medizinisches Cannabis in der Toskana aus",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70334965-tilray-brands-inc-tilray-staerkt-europaeische-marktfuehrerschaft-und-baut-praesenz-im-italienischen-oeffentlichen-gesundheitswesen-durch-zuschlag-bei-au-382.htm",
+   "d": "2026-12-08",
+   "q": "finanznachrichten.de",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "New modeling tool creates carbon market transparency for farmers",
