@@ -1,8 +1,56 @@
 {
- "stand": "2026-12-08T16:54:14Z",
+ "stand": "2026-12-09T00:02:31Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Record Natural Gas Output Could Ease Farm Costs",
+   "u": "https://www.rfdtv.com/record-natural-gas-output-could-ease-farm-costs",
+   "d": "2026-12-08",
+   "q": "rfdtv.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "The world is facing a critical shortage of metals these rock - eating microbes could help",
+   "u": "https://www.nature.com/articles/d41586-026-03961-9",
+   "d": "2026-12-08",
+   "q": "nature.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "US courts Glencore , First Quantum for new copper smelter",
+   "u": "https://www.mining.com/us-courts-glencore-first-quantum-for-new-copper-smelter/",
+   "d": "2026-12-08",
+   "q": "mining.com",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
+   "t": "Press Release",
+   "u": "https://www.mining.com/press-release/?id=6b182e9b0582c09af64ccdc3",
+   "d": "2026-12-08",
+   "q": "mining.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Canada takes centre stage in EU critical minerals list",
+   "u": "https://www.mining.com/canada-takes-centre-stage-in-eus-critical-minerals-list/",
+   "d": "2026-12-08",
+   "q": "mining.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "New modeling tool creates carbon market transparency for farmers",
+   "u": "https://news.cornell.edu/stories/2026/12/new-modeling-tool-creates-carbon-market-transparency-farmers",
+   "d": "2026-12-08",
+   "q": "news.cornell.edu",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
    "u": "https://www.wmal.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
@@ -73,6 +121,14 @@
    "d": "2026-12-07",
    "q": "myself.de",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Punjab Ghar Ghar Ration Scheme Brings Food Grains to Citizen Doorsteps",
+   "u": "https://www.moneycontrol.com/city/punjab-s-ghar-ghar-ration-scheme-brings-food-grains-to-citizens-doorsteps-article-14097996.html",
+   "d": "2026-12-07",
+   "q": "moneycontrol.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -922,174 +978,6 @@
    "q": "soester-anzeiger.de",
    "type": "energie",
    "c": "na"
-  },
-  {
-   "t": "The end of American primacy : Dem agenda could include normalizing relations with Iran , pushing for Palestinian  state  * WorldNetDaily * by WND Staff",
-   "u": "https://www.wnd.com/2026/12/end-american-primacy-dems-agenda-could-include-normalizing/",
-   "d": "2026-12-03",
-   "q": "wnd.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Eurozone : Erzeugerpreise steigen um 13 , 1 Prozent",
-   "u": "https://www.trend.at/news/eurozone-starkster-anstieg-der-erzeugerpreise-seit",
-   "d": "2026-12-03",
-   "q": "trend.at",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Alberta pipeline bill passes in legislature , gets support from TC , Canadian Utilities",
-   "u": "https://www.therecord.com/business/alberta-pipeline-bill-passes-in-legislature-gets-support-from-tc-canadian-utilities/article_803d2bfc-afee-5fc7-b356-2a53b006616f.html",
-   "d": "2026-12-03",
-   "q": "therecord.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Extended drought raising questions about winter forage in Arkansas",
-   "u": "https://www.stuttgartdailyleader.com/extended-drought-raising-questions-about-winter-forage-in-arkansas/",
-   "d": "2026-12-03",
-   "q": "stuttgartdailyleader.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "ROUNDUP : Harte Fragen für Nvidia - Chef Huang im US - Senat",
-   "u": "https://www.onvista.de/news/2026/12-03-roundup-harte-fragen-fuer-nvidia-chef-huang-im-us-senat-0-10-26586141",
-   "d": "2026-12-03",
-   "q": "onvista.de",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "IRW - News : SOUTHERN SILVER EXPLORATION CORP : Santacruz Silver übernimmt Southern Silver und schafft damit einen wachstumsorientierten lateinamerikanischen Silberproduzenten",
-   "u": "https://www.onvista.de/news/2026/12-03-irw-news-southern-silver-exploration-corp-santacruz-silver-uebernimmt-southern-silver-und-schafft-damit-einen-wachstumsorientierten-lateinamerikanischen-silberproduzenten-0-10-26586143",
-   "d": "2026-12-03",
-   "q": "onvista.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Devisen : Eurokurs gibt weiter nach - Starke US - Konjunkturdaten",
-   "u": "https://www.onvista.de/news/2026/12-03-devisen-eurokurs-gibt-weiter-nach-starke-us-konjunkturdaten-0-10-26586139",
-   "d": "2026-12-03",
-   "q": "onvista.de",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Ontario gas prices to jump Thursday and Friday : GTA forecast",
-   "u": "https://www.northbaynipissing.com/news/ontario-gas-price-prediction-for-dec-3-4/article_32fedbf5-6c89-59e1-8f60-b96ab16dff3e.html",
-   "d": "2026-12-03",
-   "q": "northbaynipissing.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Gnadenfrist endet – 15 . 000 € Strafe ! Ab 1 . Jänner gilt neues Vape - Verbot",
-   "u": "https://www.heute.at/s/15000-strafe-ab-1-jaenner-gilt-neues-vape-verbot-120291430",
-   "d": "2026-12-03",
-   "q": "heute.at",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "EQS Newswire : WORMS SAFETY : WORMS SAFETY ernennt Christophe Roussel zum Chief Executive Officer",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70290682-eqs-newswire-worms-safety-worms-safety-ernennt-christophe-roussel-zum-chief-executive-officer-022.htm",
-   "d": "2026-12-03",
-   "q": "finanznachrichten.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "u": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "d": "2026-12-03",
-   "q": "cnbc.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Above the Below ( 2026 ) - Film",
-   "u": "https://www.cinema.de/film/above-the-below,13469678.html",
-   "d": "2026-12-03",
-   "q": "cinema.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Man dies after becoming trapped in grain bin Tuesday afternoon",
-   "u": "https://www.channel3000.com/news/man-dies-after-becoming-trapped-in-grain-bin-tuesday-afternoon/article_b745edd5-a12c-5dde-984e-f8daf8fa6be7.html",
-   "d": "2026-12-03",
-   "q": "channel3000.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "TCS , Grasim , LTM : Top stocks to trade Check key levels , target price & stop loss",
-   "u": "https://www.businesstoday.in/markets/trending-stocks/story/tcs-grasim-ltm-top-stocks-to-trade-check-key-levels-target-price-stop-loss-570880-2026-12-03",
-   "d": "2026-12-03",
-   "q": "businesstoday.in",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Granola Biscotti",
-   "u": "https://www.bonappetit.com/recipe/granola-biscotti",
-   "d": "2026-12-03",
-   "q": "bonappetit.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Experts react : How the just - passed BAAJA permitting bill will change US energy",
-   "u": "https://www.atlanticcouncil.org/dispatches/experts-react-how-the-just-passed-baaja-permitting-bill-will-change-us-energy/",
-   "d": "2026-12-03",
-   "q": "atlanticcouncil.org",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes , source says",
-   "u": "https://www.asiaone.com/world/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-source-says",
-   "d": "2026-12-03",
-   "q": "asiaone.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
-   "u": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
-   "d": "2026-12-03",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "India – USA : Strategic Partnership or Managed Dependence ?",
-   "u": "https://newsindiatimes.com/india-usa-strategic-partnership-or-managed-dependence/",
-   "d": "2026-12-03",
-   "q": "newsindiatimes.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Oil flows continue despite West Asia tensions",
-   "u": "https://dailypioneer.com/world/oil-flows-continue-despite-west-asia-tensions",
-   "d": "2026-12-03",
-   "q": "dailypioneer.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "The AI race must not derail a just green transition - Academia",
-   "u": "http://www.thejakartapost.com/opinion/2026/12/03/the-ai-race-must-not-derail-a-just-green-transition",
-   "d": "2026-12-03",
-   "q": "thejakartapost.com",
-   "type": "rohstoffe",
-   "c": null
   }
  ]
 }
