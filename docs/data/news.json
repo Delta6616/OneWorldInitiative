@@ -1,8 +1,24 @@
 {
- "stand": "2026-12-10T16:46:53Z",
+ "stand": "2026-12-10T21:02:54Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "GAP - Kurskorrektur : So sollen ÖPUL und Bergbauernförderung gesichert werden",
+   "u": "https://www.topagrar.com/oesterreich/weniger-geld-mehr-auflagen-totschnig-fordert-kurskorrektur-bei-gap-20032061.html",
+   "d": "2026-12-10",
+   "q": "topagrar.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Euronext startet Schwarzmeer - Futures für Weizen und Mais",
+   "u": "https://www.topagrar.com/markt/news/euronext-startet-schwarzmeer-futures-fur-weizen-und-mais-20032088.html",
+   "d": "2026-12-10",
+   "q": "topagrar.com",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "A . P . targeting mining revenue of ₹6 , 000 cr . by 2028 - 29 , says Mines Minister Kollu Ravindra",
    "u": "https://www.thehindu.com/news/cities/Visakhapatnam/ap-targeting-mining-revenue-of-6000-cr-by-2028-29-says-mines-minister-kollu-ravindra/article71799806.ece",
@@ -20,6 +36,78 @@
    "c": "as"
   },
   {
+   "t": "Räuber überfallen Hausbewohner zu Hause und verletzen sie schwer",
+   "u": "https://www.tageblatt.de/Lokales/Raeuber-ueberfallen-Bewohner-zu-Hause-und-verletzen-sie-schwer-795476.html",
+   "d": "2026-12-10",
+   "q": "tageblatt.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Neue Regeln beschlossen : Wer eine kleine Solaranlage hat , muss das wissen",
+   "u": "https://www.schwaebische.de/wirtschaft/neue-regeln-beschlossen-wer-eine-kleine-solaranlagen-hat-muss-das-wissen-5076327",
+   "d": "2026-12-10",
+   "q": "schwaebische.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Aktien , Anleihen , Gold ?: Wohin mit 25 . 000 Euro im Dezember ?",
+   "u": "https://www.n-tv.de/ratgeber/Wohin-mit-25-000-Euro-im-Dezember-id31631315.html",
+   "d": "2026-12-10",
+   "q": "n-tv.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Spaceballs  wird fortgesetzt : 100 - jähriger Mel Brooks feiert Kino - Comeback",
+   "u": "https://www.n-tv.de/leute/100-jaehriger-Mel-Brooks-feiert-Kino-Comeback-id31631635.html",
+   "d": "2026-12-10",
+   "q": "n-tv.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Erneuerbare Energien : Bundestag beschließt neue Regeln für Wind - und Solarstrom",
+   "u": "https://www.lr-online.de/nachrichten/politik/erneuerbare-energien-bundestag-beschliesst-neue-regeln-fuer-wind-und-solarstrom-79842448.html",
+   "d": "2026-12-10",
+   "q": "lr-online.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Metallic Lips : Der Make - up - Trend für extra Schimmer",
+   "u": "https://www.jolie.de/beauty/make-up-trend-metallic-lips-verleihen-jedem-look-ein-shiny-upgrade-219573.html",
+   "d": "2026-12-10",
+   "q": "jolie.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Vodafone und 1 & 1 : vzbv - Sammelklagen wegen Preiserhöhungen",
+   "u": "https://www.hna.de/verbraucher/vodafone-und-vzbv-sammelklagen-wegen-preiserhoehungen-zr-94632897.html",
+   "d": "2026-12-10",
+   "q": "hna.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Bundestag beschließt neue Regeln für Wind - und Solarstrom",
+   "u": "https://www.freiepresse.de/nachrichten/wirtschaft/bundestag-beschliesst-neue-regeln-fuer-wind-und-solarstrom-artikel14516125",
+   "d": "2026-12-10",
+   "q": "freiepresse.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Molchner Stolln : Einblicke in Jahrhunderte alten Bergbau in Pobershau",
+   "u": "https://www.freiepresse.de/erzgebirge/marienberg/molchner-stolln-einblicke-in-jahrhunderte-alten-bergbau-in-pobershau-artikel14514299",
+   "d": "2026-12-10",
+   "q": "freiepresse.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "OPEC Fund for International Development : OPEC Fund approves record US$1 . 85 billion in fourth quarter financing",
    "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70356372-opec-fund-for-international-development-opec-fund-approves-record-us-dollar-1-85-billion-in-fourth-quarter-financing-008.htm",
    "d": "2026-12-10",
@@ -28,11 +116,51 @@
    "c": "as"
   },
   {
+   "t": "Devatis ruft Apixaban zurück | APOTHEKE ADHOC",
+   "u": "https://www.apotheke-adhoc.de/nachrichten/detail/pharmazie/devatis-ruft-apixaban-zurueck/",
+   "d": "2026-12-10",
+   "q": "apotheke-adhoc.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Major central banks keep hiking rates , but next year could see some cuts",
    "u": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
    "d": "2026-12-10",
    "q": "aol.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Gewinne bei Bauern sacken ab -  Echte Krise",
+   "u": "https://web.de/magazine/wirtschaft/gewinne-bauern-sacken-echte-krise-43037748",
+   "d": "2026-12-10",
+   "q": "web.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Mögliche Plastikteile : Hersteller ruft Schoko - Lebkuchen zurück",
+   "u": "https://web.de/magazine/ratgeber/finanzen-verbraucher/hersteller-warnt-plastikteil-schoko-lebkuchen-42893628",
+   "d": "2026-12-10",
+   "q": "web.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Internetzugang in Iran : Wie Revolutionsgarden und Sanktionen Irans Internet zusetzen",
+   "u": "https://taz.de/Internetzugang-in-Iran/!6237582/",
+   "d": "2026-12-10",
+   "q": "taz.de",
+   "type": "politik",
+   "c": "as"
+  },
+  {
+   "t": "Friedensnobelpreis an Juristin Pillay verliehen",
+   "u": "https://orf.at/stories/3450648/",
+   "d": "2026-12-10",
+   "q": "orf.at",
+   "type": "politik",
    "c": null
   },
   {
@@ -289,6 +417,14 @@
    "d": "2026-12-08",
    "q": "rfdtv.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Schnäppchen : Günstiger Xiaomi TV F 65 2026 mit 4K - HDR",
+   "u": "https://www.prad.de/schnaeppchen-guenstiger-xiaomi-tv-f-65-2026-mit-4k-hdr-65-zoll-und-fire-os/",
+   "d": "2026-12-08",
+   "q": "prad.de",
+   "type": "logistik",
    "c": null
   },
   {
