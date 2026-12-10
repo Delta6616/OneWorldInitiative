@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T19:10:15Z",
+ "stand": "2026-12-10T01:26:33Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -9,6 +9,14 @@
    "d": "2026-12-09",
    "q": "thehindubusinessline.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Werbung in der KI : Verlassen Sie sich bei Kaufentscheidungen nicht auf ChatGPT und Co .",
+   "u": "https://www.tagesspiegel.de/berlin/werbung-in-der-ki-verlassen-sie-sich-bei-kaufentscheidungen-nicht-auf-chatgpt-und-co-16380247.html",
+   "d": "2026-12-09",
+   "q": "tagesspiegel.de",
+   "type": "politik",
    "c": null
   },
   {
@@ -52,12 +60,28 @@
    "c": "sa"
   },
   {
+   "t": "Einigung zur EEG - Reform : Was sich bei Solar und Wind ändert",
+   "u": "https://www.merkur.de/politik/einigung-zur-eeg-reform-was-sich-bei-solar-und-wind-aendert-zr-94631628.html",
+   "d": "2026-12-09",
+   "q": "merkur.de",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Iran - Krieg : CIA erwartet Totalausfall der Öleinnahmen",
    "u": "https://www.kreiszeitung.de/wirtschaft/iran-krieg-cia-erwartet-totalausfall-der-oeleinnahmen-zr-94629879.html",
    "d": "2026-12-09",
    "q": "kreiszeitung.de",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Strack - Zimmermann : Wie der Krieg in der Ukraine enden kann",
+   "u": "https://www.kreiszeitung.de/politik/strack-zimmermann-wie-der-krieg-in-der-ukraine-enden-kann-zr-94629169.html",
+   "d": "2026-12-09",
+   "q": "kreiszeitung.de",
+   "type": "politik",
+   "c": "eu"
   },
   {
    "t": "Fed - Zinsentscheid am Abend : US - Notenbank dürfte Leitzins anheben",
@@ -100,6 +124,14 @@
    "c": null
   },
   {
+   "t": "Zwei Jahre nach Assad - Sturz : Syrien richtet sich langsam wieder auf",
+   "u": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+   "d": "2026-12-08",
+   "q": "tagesschau.de",
+   "type": "politik",
+   "c": "as"
+  },
+  {
    "t": "Record Natural Gas Output Could Ease Farm Costs",
    "u": "https://www.rfdtv.com/record-natural-gas-output-could-ease-farm-costs",
    "d": "2026-12-08",
@@ -130,6 +162,14 @@
    "q": "nature.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Ukraine - Krieg im Liveticker : +++ 17 : 27 Tote nach russischem Drohnenangriff in der Westukraine +++",
+   "u": "https://www.n-tv.de/politik/17-27-Tote-nach-russischem-Drohnenangriff-in-der-Westukraine-id30859357.html",
+   "d": "2026-12-08",
+   "q": "n-tv.de",
+   "type": "politik",
+   "c": "eu"
   },
   {
    "t": "US courts Glencore , First Quantum for new copper smelter",
@@ -194,6 +234,14 @@
    "q": "canberratimes.com.au",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Die meisten Roboterbetriebe bleiben den Zuchtorganisationen treu",
+   "u": "https://www.bauernzeitung.ch/artikel/tiere/die-meisten-roboterbetriebe-bleiben-den-zuchtorganisationen-treu",
+   "d": "2026-12-08",
+   "q": "bauernzeitung.ch",
+   "type": "politik",
+   "c": "eu"
   },
   {
    "t": "New modeling tool creates carbon market transparency for farmers",
@@ -778,366 +826,6 @@
    "q": "fnp.de",
    "type": "politik",
    "c": null
-  },
-  {
-   "t": "EZB - Forschungschef : Europas Techbranche besser als ihr Ruf - Wirtschaft",
-   "u": "https://www.zvw.de/mehr-nachrichten/wirtschaft/ezb-forschungschef-europas-techbranche-besser-als-ihr-ruf_arid-1107681",
-   "d": "2026-12-04",
-   "q": "zvw.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions – Winnipeg Free Press",
-   "u": "https://www.winnipegfreepress.com/world/2026/12/04/iran-courts-its-neighbors-as-it-seeks-relief-from-the-us-blockade-and-sanctions",
-   "d": "2026-12-04",
-   "q": "winnipegfreepress.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Ukraine - Krieg : Westen will stärker gegen Russlands Schattenflotte vorgehen",
-   "u": "https://www.volksstimme.de/deutschland-und-welt/politik/westen-will-starker-gegen-russlands-schattenflotte-vorgehen-4367708",
-   "d": "2026-12-04",
-   "q": "volksstimme.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Looking back to El Nino events in recent times",
-   "u": "https://www.thenational.com.pg/looking-back-to-el-nino-events-in-recent-times/",
-   "d": "2026-12-04",
-   "q": "thenational.com.pg",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Gold holds gains as AI - driven crypto rout revives haven demand",
-   "u": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
-   "d": "2026-12-04",
-   "q": "thehindubusinessline.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Crude oil price today : Brent futures fall as US production increases",
-   "u": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
-   "d": "2026-12-04",
-   "q": "thehindubusinessline.com",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Lost Places - Panama Nazi Conspiracy",
-   "u": "https://www.tele.at/tv-programm/sendungen/117238/lost-places-panamas-nazi-conspiracy",
-   "d": "2026-12-04",
-   "q": "tele.at",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Rezept : Gefüllte Sellerie - Käse - Schnitzel mit Haselnusspanade und Endiviensalat",
-   "u": "https://www.swr.de/leben/rezepte/gefuellte-sellerie-kaese-schnitzel-mit-haselnusspanade-und-endiviensalat-100.html",
-   "d": "2026-12-04",
-   "q": "swr.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Big Hits : Core cranks up NT lithium , AIC and Normandy deliver Aussie gold",
-   "u": "https://www.smh.com.au/business/companies/big-hits-core-cranks-up-nt-lithium-aic-and-normandy-deliver-aussie-gold-20261204-p61jz7.html",
-   "d": "2026-12-04",
-   "q": "smh.com.au",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Dunkelflaute und teures Gas treiben Strompreise in die Höhe",
-   "u": "https://www.schwaebische.de/wirtschaft/dunkelflaute-und-teures-gas-treiben-strompreise-in-die-hoehe-5058583",
-   "d": "2026-12-04",
-   "q": "schwaebische.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Westen will stärker gegen Russlands Schattenflotte vorgehen",
-   "u": "https://www.schwaebische.de/politik/westen-will-staerker-gegen-russlands-schattenflotte-vorgehen-5058942",
-   "d": "2026-12-04",
-   "q": "schwaebische.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Rekord : Fast zwei Drittel des Stroms aus erneuerbaren Energien",
-   "u": "https://www.rundschau-online.de:443/wirtschaft/rekord-fast-zwei-drittel-des-stroms-aus-erneuerbaren-energien-1432269",
-   "d": "2026-12-04",
-   "q": "rundschau-online.de:443",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Nvidia halted Megaspeed sales after chip checks",
-   "u": "https://www.prokerala.com/news/articles/a1844552.html",
-   "d": "2026-12-04",
-   "q": "prokerala.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Trump says Keystone XL pipeline will be completed as he signs permitting overhaul",
-   "u": "https://www.prokerala.com/news/articles/a1844550.html",
-   "d": "2026-12-04",
-   "q": "prokerala.com",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Rain expandiert nach Europa und bietet seine Dienste über eine globale Plattform in mehr als 100 Ländern an",
-   "u": "https://www.prnewswire.com/news-releases/rain-expandiert-nach-europa-und-bietet-seine-dienste-uber-eine-globale-plattform-in-mehr-als-100-landern-an-302957894.html",
-   "d": "2026-12-04",
-   "q": "prnewswire.com",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Inflation eases to 7 . 4 % in November 2026",
-   "u": "https://www.philstar.com/business/2026/12/04/2574575/inflation-eases-74-november-2026",
-   "d": "2026-12-04",
-   "q": "philstar.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "EZB - Forschungschef : Europas Techbranche besser als ihr Ruf",
-   "u": "https://www.noz.de/deutschland-welt/wirtschaft/artikel/ezb-forschungschef-europas-techbranche-besser-als-ihr-ruf-51848315",
-   "d": "2026-12-04",
-   "q": "noz.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "RBI raises repo rate by 50 bps to 6 %: What bond investors should know before investing",
-   "u": "https://www.moneycontrol.com/news/business/bonds-business/rbi-raises-repo-rate-by-50-bps-to-6-what-bond-investors-should-know-before-investing-14095803.html",
-   "d": "2026-12-04",
-   "q": "moneycontrol.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Ontario gas prices to fall Saturday : Toronto - area forecast",
-   "u": "https://www.mississauga.com/news/ontario-gas-price-prediction-for-dec-4-5/article_acab3784-1b8e-551c-8fc5-407c7e1cdfc9.html",
-   "d": "2026-12-04",
-   "q": "mississauga.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "FAO Food Price Index Falls in November on Maize , Sugar Dip",
-   "u": "https://www.miragenews.com/fao-food-price-index-falls-in-november-on-maize-1788749/",
-   "d": "2026-12-04",
-   "q": "miragenews.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "RBI MPC Meeting 2026 Live Updates : Repo Rate Decision , Inflation Outlook , GDP Forecast And Key Announcements By Governor Sanjay Malhotra",
-   "u": "https://www.jagranjosh.com/general-knowledge/rbi-mpc-meeting-2026-live-updates-repo-rate-decision-inflation-outlook-gdp-forecast-and-key-announcements-by-governor-sanjay-malhotra-1820014439-1",
-   "d": "2026-12-04",
-   "q": "jagranjosh.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "RBI Hikes Repo Rate by 50 Basis Points : Key Highlights , Inflation and Home Loan EMI Impact",
-   "u": "https://www.indiainfoline.com/news/economy/rbi-hikes-repo-rate-by-50-basis-points-key-highlights-inflation-and-home-loan-emi-impact",
-   "d": "2026-12-04",
-   "q": "indiainfoline.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Affäre Jensen Huang : US - Senatoren treiben Nvidia - Chef Huang in die Ecke",
-   "u": "https://www.handelsblatt.com/technik/it-internet/affaere-jensen-huang-us-senatoren-treiben-nvidia-chef-huang-in-die-ecke/100274938.html",
-   "d": "2026-12-04",
-   "q": "handelsblatt.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Schlechte Nachrichten für alle , die in Zukunft Pokémon - Karten kaufen wollen",
-   "u": "https://www.giga.de/tech/schlechte-nachrichten-fuer-alle-die-in-zukunft-pokemon-karten-kaufen-wollen--01M9010EF8S9J4EPXS69427WCM",
-   "d": "2026-12-04",
-   "q": "giga.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "How the Nvidia scandal exposes Chinese access to US chips",
-   "u": "https://www.freemalaysiatoday.com/category/business/2026/12/04/how-the-nvidia-scandal-exposes-chinese-access-to-us-chips",
-   "d": "2026-12-04",
-   "q": "freemalaysiatoday.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "EQS - Adhoc : Nakiki SE : NAKIKI SE beschließt Begebung von zwei Wandelanleiheserien über bis zu 1 , 1 Mio . EUR",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70305773-eqs-adhoc-nakiki-se-nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-1-1-mio-eur-022.htm",
-   "d": "2026-12-04",
-   "q": "finanznachrichten.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Warteck Invest AG : Warteck Invest verkauft Gewerbeliegenschaft in Gossau SG",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70302730-warteck-invest-ag-warteck-invest-verkauft-gewerbeliegenschaft-in-gossau-sg-022.htm",
-   "d": "2026-12-04",
-   "q": "finanznachrichten.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Nestlé - Aktie : Konzern einigt sich mit mexikanischen Kaffeebauern auf höhere Preise",
-   "u": "https://www.finanzen.ch/nachrichten/aktien/nestle-aktie-konzern-einigt-sich-mit-mexikanischen-kaffeebauern-auf-hoehere-preise-1036823759",
-   "d": "2026-12-04",
-   "q": "finanzen.ch",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Indian Shares Snap Three - day Losing Streak",
-   "u": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
-   "d": "2026-12-04",
-   "q": "finanzen.ch",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "DFB - Trainingskollektion im adidas Sale reduziert : Deutschland 26 Tiro im Angebot",
-   "u": "https://www.express.de:443/shoppingwelt/dfb-tiro-trainingsoberteil-praesentationsjacke-trainingstrikot-adidas-angebot-reduziert-sparen-1432088",
-   "d": "2026-12-04",
-   "q": "express.de:443",
-   "type": "logistik",
-   "c": "eu"
-  },
-  {
-   "t": "Treffen in Paris - Länder beraten bei internationaler Konferenz zu Vorgehen gegen russische Schattenflotte",
-   "u": "https://www.deutschlandfunk.de/laender-beraten-bei-internationaler-konferenz-zu-vorgehen-gegen-russische-schattenflotte-100.html",
-   "d": "2026-12-04",
-   "q": "deutschlandfunk.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Indonesia discovers rare earth reserves worth over $200 billion , president says - International",
-   "u": "https://www.dailymirror.lk/international/Indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says/107-356408",
-   "d": "2026-12-04",
-   "q": "dailymirror.lk",
-   "type": "rohstoffe",
-   "c": "as"
-  },
-  {
-   "t": "Indonesia discovers over $200 billion in rare earth reserves : Prabowo",
-   "u": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
-   "d": "2026-12-04",
-   "q": "cnbc.com",
-   "type": "rohstoffe",
-   "c": "as"
-  },
-  {
-   "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
-   "u": "https://www.boerse-online.de/dpa-afx/irw-news-eau-lithium-ltd-eau-lithium-schliesst-verhandlungsvereinbarung-mit-ylb-570677.html",
-   "d": "2026-12-04",
-   "q": "boerse-online.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Trump , admit your defeat  - IRGC shock in Hormuz , hell for 150 tankers - The US split in three over Iran and the $100  bomb",
-   "u": "https://www.bankingnews.gr/diethni/articles/914930/trump-admit-your-defeat-irgc-shock-in-hormuz-hell-for-150-tankers-the-us-split-in-three-over-iran-and-the-100-bomb%20title=",
-   "d": "2026-12-04",
-   "q": "bankingnews.gr",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "BGH sieht „ Partnerapotheken  kritisch",
-   "u": "https://www.apotheke-adhoc.de/nachrichten/detail/markt/bgh-sieht-partnerapotheken-kritisch/",
-   "d": "2026-12-04",
-   "q": "apotheke-adhoc.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Not about the gotcha moment : Political commentator breaks down Nvidia CEO testimony",
-   "u": "https://turnto10.com/news/nation-world/not-about-the-gotcha-moments-political-commentator-breaks-down-nvidia-ceo-testimony-china-evidence",
-   "d": "2026-12-04",
-   "q": "turnto10.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Iran welcomes regional security framework addressing concerns of all countries : Ghalibaf",
-   "u": "https://tribune.com.pk/story/2643860/iran-welcomes-regional-security-framework-addressing-concerns-of-all-countries-ghalibaf",
-   "d": "2026-12-04",
-   "q": "tribune.com.pk",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Nvidia - Chef Huang gerät im US - Senat unter Druck",
-   "u": "https://t3n.de/news/nvidia-chef-huang-us-senat-1776896/",
-   "d": "2026-12-04",
-   "q": "t3n.de",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Good weather , rough economy hitting Texas Christmas Tree farms",
-   "u": "https://news4sanantonio.com/news/local/good-weather-rough-economy-hitting-texas-christmas-tree-farms",
-   "d": "2026-12-04",
-   "q": "news4sanantonio.com",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "PRC Influence in Tajikistan  Green Mineral Sector Growing",
-   "u": "https://jamestown.org/prc-influence-in-tajikistans-green-minerals-sector-growing/",
-   "d": "2026-12-04",
-   "q": "jamestown.org",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Where to Find Every New Resource in Subnautica 2 Early Access 2 . 0",
-   "u": "https://hardcoregamer.com/subnautica-2-new-resources-tar-trek-update/",
-   "d": "2026-12-04",
-   "q": "hardcoregamer.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "US Congress embraces oversight of Nvidia after years of deference to Trump",
-   "u": "https://economictimes.indiatimes.com/news/international/world-news/us-congress-embraces-oversight-of-nvidia-after-years-of-deference-to-trump/articleshow/136437438.cms",
-   "d": "2026-12-04",
-   "q": "economictimes.indiatimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Rewriting ASEAN AI order after the Nvidia scandal - Academia",
-   "u": "http://www.thejakartapost.com/opinion/2026/12/04/rewriting-aseans-ai-order-after-the-nvidia-scandal",
-   "d": "2026-12-04",
-   "q": "thejakartapost.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Ölpreise fallen : US - Rekordförderung drückt Brent und WTI",
-   "u": "http://www.soester-anzeiger.de/wirtschaft/oelpreise-fallen-us-rekordfoerderung-drueckt-brent-und-wti-zr-94622515.html",
-   "d": "2026-12-04",
-   "q": "soester-anzeiger.de",
-   "type": "energie",
-   "c": "na"
   }
  ]
 }
