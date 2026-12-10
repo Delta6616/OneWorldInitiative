@@ -1,8 +1,72 @@
 {
- "stand": "2026-12-10T01:26:33Z",
+ "stand": "2026-12-10T16:46:53Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "A . P . targeting mining revenue of ₹6 , 000 cr . by 2028 - 29 , says Mines Minister Kollu Ravindra",
+   "u": "https://www.thehindu.com/news/cities/Visakhapatnam/ap-targeting-mining-revenue-of-6000-cr-by-2028-29-says-mines-minister-kollu-ravindra/article71799806.ece",
+   "d": "2026-12-10",
+   "q": "thehindu.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "BPCL expects two Qatar LNG cargoes this month ; third possible",
+   "u": "https://www.thehindu.com/business/Industry/bpcl-expects-two-qatar-lng-cargoes-this-month-third-possible/article71800203.ece",
+   "d": "2026-12-10",
+   "q": "thehindu.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "OPEC Fund for International Development : OPEC Fund approves record US$1 . 85 billion in fourth quarter financing",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70356372-opec-fund-for-international-development-opec-fund-approves-record-us-dollar-1-85-billion-in-fourth-quarter-financing-008.htm",
+   "d": "2026-12-10",
+   "q": "finanznachrichten.de",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "Major central banks keep hiking rates , but next year could see some cuts",
+   "u": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
+   "d": "2026-12-10",
+   "q": "aol.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Bangladesh may face low gas pressure for 12 hours on Friday , Petrobangla warns",
+   "u": "https://bdnews24.com/bangladesh/knzh36gixd",
+   "d": "2026-12-10",
+   "q": "bdnews24.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Fed raises rates again as inflation concerns outweigh job market risks",
+   "u": "https://www.wxyz.com/life/money/fed-raises-rates-again-as-inflation-concerns-outweigh-job-market-risks",
+   "d": "2026-12-09",
+   "q": "wxyz.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
+   "u": "https://www.wsls.com/business/2026/12/09/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/",
+   "d": "2026-12-09",
+   "q": "wsls.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "ASML warns of  unintended consequence if US passes tighter export controls Dutch officials vow  whatever it take to kill US - proposed DUV and servicing bans",
+   "u": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+   "d": "2026-12-09",
+   "q": "tomshardware.com",
+   "type": "politik",
+   "c": "na"
+  },
   {
    "t": "Indian bonds bolted in place as Fed decision looms - The HinduBusinessLine",
    "u": "https://www.thehindubusinessline.com/markets/indian-bonds-bolted-in-place-as-fed-decision-looms/article71794285.ece",
@@ -52,12 +116,28 @@
    "c": "na"
   },
   {
+   "t": "Careful what youre wishing for : Expert eyes Clarence Thomas dissent that haunts Trump",
+   "u": "https://www.rawstory.com/clarence-thomas-2678677262/",
+   "d": "2026-12-09",
+   "q": "rawstory.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "Schluss mit Begrenzungskabel und Rasenmähen : Praktisches Weihnachtsgeschenk mit Testnote 1 , 6 bei Amazon reduziert",
    "u": "https://www.netzwelt.de/schnaeppchen/261850-schluss-begrenzungskabel-rasenmaehen-praktisches-weihnachtsgeschenk-testnote-16-amazon-reduziert.html",
    "d": "2026-12-09",
    "q": "netzwelt.de",
    "type": "logistik",
    "c": "sa"
+  },
+  {
+   "t": "China ships first gallium to US since 2023",
+   "u": "https://www.mining.com/china-ships-first-gallium-to-us-since-2023/",
+   "d": "2026-12-09",
+   "q": "mining.com",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "Einigung zur EEG - Reform : Was sich bei Solar und Wind ändert",
@@ -84,6 +164,14 @@
    "c": "eu"
   },
   {
+   "t": "Fed raises interest rates : What it could mean for your mortgage or car loan",
+   "u": "https://www.foxla.com/news/fed-rate-decision-interest-hike",
+   "d": "2026-12-09",
+   "q": "foxla.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Fed - Zinsentscheid am Abend : US - Notenbank dürfte Leitzins anheben",
    "u": "https://www.finanzen.net/nachricht/zinsen/geldpolitik-fed-entscheid-maerkte-rechnen-mit-zinserhoehung-00-16108922",
    "d": "2026-12-09",
@@ -108,6 +196,22 @@
    "c": "na"
   },
   {
+   "t": "Protests hit Canada over bill to speed major projects",
+   "u": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
+   "d": "2026-12-09",
+   "q": "aljazeera.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "EU set to unveil  kill switch  in case of trade war with China | Trade War News",
+   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+   "d": "2026-12-09",
+   "q": "aljazeera.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Weihnachtspakete rechtzeitig verschicken",
    "u": "https://wien.orf.at/stories/3382821/",
    "d": "2026-12-09",
@@ -116,12 +220,52 @@
    "c": null
   },
   {
-   "t": "India bonds bolted in place as Fed decision looms",
-   "u": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-bolted-in-place-as-fed-decision-looms/articleshow/136581489.cms",
+   "t": "Iran Gas Crisis : Why Offices Closed to Save Fuel Amid Flu Outbreak",
+   "u": "https://openthemagazine.com/world/iran-shutdown-why-close-offices-when-you-have-the-worlds-second-largest-gas-reserves",
    "d": "2026-12-09",
-   "q": "economictimes.indiatimes.com",
-   "type": "finanz",
+   "q": "openthemagazine.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "CSIS Analysis Tracks Declining Public Support for U . S . Data Centers",
+   "u": "https://newsroomamerica.com/a/DSgNgLiU3LKXrCb2eU8aCdKifH2/csis_and_redpoint_advisors_used_sentiment_analysis_of_social_and_traditional_media_from_november_2024_to_mid_2026_to_track_falling_public_support_for_u_s_data_centers.html",
+   "d": "2026-12-09",
+   "q": "newsroomamerica.com",
+   "type": "energie",
    "c": null
+  },
+  {
+   "t": "Summerville Seeking Bids For Mowing And Clearing 29 Miles Of Natural Gas Right - Of - Way",
+   "u": "https://chattooga1180.com/summerville-seeking-bids-for-mowing-and-clearing-29-miles-of-natural-gas-right-of-way/",
+   "d": "2026-12-09",
+   "q": "chattooga1180.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
+   "u": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
+   "d": "2026-12-08",
+   "q": "thehindubusinessline.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "Chinese Executive Who Worked on Behalf of Megaspeed Charged With Diverting Nvidia Chips to China",
+   "u": "https://www.theepochtimes.com/us/chinese-ceo-who-worked-on-behalf-of-megaspeed-charged-with-diverting-nvidia-chips-to-china-6134229",
+   "d": "2026-12-08",
+   "q": "theepochtimes.com",
+   "type": "politik",
+   "c": "as"
+  },
+  {
+   "t": "The US AI advantage relies on hard power , not better tech",
+   "u": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
+   "d": "2026-12-08",
+   "q": "taipeitimes.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Zwei Jahre nach Assad - Sturz : Syrien richtet sich langsam wieder auf",
@@ -130,6 +274,14 @@
    "q": "tagesschau.de",
    "type": "politik",
    "c": "as"
+  },
+  {
+   "t": "Canada - US defence ties remain intact amid Pentagon report",
+   "u": "https://www.straitstimes.com/world/canada-says-us-defense-ties-intact-after-report-that-hegseth-wants-curbs",
+   "d": "2026-12-08",
+   "q": "straitstimes.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Record Natural Gas Output Could Ease Farm Costs",
@@ -244,6 +396,30 @@
    "c": "eu"
   },
   {
+   "t": "Centre Exempts State - Run OMCs From China Curbs to Charter Vessels for Gulf Oil , Gas",
+   "u": "https://www.asianage.com/nation/centre-exempts-state-run-omcs-from-china-curbs-to-charter-vessels-for-gulf-oil-gas-2012029",
+   "d": "2026-12-08",
+   "q": "asianage.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "Nvidia Faces Filing Deadline After Warning Of Weak Financial Controls",
+   "u": "https://www.aol.com/articles/nvidia-faces-filing-deadline-warning-155031000.html",
+   "d": "2026-12-08",
+   "q": "aol.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "3 Energy Stocks to Buy Before the Year Ends",
+   "u": "https://www.aol.com/articles/3-energy-stocks-buy-ends-162002000.html",
+   "d": "2026-12-08",
+   "q": "aol.com",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "New modeling tool creates carbon market transparency for farmers",
    "u": "https://news.cornell.edu/stories/2026/12/new-modeling-tool-creates-carbon-market-transparency-farmers",
    "d": "2026-12-08",
@@ -258,6 +434,22 @@
    "q": "kurier.at",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Canada trade surplus narrowed in October amid U . S . tariffs , import bans - National",
+   "u": "https://globalnews.ca/news/12183843/trade-surplus-october-2026/",
+   "d": "2026-12-08",
+   "q": "globalnews.ca",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Tanzania moves to fast - track implementation of its major oil and natural gas projects",
+   "u": "https://dailynews.co.tz/tanzania-moves-to-fast-track-implementation-of-its-major-oil-and-natural-gas-projects/",
+   "d": "2026-12-08",
+   "q": "dailynews.co.tz",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
