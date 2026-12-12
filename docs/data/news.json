@@ -1,8 +1,32 @@
 {
- "stand": "2026-12-11T08:28:18Z",
+ "stand": "2026-12-12T02:24:04Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Farm optimism takes hit : survey – Winnipeg Free Press",
+   "u": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
+   "d": "2026-12-12",
+   "q": "winnipegfreepress.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "The Hindu Morning Digest : December 12 , 2026",
+   "u": "https://www.thehindu.com/news/the-hindu-morning-digest-december-12-2026/article71806585.ece",
+   "d": "2026-12-12",
+   "q": "thehindu.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Was bedeutet Schwesigs Kandidatur für den SPD - Vorsitz ?",
+   "u": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b1ab792d2b3fb4def183fa1/was-bedeutet-schwesigs-kandidatur-fuer-den-spd-vorsitz.html",
+   "d": "2026-12-10",
+   "q": "welt.de",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "GAP - Kurskorrektur : So sollen ÖPUL und Bergbauernförderung gesichert werden",
    "u": "https://www.topagrar.com/oesterreich/weniger-geld-mehr-auflagen-totschnig-fordert-kurskorrektur-bei-gap-20032061.html",
@@ -60,6 +84,14 @@
    "c": null
   },
   {
+   "t": "Mecklenburg - Vorpommern : Was bedeutet Schwesigs Kandidatur für den SPD - Vorsitz ?",
+   "u": "https://www.n-tv.de/regionales/mecklenburg-vorpommern/Was-bedeutet-Schwesigs-Kandidatur-fuer-den-SPD-Vorsitz-id31632530.html",
+   "d": "2026-12-10",
+   "q": "n-tv.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Aktien , Anleihen , Gold ?: Wohin mit 25 . 000 Euro im Dezember ?",
    "u": "https://www.n-tv.de/ratgeber/Wohin-mit-25-000-Euro-im-Dezember-id31631315.html",
    "d": "2026-12-10",
@@ -97,6 +129,14 @@
    "d": "2026-12-10",
    "q": "lr-online.de",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Winterpflege unter 15 Euro : Diese Creme ist ein Must - have",
+   "u": "https://www.jolie.de/beauty/winter-glow-fuer-unter-15-euro-diese-k-beauty-creme-ist-ein-must-have-219589.html",
+   "d": "2026-12-10",
+   "q": "jolie.de",
+   "type": "energie",
    "c": null
   },
   {
@@ -292,6 +332,14 @@
    "c": "sa"
   },
   {
+   "t": "Gujarat Victory Forgings IPO subscribed over 1 . 5x so far on Day 3 ; NIIs , retail investors lead demand",
+   "u": "https://www.moneycontrol.com/news/business/ipo/gujarat-victory-forgings-ipo-subscribed-over-1-5x-so-far-on-day-3-niis-retail-investors-lead-demand-14099578.html",
+   "d": "2026-12-09",
+   "q": "moneycontrol.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "China ships first gallium to US since 2023",
    "u": "https://www.mining.com/china-ships-first-gallium-to-us-since-2023/",
    "d": "2026-12-09",
@@ -305,6 +353,14 @@
    "d": "2026-12-09",
    "q": "merkur.de",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Tim Raue meckert , als er bei „ The Taste  an den Herd muss : „ Bin meines Erachtens nicht hier , um zu kochen",
+   "u": "https://www.merkur.de/boulevard/tim-raue-meckert-als-er-bei-the-taste-an-den-herd-muss-bin-meines-erachtens-nicht-hier-um-zu-kochen-zr-94631638.html",
+   "d": "2026-12-09",
+   "q": "merkur.de",
+   "type": "energie",
    "c": null
   },
   {
@@ -820,140 +876,12 @@
    "c": "as"
   },
   {
-   "t": "Russlands Wirtschaft im Visier : Ukraine plant Angriffe auf 600 Ziele",
-   "u": "http://www.merkur.de/politik/attacke-auf-wirtschaft-kiews-angriffsliste-ueber-600-ziele-in-russland-im-visier-zr-94626292.html",
-   "d": "2026-12-07",
-   "q": "merkur.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
    "t": "Indian Oil board approves four green energy , refining and petrochemical projects worth Rs 16 , 649 crore",
    "u": "http://www.calcuttanews.net/news/279485465/indian-oil-board-approves-four-green-energy-refining-and-petrochemical-projects-worth-rs-16649-crore",
    "d": "2026-12-07",
    "q": "calcuttanews.net",
    "type": "energie",
    "c": "as"
-  },
-  {
-   "t": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-   "u": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-   "d": "2026-12-06",
-   "q": "theguardian.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Collateral damage",
-   "u": "https://www.sundaytimes.lk/261206/business-times/collateral-damage-665701.html",
-   "d": "2026-12-06",
-   "q": "sundaytimes.lk",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Rate hike respite on the cards as economic risks remain",
-   "u": "https://www.standard.net.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
-   "d": "2026-12-06",
-   "q": "standard.net.au",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Italien : 21 Millionen Olivenbäume gefällt – jetzt werden Avocados angebaut",
-   "u": "https://www.otz.de/wirtschaft/article413695901/italien-21-millionen-olivenbaeume-gefaellt-jetzt-werden-avocados-angebaut.html",
-   "d": "2026-12-06",
-   "q": "otz.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "NetNewsLedger - Three tankers attacked off UAE coast in two days",
-   "u": "https://www.netnewsledger.com/2026/12/06/three-tankers-attacked-off-uae-coast-in-two-days/",
-   "d": "2026-12-06",
-   "q": "netnewsledger.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Durchgehend gelogen : Ganzer Bericht im City - Fall veröffentlicht",
-   "u": "https://www.laola1.at/de/red/fussball/international/england/premier-league/news/-durchgehend-gelogen---ganzer-bericht-im-city-fall-veroeffentlicht/",
-   "d": "2026-12-06",
-   "q": "laola1.at",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "SolarMars Cyber - Week - Angebot : Balkonkraftwerk mit 5 - kWh - Anker - Speicher jetzt 970 € reduziert",
-   "u": "https://www.ksta.de:443/shoppingwelt/solarmars-black-week-angebot-balkonkraftwerk-mit-5-kwh-anker-speicher-jetzt-970-reduziert-11-1425330",
-   "d": "2026-12-06",
-   "q": "ksta.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Makita - Sale bei OTTO : Jetzt auf Werkzeug bis zu 61 % Rabatt im Baumarkt - und Garten - Angeboten entdeckt",
-   "u": "https://www.ksta.de:443/shoppingwelt/makita-werkzeug-otto-baumarkt-sale-angebote-198-1199254",
-   "d": "2026-12-06",
-   "q": "ksta.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Funky Taurus Media - Music Photo Agency & Products",
-   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=3&XTCsid=j3l2vl19kmd029brpnc6uoo575",
-   "d": "2026-12-06",
-   "q": "funkytaurusmedia.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
-   "u": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
-   "d": "2026-12-06",
-   "q": "fool.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "easyJet confirms  maximum of 2 rule  for hand luggage item on flights",
-   "u": "https://www.express.co.uk/travel/articles/2272040/easyjet-confirms-maximum-2-rule",
-   "d": "2026-12-06",
-   "q": "express.co.uk",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Attorney general Todd Blanche says he hasnt seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
-   "u": "https://www.aol.com/articles/attorney-general-todd-blanche-says-151046000.html",
-   "d": "2026-12-06",
-   "q": "aol.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Five oil tankers catch fire in Strait of Hormuz , Iran says  | Peak Oil News and Message Boards",
-   "u": "https://peakoil.com/publicpolicy/five-oil-tankers-catch-fire-in-strait-of-hormuz-iran-says",
-   "d": "2026-12-06",
-   "q": "peakoil.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Nikolaus & Co .: Schokolade bleibt ein teurer Spaß",
-   "u": "https://orf.at/stories/3449007/",
-   "d": "2026-12-06",
-   "q": "orf.at",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
-   "u": "http://www.jpost.com/middle-east/iran-news/article-917289",
-   "d": "2026-12-06",
-   "q": "jpost.com",
-   "type": "energie",
-   "c": null
   }
  ]
 }
