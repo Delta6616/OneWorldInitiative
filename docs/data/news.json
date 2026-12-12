@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T17:59:16Z",
+ "stand": "2026-12-12T21:19:39Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,11 +12,51 @@
    "c": null
   },
   {
+   "t": "Modemarke aus Engerwitzdorf wurde als  Branchenikone  ausgezeichnet",
+   "u": "https://www.tips.at/nachrichten/urfahr-umgebung/land-leute/745214-modemarke-aus-engerwitzdorf-wurde-als-branchenikone-ausgezeichnet",
+   "d": "2026-12-12",
+   "q": "tips.at",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
    "t": "The Hindu Morning Digest : December 12 , 2026",
    "u": "https://www.thehindu.com/news/the-hindu-morning-digest-december-12-2026/article71806585.ece",
    "d": "2026-12-12",
    "q": "thehindu.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Enbridge Inc . and Westcoast Energy Inc . Announce Noteholder Approval of Proposed Debt Exchange Transaction",
+   "u": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction/",
+   "d": "2026-12-12",
+   "q": "stratfordbeaconherald.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "US to impose export controls on quantum computing technology",
+   "u": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
+   "d": "2026-12-12",
+   "q": "freemalaysiatoday.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
+   "u": "https://www.citizensvoice.com/2026/12/11/canada-stellantis-plant/",
+   "d": "2026-12-12",
+   "q": "citizensvoice.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Profiles Of Valor : Guardian Angels Of The Chattanooga Choo Choo",
+   "u": "https://www.chattanoogan.com/2026/12/11/527218/Profiles-Of-Valor-Guardian-Angels-Of.aspx",
+   "d": "2026-12-12",
+   "q": "chattanoogan.com",
+   "type": "energie",
    "c": null
   },
   {
@@ -26,6 +66,14 @@
    "q": "newsroompanama.com",
    "type": "logistik",
    "c": null
+  },
+  {
+   "t": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
+   "u": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
+   "d": "2026-12-12",
+   "q": "israelherald.com",
+   "type": "energie",
+   "c": "eu"
   },
   {
    "t": "Was bedeutet Schwesigs Kandidatur für den SPD - Vorsitz ?",
@@ -114,6 +162,14 @@
    "q": "onvista.de",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Nvidia CEO Huang back in congressional hot seat as China controversy deepens",
+   "u": "https://www.newschannel5.com/politics/congress/nvidia-ceo-huang-back-in-congressional-hot-seat-as-china-controversy-deepens",
+   "d": "2026-12-10",
+   "q": "newschannel5.com",
+   "type": "politik",
+   "c": "as"
   },
   {
    "t": "Mecklenburg - Vorpommern : Was bedeutet Schwesigs Kandidatur für den SPD - Vorsitz ?",
@@ -236,12 +292,36 @@
    "c": "as"
   },
   {
+   "t": "Marco Rubio Critiques Cuba Economic Model and Ongoing Marxist Leadership",
+   "u": "https://www.cubaheadlines.com/articles/347767",
+   "d": "2026-12-10",
+   "q": "cubaheadlines.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Gold : Verband sieht bei Abschwung bis zu 20 % Plus",
    "u": "https://www.boerse-express.com/news/articles/gold-verband-sieht-bei-abschwung-bis-zu-20-plus-970634",
    "d": "2026-12-10",
    "q": "boerse-express.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "SOCAR strengthens energy partnership with Eswatini",
+   "u": "https://www.azernews.az/oil_and_gas/268997.html",
+   "d": "2026-12-10",
+   "q": "azernews.az",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Arab News | EU to sanction Iran over supermarket fridge hack",
+   "u": "https://www.arabnews.com/world/eu-to-sanction-iran-over-supermarket-fridge-hack-3015980",
+   "d": "2026-12-10",
+   "q": "arabnews.com",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "Devatis ruft Apixaban zurück | APOTHEKE ADHOC",
@@ -313,14 +393,6 @@
    "d": "2026-12-10",
    "q": "orf.at",
    "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Bangladesh may face low gas pressure for 12 hours on Friday , Petrobangla warns",
-   "u": "https://bdnews24.com/bangladesh/knzh36gixd",
-   "d": "2026-12-10",
-   "q": "bdnews24.com",
-   "type": "energie",
    "c": null
   },
   {
@@ -516,6 +588,14 @@
    "c": "na"
   },
   {
+   "t": "JCB  considering legal response  over claims it supplied machines to Russia",
+   "u": "https://www.aol.co.uk/articles/jcb-considering-legal-response-over-225743000.html",
+   "d": "2026-12-09",
+   "q": "aol.co.uk",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
    "t": "Protests hit Canada over bill to speed major projects",
    "u": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
    "d": "2026-12-09",
@@ -560,7 +640,15 @@
    "u": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
    "d": "2026-12-09",
    "q": "kesq.com",
-   "type": "logistik",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
+   "u": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
+   "d": "2026-12-09",
+   "q": "hotair.com",
+   "type": "energie",
    "c": null
   },
   {
@@ -586,6 +674,14 @@
    "q": "iranherald.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Rubio says US",
+   "u": "http://www.australiannews.net/news/279493837/rubio-says-us-should-remain-world-leader-in-superintelligence-warns-against-letting-competitor-unfairly-catch-and-surpass-it",
+   "d": "2026-12-09",
+   "q": "australiannews.net",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
