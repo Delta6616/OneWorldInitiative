@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12T02:24:04Z",
+ "stand": "2026-12-12T17:59:16Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -17,6 +17,14 @@
    "d": "2026-12-12",
    "q": "thehindu.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "How New Shipping Containers Reach U . S . Buyers",
+   "u": "https://newsroompanama.com/2026/12/11/how-new-shipping-containers-reach-u-s-buyers-from-the-factory-to-your-yard/",
+   "d": "2026-12-12",
+   "q": "newsroompanama.com",
+   "type": "logistik",
    "c": null
   },
   {
@@ -84,6 +92,30 @@
    "c": null
   },
   {
+   "t": "Kostenloses Webinar : Technischer Jahresausblick : Aktien",
+   "u": "https://www.onvista.de/news/2026/12-10-kostenloses-webinar-technischer-jahresausblick-aktien-0-12-26590133",
+   "d": "2026-12-10",
+   "q": "onvista.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Capgemini : Multi - Agenten - KI und die WNS - Übernahme ermöglichen Prognoseanhebung !",
+   "u": "https://www.onvista.de/news/2026/12-10-capgemini-multi-agenten-ki-und-die-wns-uebernahme-ermoeglichen-prognoseanhebung-0-0-26590200",
+   "d": "2026-12-10",
+   "q": "onvista.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Dax weitet Verluste aus mit schwach erwarteten US - Börsen",
+   "u": "https://www.onvista.de/news/2026/12-10-aktien-frankfurt-dax-weitet-verluste-aus-mit-schwach-erwarteten-us-boersen-0-10-26590173",
+   "d": "2026-12-10",
+   "q": "onvista.de",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Mecklenburg - Vorpommern : Was bedeutet Schwesigs Kandidatur für den SPD - Vorsitz ?",
    "u": "https://www.n-tv.de/regionales/mecklenburg-vorpommern/Was-bedeutet-Schwesigs-Kandidatur-fuer-den-SPD-Vorsitz-id31632530.html",
    "d": "2026-12-10",
@@ -96,7 +128,7 @@
    "u": "https://www.n-tv.de/ratgeber/Wohin-mit-25-000-Euro-im-Dezember-id31631315.html",
    "d": "2026-12-10",
    "q": "n-tv.de",
-   "type": "rohstoffe",
+   "type": "finanz",
    "c": null
   },
   {
@@ -156,6 +188,14 @@
    "c": null
   },
   {
+   "t": "Inflation in den united states verharrt im November bei 3 , 7 %",
+   "u": "https://www.fuw.ch/us-inflation-verharrt-bei-3-7-380714676765",
+   "d": "2026-12-10",
+   "q": "fuw.ch",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Bundestag beschließt neue Regeln für Wind - und Solarstrom",
    "u": "https://www.freiepresse.de/nachrichten/wirtschaft/bundestag-beschliesst-neue-regeln-fuer-wind-und-solarstrom-artikel14516125",
    "d": "2026-12-10",
@@ -172,6 +212,14 @@
    "c": null
   },
   {
+   "t": "EZB und EU - Kommission drücken beim digitalen Euro aufs Tempo",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70356441-ezb-und-eu-kommission-druecken-beim-digitalen-euro-aufs-tempo-591.htm",
+   "d": "2026-12-10",
+   "q": "finanznachrichten.de",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
    "t": "MÄRKTE united states / Wall Street mit Abgaben erwartet - Inflationsdaten treffen Prognosen",
    "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70356421-maerkte-usa-wall-street-mit-abgaben-erwartet-inflationsdaten-treffen-prognosen-015.htm",
    "d": "2026-12-10",
@@ -186,6 +234,14 @@
    "q": "finanznachrichten.de",
    "type": "energie",
    "c": "as"
+  },
+  {
+   "t": "Gold : Verband sieht bei Abschwung bis zu 20 % Plus",
+   "u": "https://www.boerse-express.com/news/articles/gold-verband-sieht-bei-abschwung-bis-zu-20-plus-970634",
+   "d": "2026-12-10",
+   "q": "boerse-express.com",
+   "type": "finanz",
+   "c": "na"
   },
   {
    "t": "Devatis ruft Apixaban zurück | APOTHEKE ADHOC",
@@ -220,12 +276,36 @@
    "c": null
   },
   {
+   "t": "Residents pay double amid 10 - month halt on new LPG connections",
+   "u": "https://timesofindia.indiatimes.com/city/ranchi/residents-pay-double-amid-10-month-halt-on-new-lpg-connections/articleshow/136626958.cms",
+   "d": "2026-12-10",
+   "q": "timesofindia.indiatimes.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Internetzugang in Iran : Wie Revolutionsgarden und Sanktionen Irans Internet zusetzen",
    "u": "https://taz.de/Internetzugang-in-Iran/!6237582/",
    "d": "2026-12-10",
    "q": "taz.de",
    "type": "politik",
    "c": "as"
+  },
+  {
+   "t": "Digitaler Euro beschlossen : Anonym und bis 3 . 000 Euro",
+   "u": "https://taz.de/Digitaler-Euro-beschlossen/!6237573/",
+   "d": "2026-12-10",
+   "q": "taz.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "US - Inflation verharrt im November bei 3 , 7 Prozent",
+   "u": "https://orf.at/stories/3450650/",
+   "d": "2026-12-10",
+   "q": "orf.at",
+   "type": "finanz",
+   "c": "na"
   },
   {
    "t": "Friedensnobelpreis an Juristin Pillay verliehen",
@@ -348,6 +428,14 @@
    "c": null
   },
   {
+   "t": "Rubio says US economic pressure against Iran will continue  for the foreseeable future",
+   "u": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-us-economic-pressure-against-iran-will-continue-foreseeable",
+   "d": "2026-12-09",
+   "q": "middleeasteye.net",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Einigung zur EEG - Reform : Was sich bei Solar und Wind ändert",
    "u": "https://www.merkur.de/politik/einigung-zur-eeg-reform-was-sich-bei-solar-und-wind-aendert-zr-94631628.html",
    "d": "2026-12-09",
@@ -380,6 +468,14 @@
    "c": "eu"
   },
   {
+   "t": "What Makes Coherent Corp . ( COHR ) an Integral Component of Semiconductor Supply Chain ?",
+   "u": "https://www.insidermonkey.com/news/what-makes-coherent-corp-cohr-an-integral-component-of-semiconductor-supply-chain-1876167/",
+   "d": "2026-12-09",
+   "q": "insidermonkey.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Fed raises interest rates : What it could mean for your mortgage or car loan",
    "u": "https://www.foxla.com/news/fed-rate-decision-interest-hike",
    "d": "2026-12-09",
@@ -409,6 +505,14 @@
    "d": "2026-12-09",
    "q": "finanzen.ch",
    "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Pentagon adopts  incorrect targeting , retires  friendly fire  after F - 16 shot down",
+   "u": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
+   "d": "2026-12-09",
+   "q": "defensenews.com",
+   "type": "logistik",
    "c": "na"
   },
   {
@@ -452,12 +556,36 @@
    "c": null
   },
   {
+   "t": "Iran imposes public - sector shutdown amid gas shortages as US ramps up economic pressure",
+   "u": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
+   "d": "2026-12-09",
+   "q": "kesq.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Summerville Seeking Bids For Mowing And Clearing 29 Miles Of Natural Gas Right - Of - Way",
    "u": "https://chattooga1180.com/summerville-seeking-bids-for-mowing-and-clearing-29-miles-of-natural-gas-right-of-way/",
    "d": "2026-12-09",
    "q": "chattooga1180.com",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "Rubio says US pressure on Iran will continue",
+   "u": "http://www.russiaherald.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
+   "d": "2026-12-09",
+   "q": "russiaherald.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Iran IRGC says 2",
+   "u": "http://www.iranherald.com/news/279493557/iran-irgc-says-2-violating-vessels-exploded-in-hormuz-strait",
+   "d": "2026-12-09",
+   "q": "iranherald.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
@@ -704,14 +832,6 @@
    "u": "https://www.ots.at/presseaussendung/OTS_20261207_OTS0010/konsumkredite-auf-rekordkurs-oesterreicher-achten-auf-kosten-und-persoenliche-beratung",
    "d": "2026-12-07",
    "q": "ots.at",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Im Überblick : Beliebte Aktien -/ Index - Anleihen der LBBW",
-   "u": "https://www.onvista.de/news/2026/12-07-im-ueberblick-beliebte-aktien-index-anleihen-der-lbbw-0-51-26587967",
-   "d": "2026-12-07",
-   "q": "onvista.de",
    "type": "finanz",
    "c": null
   },
