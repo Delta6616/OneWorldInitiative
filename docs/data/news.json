@@ -1,8 +1,48 @@
 {
- "stand": "2026-12-12T21:19:39Z",
+ "stand": "2026-12-13T07:30:39Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Iran Orders Another Nationwide Shutdown to Deal with Power Shortages",
+   "u": "https://www.breitbart.com/national-security/2026/12/11/iran-orders-another-nationwide-shutdown-to-deal-with-power-shortages/",
+   "d": "2026-12-13",
+   "q": "breitbart.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Supply Chain Management vs . Logistics : What the Difference ?",
+   "u": "https://smallbiztrends.com/what-is-difference-between-supply-chain-management-and-logistics/",
+   "d": "2026-12-13",
+   "q": "smallbiztrends.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Three Maritime Giants Compete for Corozal and Telfers Ports . The Bidding War for the Panama Canal Ports Continues .",
+   "u": "https://newsroompanama.com/2026/12/12/three-maritime-giants-compete-for-corozal-and-telfers-ports-the-bidding-war-for-the-panama-canal-ports-continues/",
+   "d": "2026-12-13",
+   "q": "newsroompanama.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Piyush Goyal says India diversified energy sources helped avert fuel crisis",
+   "u": "http://www.greekherald.com/news/279500646/piyush-goyal-says-india-diversified-energy-sources-helped-avert-fuel-crisis",
+   "d": "2026-12-13",
+   "q": "greekherald.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Daily World Briefing , Dec . 13",
+   "u": "http://www.asiabulletin.com/news/279500638/daily-world-briefing-dec-13",
+   "d": "2026-12-13",
+   "q": "asiabulletin.com",
+   "type": "logistik",
+   "c": null
+  },
   {
    "t": "Farm optimism takes hit : survey – Winnipeg Free Press",
    "u": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
@@ -114,6 +154,14 @@
    "q": "thehindu.com",
    "type": "energie",
    "c": "as"
+  },
+  {
+   "t": "Trump Awkwardly Changes His Tune Days After Iran Victory Boast",
+   "u": "https://www.thedailybeast.com/trump-awkwardly-changes-his-tune-days-after-iran-victory-boast",
+   "d": "2026-12-10",
+   "q": "thedailybeast.com",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "Räuber überfallen Hausbewohner zu Hause und verletzen sie schwer",
@@ -236,6 +284,14 @@
    "c": null
   },
   {
+   "t": "Daily Gold Trading Report - Thursday , December 10 , 2026",
+   "u": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
+   "d": "2026-12-10",
+   "q": "investorideas.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Vodafone und 1 & 1 : vzbv - Sammelklagen wegen Preiserhöhungen",
    "u": "https://www.hna.de/verbraucher/vodafone-und-vzbv-sammelklagen-wegen-preiserhoehungen-zr-94632897.html",
    "d": "2026-12-10",
@@ -296,6 +352,14 @@
    "u": "https://www.cubaheadlines.com/articles/347767",
    "d": "2026-12-10",
    "q": "cubaheadlines.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Friedensnobelpreis an Völkerrechtlerin Pillay verliehen",
+   "u": "https://www.come-on.de/politik/friedensnobelpreis-an-voelkerrechtlerin-pillay-verliehen-zr-94632713.html",
+   "d": "2026-12-10",
+   "q": "come-on.de",
    "type": "politik",
    "c": null
   },
@@ -898,206 +962,6 @@
    "q": "dailynews.co.tz",
    "type": "energie",
    "c": null
-  },
-  {
-   "t": "US Fighter Jet Likely Downed by Friendly Fire Near Strait of Hormuz",
-   "u": "https://www.wmal.com/2026/12/07/us-fighter-jet-likely-downed-by-friendly-fire-near-strait-of-hormuz/",
-   "d": "2026-12-07",
-   "q": "wmal.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Hydrogen pipeline leak , fire closes parts of Rotterdam port",
-   "u": "https://www.wgal.com/article/hydrogen-pipeline-leak-firerotterdam-port-halts-trains/74627294",
-   "d": "2026-12-07",
-   "q": "wgal.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "China vows to engage both US parties in Congress as chip curbs loom",
-   "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/china-vows-to-engage-both-us-parties-in-congress-as-chip-curbs-loom",
-   "d": "2026-12-07",
-   "q": "thestar.com.my",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Konsumkredite auf Rekordkurs : Österreicher achten auf Kosten und persönliche Beratung",
-   "u": "https://www.ots.at/presseaussendung/OTS_20261207_OTS0010/konsumkredite-auf-rekordkurs-oesterreicher-achten-auf-kosten-und-persoenliche-beratung",
-   "d": "2026-12-07",
-   "q": "ots.at",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "EQS - News : Natives Olivenöl extra : Unaprol und France Olive Production gemeinsam für den Gesundheitsschutz und die Exzellenz der Lieferkette",
-   "u": "https://www.onvista.de/news/2026/12-07-eqs-news-natives-olivenoel-extra-unaprol-und-france-olive-production-gemeinsam-fuer-den-gesundheitsschutz-und-die-exzellenz-der-lieferkette-0-37-26588032",
-   "d": "2026-12-07",
-   "q": "onvista.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Trump War on Friendly Fire Should Extend to Ukraine",
-   "u": "https://www.newsweek.com/trump-war-friendly-fire-ukraine-russia-putin-12799425",
-   "d": "2026-12-07",
-   "q": "newsweek.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Wer einen Hund hat , sollte jetzt bei Lidl reinschauen : Die Millionenidee hinter dem Flexxgrip - Halsband",
-   "u": "https://www.netzwelt.de/schnaeppchen/261806-hund-sollte-lidl-reinschauen-millionenidee-flexxgrip-halsband.html",
-   "d": "2026-12-07",
-   "q": "netzwelt.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Alle 3 bis 4 Wochen ins Nagelstudio ? Diese 4 Fehler können deine Nägel brüchig machen",
-   "u": "https://www.myself.de/beauty/naegel/gelnaegel-fehler-bruechige-naegel-verursachen-c/",
-   "d": "2026-12-07",
-   "q": "myself.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Punjab Ghar Ghar Ration Scheme Brings Food Grains to Citizen Doorsteps",
-   "u": "https://www.moneycontrol.com/city/punjab-s-ghar-ghar-ration-scheme-brings-food-grains-to-citizens-doorsteps-article-14097996.html",
-   "d": "2026-12-07",
-   "q": "moneycontrol.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Anthropic CEO Dario Amodei says AI development should pause only if China also agrees",
-   "u": "https://www.livemint.com/technology/anthropic-ceo-dario-amodei-says-ai-development-should-pause-only-if-china-also-agrees-11796641433744.html",
-   "d": "2026-12-07",
-   "q": "livemint.com",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "VPF vs fixed deposits : Where should salaried investors invest ₹1 lakh for better returns over 10 , 20 and 30 years ?",
-   "u": "https://www.livemint.com/money/personal-finance/vpf-vs-fixed-deposits-where-should-salaried-investors-invest-1-lakh-for-better-returns-over-10-20-and-30-years-11796641601287.html",
-   "d": "2026-12-07",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Ukraine - Verhandlungen : Wadephul und Rubio warnen vor Putin",
-   "u": "https://www.kreiszeitung.de/politik/ukraine-verhandlungen-wadephul-und-rubio-warnen-vor-putin-94626404.html",
-   "d": "2026-12-07",
-   "q": "kreiszeitung.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Search Funds : Wie junge Manager Mittelständler ohne Erben übernehmen",
-   "u": "https://www.handelsblatt.com/unternehmen/mittelstand/search-funds-wie-junge-manager-mittelstaendler-ohne-erben-uebernehmen/100272132.html",
-   "d": "2026-12-07",
-   "q": "handelsblatt.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Niederlande : Großbrand mit Wasserstoff legt Hafen von Rotterdam lahm",
-   "u": "https://www.handelsblatt.com/politik/international/niederlande-grossbrand-mit-wasserstoff-legt-hafen-von-rotterdam-lahm/100275648.html",
-   "d": "2026-12-07",
-   "q": "handelsblatt.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Immobilien : „ Höhere Gaspreise erreichen Haushalte oft erst verzögert",
-   "u": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-hoehere-gaspreise-erreichen-haushalte-oft-erst-verzoegert/100271996.html",
-   "d": "2026-12-07",
-   "q": "handelsblatt.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
-   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=abfjnrhi0a0030gn22el1csq62",
-   "d": "2026-12-07",
-   "q": "funkytaurusmedia.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Bulls Extend Winning Streak As Sensex Surges 681 Points , Nifty Eyes 26 , 000 Amid IT - Led Rally",
-   "u": "https://www.freepressjournal.in/business/bulls-extend-winning-streak-as-sensex-surges-681-points-nifty-eyes-26000-amid-it-led-rally",
-   "d": "2026-12-07",
-   "q": "freepressjournal.in",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Diese Aktie steigt : +56 % in einer Woche und Armee - Aufträge aus Korea !",
-   "u": "https://www.boersennews.de/nachrichten/partner/mediafeed/diese-aktie-steigt-56-in-einer-woche-und-armee-auftraege-aus-korea/5381293/",
-   "d": "2026-12-07",
-   "q": "boersennews.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "What is happening in the US Treasury bond market ?",
-   "u": "https://www.aol.com/articles/happening-us-treasury-bond-market-110059000.html",
-   "d": "2026-12-07",
-   "q": "aol.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "FTSE 100 near record highs as energy stocks gain ahead of central bank decisions",
-   "u": "https://www.aol.com/articles/ftse-100-near-record-highs-110401000.html",
-   "d": "2026-12-07",
-   "q": "aol.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "AM Markets Need to Know : Trump demands Fed rate cuts , Blue Origin raises $10B , and more",
-   "u": "https://seekingalpha.com/news/4679883-am-markets-need-to-know-trump-demands-fed-rate-cuts-blue-origin-raises-10b-and-more",
-   "d": "2026-12-07",
-   "q": "seekingalpha.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Nvidia shares fall amid delayed SEC filing",
-   "u": "https://seekingalpha.com/news/4679878-nvidia-shares-fall-amid-delayed-sec-filing",
-   "d": "2026-12-07",
-   "q": "seekingalpha.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Nigeria $1 Billion Azikel Refinery targets March 2027 start as state oil firm takes bulk of output",
-   "u": "https://nationalaccordnewspaper.com/nigerias-1-billion-azikel-refinery-targets-march-2027-start-as-state-oil-firm-takes-bulk-of-output/",
-   "d": "2026-12-07",
-   "q": "nationalaccordnewspaper.com",
-   "type": "energie",
-   "c": "af"
-  },
-  {
-   "t": "QatarEnergy North Field West Expansion Faces",
-   "u": "https://aogdigital.com/news/544829-qatarenergys-north-field-west-expansion-faces-hormuzrelated-setback",
-   "d": "2026-12-07",
-   "q": "aogdigital.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Indian Oil board approves four green energy , refining and petrochemical projects worth Rs 16 , 649 crore",
-   "u": "http://www.calcuttanews.net/news/279485465/indian-oil-board-approves-four-green-energy-refining-and-petrochemical-projects-worth-rs-16649-crore",
-   "d": "2026-12-07",
-   "q": "calcuttanews.net",
-   "type": "energie",
-   "c": "as"
   }
  ]
 }
