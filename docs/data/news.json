@@ -1,8 +1,144 @@
 {
- "stand": "2026-12-14T13:50:51Z",
+ "stand": "2026-12-14T23:19:11Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "White House says there is no active criminal investigation of the Fed Cook before hearing",
+   "u": "https://www.wsls.com/news/politics/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
+   "d": "2026-12-14",
+   "q": "wsls.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "ROUNDUP / Aktien Europa Schluss : Stagnation - Warten auf Zinssignale der EZB | wallstreetONLINE",
+   "u": "https://www.wallstreet-online.de/nachricht/21837993-roundup-aktien-europa-schluss-stagnation-warten-zinssignale-ezb",
+   "d": "2026-12-14",
+   "q": "wallstreet-online.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Colombia Oil Pipelines Hit in Arauca Attacks",
+   "u": "https://www.riotimesonline.com/colombia-oil-pipelines-attacked-arauca-cenit-emergency-plan/",
+   "d": "2026-12-14",
+   "q": "riotimesonline.com",
+   "type": "energie",
+   "c": "sa"
+  },
+  {
+   "t": "Chile Economists Urge December Rate Hold",
+   "u": "https://www.riotimesonline.com/chile-economists-urge-central-bank-rate-hold-4-5-percent-december-2026/",
+   "d": "2026-12-14",
+   "q": "riotimesonline.com",
+   "type": "finanz",
+   "c": "sa"
+  },
+  {
+   "t": "Brazil 2026 Inflation Forecast Rises to 5 . 2 %",
+   "u": "https://www.riotimesonline.com/brazil-inflation-forecast-5-2-percent-focus-december-2026/",
+   "d": "2026-12-14",
+   "q": "riotimesonline.com",
+   "type": "finanz",
+   "c": "sa"
+  },
+  {
+   "t": "Dalston fuel terminal near Carlisle reopens under new owner",
+   "u": "https://www.in-cumbria.com/news/26816459.dalston-fuel-terminal-near-carlisle-reopens-new-owner/",
+   "d": "2026-12-14",
+   "q": "in-cumbria.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Chip Stocks Have Lost More Than A Third Of Their Value Since June . Could A Nvidia Forecast Cut Be The Turning Point ?",
+   "u": "https://www.ibtimes.com/chip-stocks-nvidia-forecast-cut-semiconductor-selloff-3810852",
+   "d": "2026-12-14",
+   "q": "ibtimes.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Behörde meldet neuen Vorfall in Straße von Hormus",
+   "u": "https://www.finanzen.net/nachricht/rohstoffe/behoerde-meldet-neuen-vorfall-in-strasse-von-hormus-16117139",
+   "d": "2026-12-14",
+   "q": "finanzen.net",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "MÄRKTE EUROPA / Kraftloser Erholungsversuch - Autoaktien gesucht",
+   "u": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-kraftloser-erholungsversuch-autoaktien-gesucht-16117132",
+   "d": "2026-12-14",
+   "q": "finanzen.net",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Orlen Lietuva pledges EUR 150m solidarity payment",
+   "u": "https://www.delfi.lt/en/politics/orlen-lietuva-to-pay-at-least-eur-150mn-as-solidarity-contribution-pm-120348071",
+   "d": "2026-12-14",
+   "q": "delfi.lt",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Tata Sons listing : All eyes on Tata Trusts as battle for 75 % vote heats up",
+   "u": "https://www.business-standard.com/companies/news/tata-sons-listing-all-eyes-on-tata-trusts-as-battle-for-75-vote-heats-up-126121401395_1.html",
+   "d": "2026-12-14",
+   "q": "business-standard.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
+   "u": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
+   "d": "2026-12-14",
+   "q": "wtop.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
+   "u": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
+   "d": "2026-12-14",
+   "q": "timesofindia.indiatimes.com",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
+   "t": "G20 Summit 2026 : G20 summit : Xi takes swipe at Trump tariffs , calls for US - China cooperation ; top developments",
+   "u": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms",
+   "d": "2026-12-14",
+   "q": "timesofindia.indiatimes.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Xi Jinping warns G20 against trade restrictions , says cooperation key to addressing global trade imbalances",
+   "u": "https://news.webindia123.com/news/Articles/World/20261214/4532751.html",
+   "d": "2026-12-14",
+   "q": "news.webindia123.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Iran will never yield to US economic pressure , sanctions or blockade : Araghchi",
+   "u": "https://news.webindia123.com/news/Articles/World/20261214/4532340.html",
+   "d": "2026-12-14",
+   "q": "news.webindia123.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Cashewkerne im Check : Nährwerte , Studien und gesunde Effekte",
+   "u": "http://www.merkur.de/leben/fitness/cashewkerne-im-check-naehrwerte-studien-und-gesunde-effekte-zr-94637670.html",
+   "d": "2026-12-14",
+   "q": "merkur.de",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "How a cap on credit cards would impact borrowers and rewards programs",
    "u": "https://www.yankton.net/news/national_ap/article_1dfeddf2-9990-53b2-b525-0663e7008597.html",
@@ -36,6 +172,14 @@
    "c": "na"
   },
   {
+   "t": "Irans geheime Ölmilliarden : Zum Tode verurteilt – jetzt könnte Teheran ausgerechnet diesen Mann brauchen | wallstreetONLINE",
+   "u": "https://www.wallstreet-online.de/nachricht/21825959-irans-geheime-oelmilliarden-tode-verurteilt-teheran-ausgerechnet",
+   "d": "2026-12-13",
+   "q": "wallstreet-online.de",
+   "type": "energie",
+   "c": "as"
+  },
+  {
    "t": "John Deere sees potential to expand agricultural cooperation with Azerbaijan ( VIDEO )",
    "u": "https://www.trend.az/azerbaijan/4257103.html",
    "d": "2026-12-13",
@@ -50,6 +194,14 @@
    "q": "topagrar.com",
    "type": "logistik",
    "c": "af"
+  },
+  {
+   "t": "US indicts Megaspeed - linked executive in US$2 . 5 billion Nvidia chip - smuggling case",
+   "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/13/us-indicts-megaspeed-linked-executive-in-us25-billion-nvidia-chip-smuggling-case",
+   "d": "2026-12-13",
+   "q": "thestar.com.my",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Broncos fall 5 - 3 to Wheat Kings on Teddy Bear Toss Night - SwiftCurrentOnline . com - Local news , Weather , Sports , Free Classifieds and Job Listings",
@@ -73,6 +225,14 @@
    "d": "2026-12-13",
    "q": "schwarzwaelder-bote.de",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Hawaiian Electric Gets Up To $3B DOE Infrastructure Loan",
+   "u": "https://www.rigzone.com/news/hawaiian_electric_gets_up_to_3b_doe_infrastructure_loan-13-dec-2026-185294-article/",
+   "d": "2026-12-13",
+   "q": "rigzone.com",
+   "type": "energie",
    "c": null
   },
   {
@@ -100,12 +260,36 @@
    "c": null
   },
   {
+   "t": "How Much Enterprise Products Stock Would It Take to Become a Millionaire ?",
+   "u": "https://www.fool.com/investing/2026/12/12/how-much-enterprise-products-stock-would-it-take-to-become-a-millionaire/?source=iedfolrf0000001",
+   "d": "2026-12-13",
+   "q": "fool.com",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Drought leaves Nabouwalu Market with little to no vegetables",
    "u": "https://www.fijivillage.com/news/drought-leaves-nabouwalu-market-with-little-to-no-vegetables-0ca0a5/",
    "d": "2026-12-13",
    "q": "fijivillage.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "HBO Not Doing  Harry Potter  Series Screeners",
+   "u": "https://www.darkhorizons.com/hbo-not-doing-harry-potter-series-screeners/",
+   "d": "2026-12-13",
+   "q": "darkhorizons.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Piyush Goyal accompanies PM Modi to US amid trade deal talks",
+   "u": "https://www.business-standard.com/economy/news/piyush-goyal-accompanies-pm-modi-to-us-amid-india-us-trade-deal-talks-126121300731_1.html",
+   "d": "2026-12-13",
+   "q": "business-standard.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Iran Orders Another Nationwide Shutdown to Deal with Power Shortages",
@@ -116,6 +300,14 @@
    "c": "as"
   },
   {
+   "t": "Trump embraces  crime bos persona Mueller used to indict him : historian",
+   "u": "https://www.alternet.org/trump-mueller-2678714279/",
+   "d": "2026-12-13",
+   "q": "alternet.org",
+   "type": "energie",
+   "c": "na"
+  },
+  {
    "t": "6 soldiers killed in military helicopter crash in Indonesia",
    "u": "https://tribune.com.pk/story/2645382/6-soldiers-killed-in-military-helicopter-crash-in-indonesia",
    "d": "2026-12-13",
@@ -124,12 +316,28 @@
    "c": "as"
   },
   {
+   "t": "Argentinische Volkswirtschaft : Mileis Wirtschaftswunder fordert einen hohen Preis",
+   "u": "https://taz.de/Argentinische-Volkswirtschaft/!6238112/",
+   "d": "2026-12-13",
+   "q": "taz.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Supply Chain Management vs . Logistics : What the Difference ?",
    "u": "https://smallbiztrends.com/what-is-difference-between-supply-chain-management-and-logistics/",
    "d": "2026-12-13",
    "q": "smallbiztrends.com",
    "type": "logistik",
    "c": null
+  },
+  {
+   "t": "Lutnick May Not Be the Only Trump Official the Senate Wants to Talk to , Sen . Kennedy Says",
+   "u": "https://redstate.com/joesquire/2026/12/13/lutnick-may-not-be-the-only-trump-official-the-senate-wants-to-talk-to-sen-kennedy-says-n2210432",
+   "d": "2026-12-13",
+   "q": "redstate.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Three Maritime Giants Compete for Corozal and Telfers Ports . The Bidding War for the Panama Canal Ports Continues .",
@@ -297,6 +505,14 @@
    "d": "2026-12-12",
    "q": "newsroompanama.com",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Erkältung : Diese 5 Heilpflanzen können helfen – eine überrascht",
+   "u": "http://www.kreisbote.de/welt/erkaeltung-diese-heilpflanzen-koennen-helfen-eine-ueberrascht-zr-94631144.html",
+   "d": "2026-12-12",
+   "q": "kreisbote.de",
+   "type": "energie",
    "c": null
   },
   {
@@ -716,14 +932,6 @@
    "c": null
   },
   {
-   "t": "Fed Rate Rise Looms as Wall Street Rallies | Global Economy , Dec 9",
-   "u": "https://www.riotimesonline.com/global-economy-briefing-december-9-2026/",
-   "d": "2026-12-09",
-   "q": "riotimesonline.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
    "t": "Careful what youre wishing for : Expert eyes Clarence Thomas dissent that haunts Trump",
    "u": "https://www.rawstory.com/clarence-thomas-2678677262/",
    "d": "2026-12-09",
@@ -769,14 +977,6 @@
    "d": "2026-12-09",
    "q": "merkur.de",
    "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Tim Raue meckert , als er bei „ The Taste  an den Herd muss : „ Bin meines Erachtens nicht hier , um zu kochen",
-   "u": "https://www.merkur.de/boulevard/tim-raue-meckert-als-er-bei-the-taste-an-den-herd-muss-bin-meines-erachtens-nicht-hier-um-zu-kochen-zr-94631638.html",
-   "d": "2026-12-09",
-   "q": "merkur.de",
-   "type": "energie",
    "c": null
   },
   {
@@ -842,6 +1042,14 @@
    "q": "defensenews.com",
    "type": "logistik",
    "c": "na"
+  },
+  {
+   "t": "Silber Preis : Haufenweise Kontrakte wollen echtes Metall",
+   "u": "https://www.boerse-express.com/news/articles/silber-preis-haufenweise-kontrakte-wollen-echtes-metall-970454",
+   "d": "2026-12-09",
+   "q": "boerse-express.com",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "JCB  considering legal response  over claims it supplied machines to Russia",
