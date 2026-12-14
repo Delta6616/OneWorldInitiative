@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T23:43:13Z",
+ "stand": "2026-12-14T13:50:51Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -9,6 +9,14 @@
    "d": "2026-12-13",
    "q": "yankton.net",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "First Alert Weather : Mild , a bit breezy , and a few showers today , then tracking widespread rain and wind tomorrow",
+   "u": "https://www.whec.com/weather-news/first-alert-weather-mild-a-bit-breezy-and-a-few-showers-today-then-tracking-widespread-rain-and-wind-tomorrow/",
+   "d": "2026-12-13",
+   "q": "whec.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -26,6 +34,30 @@
    "q": "whec.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "John Deere sees potential to expand agricultural cooperation with Azerbaijan ( VIDEO )",
+   "u": "https://www.trend.az/azerbaijan/4257103.html",
+   "d": "2026-12-13",
+   "q": "trend.az",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Maul - und Klauenseuche wird Südafrika 693 Mio . € kosten , weil Impfstofffabrik nicht fertig wird",
+   "u": "https://www.topagrar.com/panorama/news/mks-kostet-sudafrika-693-mio-eur-weil-impfstofffabrik-nicht-fertig-wird-20032159.html",
+   "d": "2026-12-13",
+   "q": "topagrar.com",
+   "type": "logistik",
+   "c": "af"
+  },
+  {
+   "t": "Broncos fall 5 - 3 to Wheat Kings on Teddy Bear Toss Night - SwiftCurrentOnline . com - Local news , Weather , Sports , Free Classifieds and Job Listings",
+   "u": "https://www.swiftcurrentonline.com/articles/broncos-fall-5-3-to-wheat-kings-on-teddy-bear-toss-night",
+   "d": "2026-12-13",
+   "q": "swiftcurrentonline.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Five tankers strike mines in Strait of Hormuz",
@@ -65,6 +97,14 @@
    "d": "2026-12-13",
    "q": "hawaiilife.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Drought leaves Nabouwalu Market with little to no vegetables",
+   "u": "https://www.fijivillage.com/news/drought-leaves-nabouwalu-market-with-little-to-no-vegetables-0ca0a5/",
+   "d": "2026-12-13",
+   "q": "fijivillage.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -132,6 +172,14 @@
    "c": "eu"
   },
   {
+   "t": "Weinflasche blitzschnell öffnen : Luftdruck - Korkenzieher im Deal",
+   "u": "http://www.fnp.de/produktempfehlung/weinflasche-blitzschnell-oeffnen-luftdruck-korkenzieher-im-deal-zr-94629956.html",
+   "d": "2026-12-13",
+   "q": "fnp.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "India 10 - year G - sec yield may ease to 7 . 1 % by December - end , 6 . 75 - 7 % by March 2027 : SBI",
    "u": "http://www.bangladeshsun.com/news/279500836/india-10-year-g-sec-yield-may-ease-to-71-by-december-end-675-7-by-march-2027-sbi",
    "d": "2026-12-13",
@@ -180,6 +228,30 @@
    "c": null
   },
   {
+   "t": "scone , n . meanings , etymology and more | Oxford English Dictionary",
+   "u": "https://www.oed.com/dictionary/scone_n",
+   "d": "2026-12-12",
+   "q": "oed.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Round hay bale prices nearly double in East Texas",
+   "u": "https://www.kltv.com/2026/12/11/round-hay-bale-prices-nearly-double-east-texas/",
+   "d": "2026-12-12",
+   "q": "kltv.com",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
+   "t": "Farmer Focus : Advice from a font of hedge management",
+   "u": "https://www.fwi.co.uk/arable/farmer-focus/farmer-focus-advice-from-a-font-of-hedge-management",
+   "d": "2026-12-12",
+   "q": "fwi.co.uk",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
    "t": "US to impose export controls on quantum computing technology",
    "u": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
    "d": "2026-12-12",
@@ -209,6 +281,14 @@
    "d": "2026-12-12",
    "q": "atlantanewsfirst.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Ted Leonsis says Alex Ovechkin wont retire early despite difficult start to final NHL season with Capitals :  He wants to go out a winner",
+   "u": "https://russianmachineneverbreaks.com/2026/12/11/ted-leonsis-alex-ovechkin-early-retirement-final-nhl-season-capitals-winner/",
+   "d": "2026-12-12",
+   "q": "russianmachineneverbreaks.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -858,222 +938,6 @@
    "q": "australiannews.net",
    "type": "politik",
    "c": "na"
-  },
-  {
-   "t": "India allows refiners to use China , Hong Kong vessels to import oil , gas",
-   "u": "https://www.thehindubusinessline.com/economy/india-allows-refiners-to-use-china-hong-kong-vessels-to-import-oil-gas/article71792075.ece",
-   "d": "2026-12-08",
-   "q": "thehindubusinessline.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Chinese Executive Who Worked on Behalf of Megaspeed Charged With Diverting Nvidia Chips to China",
-   "u": "https://www.theepochtimes.com/us/chinese-ceo-who-worked-on-behalf-of-megaspeed-charged-with-diverting-nvidia-chips-to-china-6134229",
-   "d": "2026-12-08",
-   "q": "theepochtimes.com",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "The US AI advantage relies on hard power , not better tech",
-   "u": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
-   "d": "2026-12-08",
-   "q": "taipeitimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Zwei Jahre nach Assad - Sturz : Syrien richtet sich langsam wieder auf",
-   "u": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
-   "d": "2026-12-08",
-   "q": "tagesschau.de",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Canada - US defence ties remain intact amid Pentagon report",
-   "u": "https://www.straitstimes.com/world/canada-says-us-defense-ties-intact-after-report-that-hegseth-wants-curbs",
-   "d": "2026-12-08",
-   "q": "straitstimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Record Natural Gas Output Could Ease Farm Costs",
-   "u": "https://www.rfdtv.com/record-natural-gas-output-could-ease-farm-costs",
-   "d": "2026-12-08",
-   "q": "rfdtv.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Schnäppchen : Günstiger Xiaomi TV F 65 2026 mit 4K - HDR",
-   "u": "https://www.prad.de/schnaeppchen-guenstiger-xiaomi-tv-f-65-2026-mit-4k-hdr-65-zoll-und-fire-os/",
-   "d": "2026-12-08",
-   "q": "prad.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Stimmung in der maritimen Wirtschaft hellt sich auf",
-   "u": "https://www.noz.de/deutschland-welt/niedersachsen/artikel/stimmung-in-der-maritimen-wirtschaft-hellt-sich-auf-51868414",
-   "d": "2026-12-08",
-   "q": "noz.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Trade Republic startet kostenloses Gemeinschaftskonto : 2 , 5 Prozent Zinsen und 2 Karten - für wen es sich lohnt",
-   "u": "https://www.netzwelt.de/news/261881-trade-republic-startet-kostenloses-gemeinschaftskonto-25-prozent-zinsen-2-karten-wen-lohnt.html",
-   "d": "2026-12-08",
-   "q": "netzwelt.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "The world is facing a critical shortage of metals these rock - eating microbes could help",
-   "u": "https://www.nature.com/articles/d41586-026-03961-9",
-   "d": "2026-12-08",
-   "q": "nature.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Ukraine - Krieg im Liveticker : +++ 17 : 27 Tote nach russischem Drohnenangriff in der Westukraine +++",
-   "u": "https://www.n-tv.de/politik/17-27-Tote-nach-russischem-Drohnenangriff-in-der-Westukraine-id30859357.html",
-   "d": "2026-12-08",
-   "q": "n-tv.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "US courts Glencore , First Quantum for new copper smelter",
-   "u": "https://www.mining.com/us-courts-glencore-first-quantum-for-new-copper-smelter/",
-   "d": "2026-12-08",
-   "q": "mining.com",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Press Release",
-   "u": "https://www.mining.com/press-release/?id=6b182e9b0582c09af64ccdc3",
-   "d": "2026-12-08",
-   "q": "mining.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Canada takes centre stage in EU critical minerals list",
-   "u": "https://www.mining.com/canada-takes-centre-stage-in-eus-critical-minerals-list/",
-   "d": "2026-12-08",
-   "q": "mining.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Tilray Brands , Inc .: Tilray stärkt europäische Marktführerschaft und baut Präsenz im italienischen öffentlichen Gesundheitswesen durch Zuschlag bei Ausschreibung für medizinisches Cannabis in der Toskana aus",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70334965-tilray-brands-inc-tilray-staerkt-europaeische-marktfuehrerschaft-und-baut-praesenz-im-italienischen-oeffentlichen-gesundheitswesen-durch-zuschlag-bei-au-382.htm",
-   "d": "2026-12-08",
-   "q": "finanznachrichten.de",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "US - Anleihen : Kursgewinne",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70334912-us-anleihen-kursgewinne-016.htm",
-   "d": "2026-12-08",
-   "q": "finanznachrichten.de",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "WOCHENVORSCHAU : Termine bis 22 . Dezember 2026",
-   "u": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-22-dezember-2026-16108316",
-   "d": "2026-12-08",
-   "q": "finanzen.net",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "The Fed is expected to raise interest rates on Wednesday . How many more hikes could follow in 2027 ?",
-   "u": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
-   "d": "2026-12-08",
-   "q": "cbsnews.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Rate cuts hit economy as Reserve Bank ponders next move",
-   "u": "https://www.canberratimes.com.au/story/9405736/rate-cuts-hit-economy-as-reserve-bank-ponders-next-move/",
-   "d": "2026-12-08",
-   "q": "canberratimes.com.au",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Die meisten Roboterbetriebe bleiben den Zuchtorganisationen treu",
-   "u": "https://www.bauernzeitung.ch/artikel/tiere/die-meisten-roboterbetriebe-bleiben-den-zuchtorganisationen-treu",
-   "d": "2026-12-08",
-   "q": "bauernzeitung.ch",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Centre Exempts State - Run OMCs From China Curbs to Charter Vessels for Gulf Oil , Gas",
-   "u": "https://www.asianage.com/nation/centre-exempts-state-run-omcs-from-china-curbs-to-charter-vessels-for-gulf-oil-gas-2012029",
-   "d": "2026-12-08",
-   "q": "asianage.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Nvidia Faces Filing Deadline After Warning Of Weak Financial Controls",
-   "u": "https://www.aol.com/articles/nvidia-faces-filing-deadline-warning-155031000.html",
-   "d": "2026-12-08",
-   "q": "aol.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "3 Energy Stocks to Buy Before the Year Ends",
-   "u": "https://www.aol.com/articles/3-energy-stocks-buy-ends-162002000.html",
-   "d": "2026-12-08",
-   "q": "aol.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "New modeling tool creates carbon market transparency for farmers",
-   "u": "https://news.cornell.edu/stories/2026/12/new-modeling-tool-creates-carbon-market-transparency-farmers",
-   "d": "2026-12-08",
-   "q": "news.cornell.edu",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "US - Notenbank dürfte Leitzins anheben",
-   "u": "https://kurier.at/wirtschaft/us-notenbank-leitzins-anhebung-2026/403211508",
-   "d": "2026-12-08",
-   "q": "kurier.at",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Canada trade surplus narrowed in October amid U . S . tariffs , import bans - National",
-   "u": "https://globalnews.ca/news/12183843/trade-surplus-october-2026/",
-   "d": "2026-12-08",
-   "q": "globalnews.ca",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Tanzania moves to fast - track implementation of its major oil and natural gas projects",
-   "u": "https://dailynews.co.tz/tanzania-moves-to-fast-track-implementation-of-its-major-oil-and-natural-gas-projects/",
-   "d": "2026-12-08",
-   "q": "dailynews.co.tz",
-   "type": "energie",
-   "c": null
   }
  ]
 }
