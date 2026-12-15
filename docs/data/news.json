@@ -1,8 +1,40 @@
 {
- "stand": "2026-12-14T23:19:11Z",
+ "stand": "2026-12-15T11:21:38Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Nessel looks back at civil cases some successful , some not during 8 years in office",
+   "u": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office",
+   "d": "2026-12-15",
+   "q": "wmuk.org",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Study recommends increase in Danville utility rates",
+   "u": "https://www.wdbj7.com/2026/12/15/study-recommends-increase-danville-utility-rates/",
+   "d": "2026-12-15",
+   "q": "wdbj7.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Ampol sick of waiting for certainty : $3b biofuel refinery paused | Farm Weekly",
+   "u": "https://www.farmweekly.com.au/story/9409340/ampol-sick-of-waiting-for-certainty-3b-biofuel-refinery-paused/",
+   "d": "2026-12-15",
+   "q": "farmweekly.com.au",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Coal terminal  failure threaten electricity generation - Newspaper",
+   "u": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
+   "d": "2026-12-15",
+   "q": "dawn.com",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "White House says there is no active criminal investigation of the Fed Cook before hearing",
    "u": "https://www.wsls.com/news/politics/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
@@ -866,286 +898,6 @@
    "q": "orf.at",
    "type": "politik",
    "c": null
-  },
-  {
-   "t": "Fed raises rates again as inflation concerns outweigh job market risks",
-   "u": "https://www.wxyz.com/life/money/fed-raises-rates-again-as-inflation-concerns-outweigh-job-market-risks",
-   "d": "2026-12-09",
-   "q": "wxyz.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
-   "u": "https://www.wsls.com/business/2026/12/09/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/",
-   "d": "2026-12-09",
-   "q": "wsls.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "ASML warns of  unintended consequence if US passes tighter export controls Dutch officials vow  whatever it take to kill US - proposed DUV and servicing bans",
-   "u": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
-   "d": "2026-12-09",
-   "q": "tomshardware.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Indian bonds bolted in place as Fed decision looms - The HinduBusinessLine",
-   "u": "https://www.thehindubusinessline.com/markets/indian-bonds-bolted-in-place-as-fed-decision-looms/article71794285.ece",
-   "d": "2026-12-09",
-   "q": "thehindubusinessline.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Werbung in der KI : Verlassen Sie sich bei Kaufentscheidungen nicht auf ChatGPT und Co .",
-   "u": "https://www.tagesspiegel.de/berlin/werbung-in-der-ki-verlassen-sie-sich-bei-kaufentscheidungen-nicht-auf-chatgpt-und-co-16380247.html",
-   "d": "2026-12-09",
-   "q": "tagesspiegel.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "CAC 40 Up Over 5 %; Safran Rises On New Orders",
-   "u": "https://www.rttnews.com/story.aspx?Id=3721721",
-   "d": "2026-12-09",
-   "q": "rttnews.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Asian Markets Trade Mostly Lower",
-   "u": "https://www.rttnews.com/story.aspx?Id=3721581",
-   "d": "2026-12-09",
-   "q": "rttnews.com",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "LatAm Expat & Nomad Daily Guide for Wednesday , December 9 , 2026",
-   "u": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-9-2026/",
-   "d": "2026-12-09",
-   "q": "riotimesonline.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Careful what youre wishing for : Expert eyes Clarence Thomas dissent that haunts Trump",
-   "u": "https://www.rawstory.com/clarence-thomas-2678677262/",
-   "d": "2026-12-09",
-   "q": "rawstory.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Schluss mit Begrenzungskabel und Rasenmähen : Praktisches Weihnachtsgeschenk mit Testnote 1 , 6 bei Amazon reduziert",
-   "u": "https://www.netzwelt.de/schnaeppchen/261850-schluss-begrenzungskabel-rasenmaehen-praktisches-weihnachtsgeschenk-testnote-16-amazon-reduziert.html",
-   "d": "2026-12-09",
-   "q": "netzwelt.de",
-   "type": "logistik",
-   "c": "sa"
-  },
-  {
-   "t": "Gujarat Victory Forgings IPO subscribed over 1 . 5x so far on Day 3 ; NIIs , retail investors lead demand",
-   "u": "https://www.moneycontrol.com/news/business/ipo/gujarat-victory-forgings-ipo-subscribed-over-1-5x-so-far-on-day-3-niis-retail-investors-lead-demand-14099578.html",
-   "d": "2026-12-09",
-   "q": "moneycontrol.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "China ships first gallium to US since 2023",
-   "u": "https://www.mining.com/china-ships-first-gallium-to-us-since-2023/",
-   "d": "2026-12-09",
-   "q": "mining.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Rubio says US economic pressure against Iran will continue  for the foreseeable future",
-   "u": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-us-economic-pressure-against-iran-will-continue-foreseeable",
-   "d": "2026-12-09",
-   "q": "middleeasteye.net",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Einigung zur EEG - Reform : Was sich bei Solar und Wind ändert",
-   "u": "https://www.merkur.de/politik/einigung-zur-eeg-reform-was-sich-bei-solar-und-wind-aendert-zr-94631628.html",
-   "d": "2026-12-09",
-   "q": "merkur.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Iran - Krieg : CIA erwartet Totalausfall der Öleinnahmen",
-   "u": "https://www.kreiszeitung.de/wirtschaft/iran-krieg-cia-erwartet-totalausfall-der-oeleinnahmen-zr-94629879.html",
-   "d": "2026-12-09",
-   "q": "kreiszeitung.de",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Strack - Zimmermann : Wie der Krieg in der Ukraine enden kann",
-   "u": "https://www.kreiszeitung.de/politik/strack-zimmermann-wie-der-krieg-in-der-ukraine-enden-kann-zr-94629169.html",
-   "d": "2026-12-09",
-   "q": "kreiszeitung.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "What Makes Coherent Corp . ( COHR ) an Integral Component of Semiconductor Supply Chain ?",
-   "u": "https://www.insidermonkey.com/news/what-makes-coherent-corp-cohr-an-integral-component-of-semiconductor-supply-chain-1876167/",
-   "d": "2026-12-09",
-   "q": "insidermonkey.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Fed raises interest rates : What it could mean for your mortgage or car loan",
-   "u": "https://www.foxla.com/news/fed-rate-decision-interest-hike",
-   "d": "2026-12-09",
-   "q": "foxla.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Fed - Zinsentscheid am Abend : US - Notenbank dürfte Leitzins anheben",
-   "u": "https://www.finanzen.net/nachricht/zinsen/geldpolitik-fed-entscheid-maerkte-rechnen-mit-zinserhoehung-00-16108922",
-   "d": "2026-12-09",
-   "q": "finanzen.net",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Samsung - Aktie fällt : Grte Übernahme der Firmengeschichte besiegelt",
-   "u": "https://www.finanzen.net/nachricht/aktien/milliardenuebernahme-samsung-aktie-tiefer-konzern-uebernimmt-kuehltechnikhersteller-modexus-solutions-00-16108947",
-   "d": "2026-12-09",
-   "q": "finanzen.net",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Samsung - Aktie mit Verlusten : Konzern übernimmt US - Kühltechnikhersteller Modexus Solutions",
-   "u": "https://www.finanzen.ch/nachrichten/aktien/samsung-aktie-mit-verlusten-konzern-uebernimmt-us-kuehltechnikhersteller-modexus-solutions-1036833817",
-   "d": "2026-12-09",
-   "q": "finanzen.ch",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Pentagon adopts  incorrect targeting , retires  friendly fire  after F - 16 shot down",
-   "u": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
-   "d": "2026-12-09",
-   "q": "defensenews.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Silber Preis : Haufenweise Kontrakte wollen echtes Metall",
-   "u": "https://www.boerse-express.com/news/articles/silber-preis-haufenweise-kontrakte-wollen-echtes-metall-970454",
-   "d": "2026-12-09",
-   "q": "boerse-express.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "JCB  considering legal response  over claims it supplied machines to Russia",
-   "u": "https://www.aol.co.uk/articles/jcb-considering-legal-response-over-225743000.html",
-   "d": "2026-12-09",
-   "q": "aol.co.uk",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Protests hit Canada over bill to speed major projects",
-   "u": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
-   "d": "2026-12-09",
-   "q": "aljazeera.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "EU set to unveil  kill switch  in case of trade war with China | Trade War News",
-   "u": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
-   "d": "2026-12-09",
-   "q": "aljazeera.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Weihnachtspakete rechtzeitig verschicken",
-   "u": "https://wien.orf.at/stories/3382821/",
-   "d": "2026-12-09",
-   "q": "wien.orf.at",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Iran Gas Crisis : Why Offices Closed to Save Fuel Amid Flu Outbreak",
-   "u": "https://openthemagazine.com/world/iran-shutdown-why-close-offices-when-you-have-the-worlds-second-largest-gas-reserves",
-   "d": "2026-12-09",
-   "q": "openthemagazine.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "CSIS Analysis Tracks Declining Public Support for U . S . Data Centers",
-   "u": "https://newsroomamerica.com/a/DSgNgLiU3LKXrCb2eU8aCdKifH2/csis_and_redpoint_advisors_used_sentiment_analysis_of_social_and_traditional_media_from_november_2024_to_mid_2026_to_track_falling_public_support_for_u_s_data_centers.html",
-   "d": "2026-12-09",
-   "q": "newsroomamerica.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Iran imposes public - sector shutdown amid gas shortages as US ramps up economic pressure",
-   "u": "https://kesq.com/news/national-world/cnn-world/2026/12/09/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure/",
-   "d": "2026-12-09",
-   "q": "kesq.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Refilling the Strategic Petroleum Reserves Should Be a Priority",
-   "u": "https://hotair.com/tree-hugging-sister/2026/12/09/refilling-the-strategic-petroleum-reserves-should-be-a-priority-n3821759",
-   "d": "2026-12-09",
-   "q": "hotair.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Summerville Seeking Bids For Mowing And Clearing 29 Miles Of Natural Gas Right - Of - Way",
-   "u": "https://chattooga1180.com/summerville-seeking-bids-for-mowing-and-clearing-29-miles-of-natural-gas-right-of-way/",
-   "d": "2026-12-09",
-   "q": "chattooga1180.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Rubio says US pressure on Iran will continue",
-   "u": "http://www.russiaherald.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
-   "d": "2026-12-09",
-   "q": "russiaherald.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Iran IRGC says 2",
-   "u": "http://www.iranherald.com/news/279493557/iran-irgc-says-2-violating-vessels-exploded-in-hormuz-strait",
-   "d": "2026-12-09",
-   "q": "iranherald.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Rubio says US",
-   "u": "http://www.australiannews.net/news/279493837/rubio-says-us-should-remain-world-leader-in-superintelligence-warns-against-letting-competitor-unfairly-catch-and-surpass-it",
-   "d": "2026-12-09",
-   "q": "australiannews.net",
-   "type": "politik",
-   "c": "na"
   }
  ]
 }
