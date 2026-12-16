@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-16T17:03:51Z",
+ "stand": "2026-12-16T23:25:53Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Hitzewelle in Australien : Bis zu 44 Grad – El Niño sorgt für Extremwetter",
+   "u": "https://www.wlz-online.de/panorama/hitzewelle-in-australien-bis-zu-44-grad-el-nin-sorgt-fuer-extremwetter-zr-94642403.html",
+   "d": "2026-12-16",
+   "q": "wlz-online.de",
+   "type": "rohstoffe",
+   "c": "oc"
+  },
   {
    "t": "Noch viele Führerscheine nicht umgetauscht - So geht",
    "u": "https://www.welt.de/regionales/niedersachsen/article6b220d630a225cf940a838a2/noch-viele-fuehrerscheine-nicht-umgetauscht-so-gehts.html",
@@ -44,6 +52,14 @@
    "c": "na"
   },
   {
+   "t": "Trump und Putin : Diesel - Deal scheitert – Russland findet Käufer",
+   "u": "https://www.soester-anzeiger.de/wirtschaft/trump-und-putin-diesel-deal-scheitert-russland-findet-kaeufer-zr-94642894.html",
+   "d": "2026-12-16",
+   "q": "soester-anzeiger.de",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "1 . 82 million people affected by El Niño drought as PNG and UN launch US$3 . 4m response",
    "u": "https://www.postcourier.com.pg/1-82-million-people-affected-by-el-nino-drought-as-png-and-un-launch-us33-4m-response/",
    "d": "2026-12-16",
@@ -56,6 +72,14 @@
    "u": "https://www.mining-technology.com/news/global-lithium-approval-manna-project/",
    "d": "2026-12-16",
    "q": "mining-technology.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Top 10 : Das beste Tablet im Test – Samsung Galaxy Tab S12 Ultra vor iPad Pro M5",
+   "u": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tablet-im-test-samsung-galaxy-tab-s12-ultra-vor-ipad-pro-m5/xdbnr3b",
+   "d": "2026-12-16",
+   "q": "heise.de",
    "type": "rohstoffe",
    "c": null
   },
@@ -84,12 +108,28 @@
    "c": null
   },
   {
+   "t": "Der Bergretter wagt den Gipfelsturm",
+   "u": "https://www.come-on.de/stars/der-bergretter-wagt-den-gipfelsturm-zr-94641191.html",
+   "d": "2026-12-16",
+   "q": "come-on.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Russland baut Militär auf Ostsee - Insel Moschtschny aus",
    "u": "https://www.come-on.de/politik/russland-baut-militaer-auf-ostsee-insel-moschtschny-aus-zr-94641150.html",
    "d": "2026-12-16",
    "q": "come-on.de",
    "type": "politik",
    "c": "eu"
+  },
+  {
+   "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
+   "u": "https://www.boerse-online.de/dpa-afx/roundup-eu-kommission-erhoeht-druck-auf-deutschland-wegen-gebaeuderichtlinie-573551.html",
+   "d": "2026-12-16",
+   "q": "boerse-online.de",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "G20 - Gipfel bei Donald Trump : Die Ergebnisse von Doral",
@@ -130,6 +170,14 @@
    "q": "allafrica.com",
    "type": "politik",
    "c": "af"
+  },
+  {
+   "t": "Buchsbaum - Alternative : Japanische Stechpalme trotzt Zünsler",
+   "u": "http://www.costanachrichten.com/verbraucher/konsum/buchsbaum-alternative-japanische-stechpalme-trotzt-zuensler-zr-94640181.html",
+   "d": "2026-12-16",
+   "q": "costanachrichten.com",
+   "type": "rohstoffe",
+   "c": "as"
   },
   {
    "t": "Nessel looks back at civil cases some successful , some not during 8 years in office",
