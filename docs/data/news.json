@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T11:21:38Z",
+ "stand": "2026-12-16T01:46:25Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -18,6 +18,38 @@
    "q": "wdbj7.com",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "Iranian Army spokesman : US era of domination in West Asia is over",
+   "u": "https://www.presstv.co.uk/Detail/2026/12/15/783204/iranian-army-us-era-of-domination-in-west-asia-is-over",
+   "d": "2026-12-15",
+   "q": "presstv.co.uk",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
+   "u": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
+   "d": "2026-12-15",
+   "q": "nvdaily.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "MBS urges normal Hormuz shipping , as Saudi Arabia eyes 2030 G20 presidency",
+   "u": "https://www.geo.tv/latest/695115-mbs-urges-normal-hormuz-shipping-as-saudi-arabia-eyes-2030-g20-presidency",
+   "d": "2026-12-15",
+   "q": "geo.tv",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Funky Taurus Media - Music Photo Agency & Products",
+   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=2&XTCsid=fa2q3rrs6n9c916q6ptbfeb151",
+   "d": "2026-12-15",
+   "q": "funkytaurusmedia.com",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "Ampol sick of waiting for certainty : $3b biofuel refinery paused | Farm Weekly",
@@ -50,6 +82,22 @@
    "q": "wallstreet-online.de",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Saudi Crown Prince says peace and prosperity must drive investment",
+   "u": "https://www.trend.az/world/4257598.html",
+   "d": "2026-12-14",
+   "q": "trend.az",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Egypt Plans US$50 Million Battery Factory",
+   "u": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
+   "d": "2026-12-14",
+   "q": "riotimesonline.com",
+   "type": "logistik",
+   "c": "af"
   },
   {
    "t": "Colombia Oil Pipelines Hit in Arauca Attacks",
@@ -108,6 +156,14 @@
    "c": "eu"
   },
   {
+   "t": "Supply Chain Disruptions ⋆ Electronics Weekly",
+   "u": "https://www.electronicsweekly.com/blogs/mannerisms/markets/supply-chain-disruptions-2026-12/",
+   "d": "2026-12-14",
+   "q": "electronicsweekly.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Orlen Lietuva pledges EUR 150m solidarity payment",
    "u": "https://www.delfi.lt/en/politics/orlen-lietuva-to-pay-at-least-eur-150mn-as-solidarity-contribution-pm-120348071",
    "d": "2026-12-14",
@@ -121,6 +177,14 @@
    "d": "2026-12-14",
    "q": "business-standard.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Zuzahlungserlass : „ Auch Untätigkeit führt zu Haftung",
+   "u": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/zuzahlungserlass-auch-untaetigkeit-fuehrt-zu-haftung/",
+   "d": "2026-12-14",
+   "q": "apotheke-adhoc.de",
+   "type": "logistik",
    "c": null
   },
   {
@@ -146,6 +210,14 @@
    "q": "timesofindia.indiatimes.com",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Two Indians missing , three injured after attack on ship off Oman coast",
+   "u": "https://scroll.in/latest/1097745/two-indians-missing-three-injured-after-attack-on-ship-off-oman-coast",
+   "d": "2026-12-14",
+   "q": "scroll.in",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Xi Jinping warns G20 against trade restrictions , says cooperation key to addressing global trade imbalances",
@@ -554,350 +626,6 @@
    "q": "israelherald.com",
    "type": "energie",
    "c": "eu"
-  },
-  {
-   "t": "Was bedeutet Schwesigs Kandidatur für den SPD - Vorsitz ?",
-   "u": "https://www.welt.de/regionales/mecklenburg-vorpommern/article6b1ab792d2b3fb4def183fa1/was-bedeutet-schwesigs-kandidatur-fuer-den-spd-vorsitz.html",
-   "d": "2026-12-10",
-   "q": "welt.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "GAP - Kurskorrektur : So sollen ÖPUL und Bergbauernförderung gesichert werden",
-   "u": "https://www.topagrar.com/oesterreich/weniger-geld-mehr-auflagen-totschnig-fordert-kurskorrektur-bei-gap-20032061.html",
-   "d": "2026-12-10",
-   "q": "topagrar.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Euronext startet Schwarzmeer - Futures für Weizen und Mais",
-   "u": "https://www.topagrar.com/markt/news/euronext-startet-schwarzmeer-futures-fur-weizen-und-mais-20032088.html",
-   "d": "2026-12-10",
-   "q": "topagrar.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "A . P . targeting mining revenue of ₹6 , 000 cr . by 2028 - 29 , says Mines Minister Kollu Ravindra",
-   "u": "https://www.thehindu.com/news/cities/Visakhapatnam/ap-targeting-mining-revenue-of-6000-cr-by-2028-29-says-mines-minister-kollu-ravindra/article71799806.ece",
-   "d": "2026-12-10",
-   "q": "thehindu.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "BPCL expects two Qatar LNG cargoes this month ; third possible",
-   "u": "https://www.thehindu.com/business/Industry/bpcl-expects-two-qatar-lng-cargoes-this-month-third-possible/article71800203.ece",
-   "d": "2026-12-10",
-   "q": "thehindu.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Trump Awkwardly Changes His Tune Days After Iran Victory Boast",
-   "u": "https://www.thedailybeast.com/trump-awkwardly-changes-his-tune-days-after-iran-victory-boast",
-   "d": "2026-12-10",
-   "q": "thedailybeast.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Räuber überfallen Hausbewohner zu Hause und verletzen sie schwer",
-   "u": "https://www.tageblatt.de/Lokales/Raeuber-ueberfallen-Bewohner-zu-Hause-und-verletzen-sie-schwer-795476.html",
-   "d": "2026-12-10",
-   "q": "tageblatt.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Neue Regeln beschlossen : Wer eine kleine Solaranlage hat , muss das wissen",
-   "u": "https://www.schwaebische.de/wirtschaft/neue-regeln-beschlossen-wer-eine-kleine-solaranlagen-hat-muss-das-wissen-5076327",
-   "d": "2026-12-10",
-   "q": "schwaebische.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Ölpreise legen etwas zu",
-   "u": "https://www.onvista.de/news/2026/12-10-oelpreise-legen-etwas-zu-0-10-26590207",
-   "d": "2026-12-10",
-   "q": "onvista.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Kostenloses Webinar : Technischer Jahresausblick : Aktien",
-   "u": "https://www.onvista.de/news/2026/12-10-kostenloses-webinar-technischer-jahresausblick-aktien-0-12-26590133",
-   "d": "2026-12-10",
-   "q": "onvista.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Capgemini : Multi - Agenten - KI und die WNS - Übernahme ermöglichen Prognoseanhebung !",
-   "u": "https://www.onvista.de/news/2026/12-10-capgemini-multi-agenten-ki-und-die-wns-uebernahme-ermoeglichen-prognoseanhebung-0-0-26590200",
-   "d": "2026-12-10",
-   "q": "onvista.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Dax weitet Verluste aus mit schwach erwarteten US - Börsen",
-   "u": "https://www.onvista.de/news/2026/12-10-aktien-frankfurt-dax-weitet-verluste-aus-mit-schwach-erwarteten-us-boersen-0-10-26590173",
-   "d": "2026-12-10",
-   "q": "onvista.de",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Nvidia CEO Huang back in congressional hot seat as China controversy deepens",
-   "u": "https://www.newschannel5.com/politics/congress/nvidia-ceo-huang-back-in-congressional-hot-seat-as-china-controversy-deepens",
-   "d": "2026-12-10",
-   "q": "newschannel5.com",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Mecklenburg - Vorpommern : Was bedeutet Schwesigs Kandidatur für den SPD - Vorsitz ?",
-   "u": "https://www.n-tv.de/regionales/mecklenburg-vorpommern/Was-bedeutet-Schwesigs-Kandidatur-fuer-den-SPD-Vorsitz-id31632530.html",
-   "d": "2026-12-10",
-   "q": "n-tv.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Aktien , Anleihen , Gold ?: Wohin mit 25 . 000 Euro im Dezember ?",
-   "u": "https://www.n-tv.de/ratgeber/Wohin-mit-25-000-Euro-im-Dezember-id31631315.html",
-   "d": "2026-12-10",
-   "q": "n-tv.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Spaceballs  wird fortgesetzt : 100 - jähriger Mel Brooks feiert Kino - Comeback",
-   "u": "https://www.n-tv.de/leute/100-jaehriger-Mel-Brooks-feiert-Kino-Comeback-id31631635.html",
-   "d": "2026-12-10",
-   "q": "n-tv.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Bill Gates kauft Four - Seasons - Anteil von Prinz Alwaleed",
-   "u": "https://www.merkur.de/wirtschaft/bill-gates-kauft-four-seasons-anteil-von-prinz-alwaleed-zr-94632760.html",
-   "d": "2026-12-10",
-   "q": "merkur.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Russlands Wirtschaft unter Druck : Benzin - Limits an Tankstellen nach Drohnenangriffen",
-   "u": "https://www.merkur.de/wirtschaft/benzin-rationierung-in-russland-tankstellen-deckeln-abgabe-zr-94632718.html",
-   "d": "2026-12-10",
-   "q": "merkur.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Erneuerbare Energien : Bundestag beschließt neue Regeln für Wind - und Solarstrom",
-   "u": "https://www.lr-online.de/nachrichten/politik/erneuerbare-energien-bundestag-beschliesst-neue-regeln-fuer-wind-und-solarstrom-79842448.html",
-   "d": "2026-12-10",
-   "q": "lr-online.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Winterpflege unter 15 Euro : Diese Creme ist ein Must - have",
-   "u": "https://www.jolie.de/beauty/winter-glow-fuer-unter-15-euro-diese-k-beauty-creme-ist-ein-must-have-219589.html",
-   "d": "2026-12-10",
-   "q": "jolie.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Metallic Lips : Der Make - up - Trend für extra Schimmer",
-   "u": "https://www.jolie.de/beauty/make-up-trend-metallic-lips-verleihen-jedem-look-ein-shiny-upgrade-219573.html",
-   "d": "2026-12-10",
-   "q": "jolie.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Daily Gold Trading Report - Thursday , December 10 , 2026",
-   "u": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
-   "d": "2026-12-10",
-   "q": "investorideas.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Vodafone und 1 & 1 : vzbv - Sammelklagen wegen Preiserhöhungen",
-   "u": "https://www.hna.de/verbraucher/vodafone-und-vzbv-sammelklagen-wegen-preiserhoehungen-zr-94632897.html",
-   "d": "2026-12-10",
-   "q": "hna.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Inflation in den united states verharrt im November bei 3 , 7 %",
-   "u": "https://www.fuw.ch/us-inflation-verharrt-bei-3-7-380714676765",
-   "d": "2026-12-10",
-   "q": "fuw.ch",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Bundestag beschließt neue Regeln für Wind - und Solarstrom",
-   "u": "https://www.freiepresse.de/nachrichten/wirtschaft/bundestag-beschliesst-neue-regeln-fuer-wind-und-solarstrom-artikel14516125",
-   "d": "2026-12-10",
-   "q": "freiepresse.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Molchner Stolln : Einblicke in Jahrhunderte alten Bergbau in Pobershau",
-   "u": "https://www.freiepresse.de/erzgebirge/marienberg/molchner-stolln-einblicke-in-jahrhunderte-alten-bergbau-in-pobershau-artikel14514299",
-   "d": "2026-12-10",
-   "q": "freiepresse.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "EZB und EU - Kommission drücken beim digitalen Euro aufs Tempo",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70356441-ezb-und-eu-kommission-druecken-beim-digitalen-euro-aufs-tempo-591.htm",
-   "d": "2026-12-10",
-   "q": "finanznachrichten.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "MÄRKTE united states / Wall Street mit Abgaben erwartet - Inflationsdaten treffen Prognosen",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70356421-maerkte-usa-wall-street-mit-abgaben-erwartet-inflationsdaten-treffen-prognosen-015.htm",
-   "d": "2026-12-10",
-   "q": "finanznachrichten.de",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "OPEC Fund for International Development : OPEC Fund approves record US$1 . 85 billion in fourth quarter financing",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70356372-opec-fund-for-international-development-opec-fund-approves-record-us-dollar-1-85-billion-in-fourth-quarter-financing-008.htm",
-   "d": "2026-12-10",
-   "q": "finanznachrichten.de",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Marco Rubio Critiques Cuba Economic Model and Ongoing Marxist Leadership",
-   "u": "https://www.cubaheadlines.com/articles/347767",
-   "d": "2026-12-10",
-   "q": "cubaheadlines.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Friedensnobelpreis an Völkerrechtlerin Pillay verliehen",
-   "u": "https://www.come-on.de/politik/friedensnobelpreis-an-voelkerrechtlerin-pillay-verliehen-zr-94632713.html",
-   "d": "2026-12-10",
-   "q": "come-on.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Gold : Verband sieht bei Abschwung bis zu 20 % Plus",
-   "u": "https://www.boerse-express.com/news/articles/gold-verband-sieht-bei-abschwung-bis-zu-20-plus-970634",
-   "d": "2026-12-10",
-   "q": "boerse-express.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "SOCAR strengthens energy partnership with Eswatini",
-   "u": "https://www.azernews.az/oil_and_gas/268997.html",
-   "d": "2026-12-10",
-   "q": "azernews.az",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Arab News | EU to sanction Iran over supermarket fridge hack",
-   "u": "https://www.arabnews.com/world/eu-to-sanction-iran-over-supermarket-fridge-hack-3015980",
-   "d": "2026-12-10",
-   "q": "arabnews.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Devatis ruft Apixaban zurück | APOTHEKE ADHOC",
-   "u": "https://www.apotheke-adhoc.de/nachrichten/detail/pharmazie/devatis-ruft-apixaban-zurueck/",
-   "d": "2026-12-10",
-   "q": "apotheke-adhoc.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Major central banks keep hiking rates , but next year could see some cuts",
-   "u": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
-   "d": "2026-12-10",
-   "q": "aol.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Gewinne bei Bauern sacken ab -  Echte Krise",
-   "u": "https://web.de/magazine/wirtschaft/gewinne-bauern-sacken-echte-krise-43037748",
-   "d": "2026-12-10",
-   "q": "web.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Mögliche Plastikteile : Hersteller ruft Schoko - Lebkuchen zurück",
-   "u": "https://web.de/magazine/ratgeber/finanzen-verbraucher/hersteller-warnt-plastikteil-schoko-lebkuchen-42893628",
-   "d": "2026-12-10",
-   "q": "web.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Residents pay double amid 10 - month halt on new LPG connections",
-   "u": "https://timesofindia.indiatimes.com/city/ranchi/residents-pay-double-amid-10-month-halt-on-new-lpg-connections/articleshow/136626958.cms",
-   "d": "2026-12-10",
-   "q": "timesofindia.indiatimes.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Internetzugang in Iran : Wie Revolutionsgarden und Sanktionen Irans Internet zusetzen",
-   "u": "https://taz.de/Internetzugang-in-Iran/!6237582/",
-   "d": "2026-12-10",
-   "q": "taz.de",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Digitaler Euro beschlossen : Anonym und bis 3 . 000 Euro",
-   "u": "https://taz.de/Digitaler-Euro-beschlossen/!6237573/",
-   "d": "2026-12-10",
-   "q": "taz.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "US - Inflation verharrt im November bei 3 , 7 Prozent",
-   "u": "https://orf.at/stories/3450650/",
-   "d": "2026-12-10",
-   "q": "orf.at",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Friedensnobelpreis an Juristin Pillay verliehen",
-   "u": "https://orf.at/stories/3450648/",
-   "d": "2026-12-10",
-   "q": "orf.at",
-   "type": "politik",
-   "c": null
   }
  ]
 }
