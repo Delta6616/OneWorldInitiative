@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T16:31:09Z",
+ "stand": "2026-12-16T17:03:51Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,12 +12,28 @@
    "c": null
   },
   {
+   "t": "Deutschlands Energieverbrauch fällt auf Rekordtief",
+   "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b220cea0a225cf940a83899/deutschlands-energieverbrauch-faellt-auf-rekordtief.html",
+   "d": "2026-12-16",
+   "q": "welt.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
    "u": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
    "d": "2026-12-16",
    "q": "thehindubusinessline.com",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Gefangenenaustausch und Weihnachtsruhe : Naht das Kriegsende ?",
+   "u": "https://www.stimme.de/politik/welt/politik/ausland/gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende-art-5247165",
+   "d": "2026-12-16",
+   "q": "stimme.de",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "Extortion  | Inside Trump plan to sell off Cuba oil , land",
@@ -44,11 +60,59 @@
    "c": null
   },
   {
+   "t": "Ukraine - Krieg : Gefangenenaustausch und Weihnachtsruhe : Naht das Kriegsende ?",
+   "u": "https://www.handelsblatt.com/politik/international/ukraine-krieg-gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende/100278152.html",
+   "d": "2026-12-16",
+   "q": "handelsblatt.com",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
+   "t": "Seit der Wiedervereinigung : Deutschlands Energieverbrauch fällt auf Rekordtief",
+   "u": "https://www.handelsblatt.com/politik/deutschland/seit-der-wiedervereinigung-deutschlands-energieverbrauch-faellt-auf-rekordtief/100278167.html",
+   "d": "2026-12-16",
+   "q": "handelsblatt.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "„ Die Amerikaner haben sich geweigert : Russland gesteht Scheitern des Diesel - Deals mit den united states – DiePresse . com",
+   "u": "https://www.diepresse.com/41554518/die-amerikaner-haben-sich-geweigert-russland-gesteht-scheitern-des-mit",
+   "d": "2026-12-16",
+   "q": "diepresse.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Russland baut Militär auf Ostsee - Insel Moschtschny aus",
+   "u": "https://www.come-on.de/politik/russland-baut-militaer-auf-ostsee-insel-moschtschny-aus-zr-94641150.html",
+   "d": "2026-12-16",
+   "q": "come-on.de",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
+   "t": "G20 - Gipfel bei Donald Trump : Die Ergebnisse von Doral",
+   "u": "https://www.az-online.de/politik/g20-gipfel-bei-donald-trump-die-ergebnisse-von-doral-zr-94641138.html",
+   "d": "2026-12-16",
+   "q": "az-online.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "Emergency Water Pumping Underway to Rescue Parched Cambodian Rice Paddies",
    "u": "https://www.akp.gov.kh/post/detail/389760",
    "d": "2026-12-16",
    "q": "akp.gov.kh",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "The Woolworths cyber attack has hit food supplies hard . Fixing things wont be easy - 16 - Dec - 2026",
+   "u": "https://home.nzcity.co.nz/news/article.aspx?id=460052",
+   "d": "2026-12-16",
+   "q": "home.nzcity.co.nz",
+   "type": "logistik",
    "c": null
   },
   {
@@ -73,6 +137,14 @@
    "d": "2026-12-15",
    "q": "wmuk.org",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Israels neue Regierung und EU hoffen auf einen Neuanfang",
+   "u": "https://www.weser-kurier.de/politik/ausland/israels-neue-regierung-und-eu-hoffen-auf-einen-neuanfang-doc88wrnxfvx4ikgnrxoo8",
+   "d": "2026-12-15",
+   "q": "weser-kurier.de",
+   "type": "politik",
    "c": null
   },
   {
@@ -204,6 +276,22 @@
    "c": "eu"
   },
   {
+   "t": "Wenig Aufwand , viel Genuss : Sauerkraut - Nudel - Auflauf zum Wohlfühlen",
+   "u": "https://www.bunte.de/family/kochen-ernaehrung/wenig-aufwand-viel-genuss-sauerkraut-nudel-auflauf-zum-wohlfuehlen_6e38be81-506c-466b-9c14-1f6c1284c5fc.html",
+   "d": "2026-12-15",
+   "q": "bunte.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Trump : Türkei wird umstrittenes russisches Waffensystem S - 400 abgeben",
+   "u": "https://www.abendblatt.de/politik/article413948938/trump-tuerkei-wird-umstrittenes-russisches-waffensystem-s-400-abgeben.html",
+   "d": "2026-12-15",
+   "q": "abendblatt.de",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "White House says there is no active criminal investigation of the Fed Cook before hearing",
    "u": "https://www.wsls.com/news/politics/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
    "d": "2026-12-14",
@@ -266,6 +354,14 @@
    "q": "trend.az",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Autofahrer aufgepasst : Polizei startet europaweite Kontrollwoche",
+   "u": "https://www.t-online.de/mobilitaet/aktuelles/id_101576238/autofahrer-aufgepasst-polizei-startet-europaweite-kontrollwoche.html",
+   "d": "2026-12-14",
+   "q": "t-online.de",
+   "type": "politik",
+   "c": "eu"
   },
   {
    "t": "Egypt Plans US$50 Million Battery Factory",
@@ -354,6 +450,14 @@
    "q": "delfi.lt",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "India needs a new resilient supply chain playbook with Japan",
+   "u": "https://www.business-standard.com/opinion/columns/india-needs-a-new-resilient-supply-chain-playbook-with-japan-126121401442_1.html",
+   "d": "2026-12-14",
+   "q": "business-standard.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Tata Sons listing : All eyes on Tata Trusts as battle for 75 % vote heats up",
