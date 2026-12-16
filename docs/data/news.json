@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-16T01:46:25Z",
+ "stand": "2026-12-16T05:53:50Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Noch viele Führerscheine nicht umgetauscht - So geht",
+   "u": "https://www.welt.de/regionales/niedersachsen/article6b220d630a225cf940a838a2/noch-viele-fuehrerscheine-nicht-umgetauscht-so-gehts.html",
+   "d": "2026-12-16",
+   "q": "welt.de",
+   "type": "logistik",
+   "c": null
+  },
   {
    "t": "Nessel looks back at civil cases some successful , some not during 8 years in office",
    "u": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office",
@@ -76,12 +84,52 @@
    "c": "na"
   },
   {
+   "t": "EZB legt Design neuer Euro - Banknoten fest : Vögel und Flüsse",
+   "u": "https://www.weser-kurier.de/wirtschaft/ezb-legt-design-neuer-euro-banknoten-fest-voegel-und-fluesse-doc88weco7ilg01bdfxnenc",
+   "d": "2026-12-14",
+   "q": "weser-kurier.de",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
    "t": "ROUNDUP / Aktien Europa Schluss : Stagnation - Warten auf Zinssignale der EZB | wallstreetONLINE",
    "u": "https://www.wallstreet-online.de/nachricht/21837993-roundup-aktien-europa-schluss-stagnation-warten-zinssignale-ezb",
    "d": "2026-12-14",
    "q": "wallstreet-online.de",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "ROUNDUP / Aktien Frankfurt Schluss : Dax nur wenig erholt vor Zinsentscheidungen | wallstreetONLINE",
+   "u": "https://www.wallstreet-online.de/nachricht/21837897-roundup-aktien-frankfurt-schluss-dax-erholt-zinsentscheidungen",
+   "d": "2026-12-14",
+   "q": "wallstreet-online.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "So sehen die neuen Euro - Scheine aus",
+   "u": "https://www.vol.at/so-sehen-die-neuen-euro-scheine-aus/11669357",
+   "d": "2026-12-14",
+   "q": "vol.at",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "EZB : Neue Euro - Banknoten zeigen künftig Vögel und Flüsse",
+   "u": "https://www.vol.at/ezb-neue-euro-banknoten-zeigen-kuenftig-voegel-und-fluesse/11669324",
+   "d": "2026-12-14",
+   "q": "vol.at",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Neue Euro - Banknoten : Diese Motive kommen auf die Scheine",
+   "u": "https://www.vol.at/entscheidung-steht-so-sehen-die-neuen-euro-scheine-aus/11669276",
+   "d": "2026-12-14",
+   "q": "vol.at",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Saudi Crown Prince says peace and prosperity must drive investment",
@@ -122,6 +170,14 @@
    "q": "riotimesonline.com",
    "type": "finanz",
    "c": "sa"
+  },
+  {
+   "t": "EZB präsentiert Design : So sehen die Euro - Banknoten der nächsten Generation aus",
+   "u": "https://www.meinbezirk.at/c-wirtschaft/so-sehen-die-euro-banknoten-der-naechsten-generation-aus_a9071183",
+   "d": "2026-12-14",
+   "q": "meinbezirk.at",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Dalston fuel terminal near Carlisle reopens under new owner",
@@ -192,7 +248,7 @@
    "u": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
    "d": "2026-12-14",
    "q": "wtop.com",
-   "type": "finanz",
+   "type": "logistik",
    "c": null
   },
   {
