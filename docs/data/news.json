@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-16T23:25:53Z",
+ "stand": "2026-12-17T05:40:10Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Oman launches development bonds to raise $260mln",
+   "u": "https://www.zawya.com/en/capital-markets/oman-launches-development-bonds-to-raise-260mln-2976690",
+   "d": "2026-12-16",
+   "q": "zawya.com",
+   "type": "finanz",
+   "c": null
+  },
   {
    "t": "Hitzewelle in Australien : Bis zu 44 Grad – El Niño sorgt für Extremwetter",
    "u": "https://www.wlz-online.de/panorama/hitzewelle-in-australien-bis-zu-44-grad-el-nin-sorgt-fuer-extremwetter-zr-94642403.html",
@@ -56,7 +64,7 @@
    "u": "https://www.soester-anzeiger.de/wirtschaft/trump-und-putin-diesel-deal-scheitert-russland-findet-kaeufer-zr-94642894.html",
    "d": "2026-12-16",
    "q": "soester-anzeiger.de",
-   "type": "politik",
+   "type": "logistik",
    "c": null
   },
   {
@@ -73,6 +81,22 @@
    "d": "2026-12-16",
    "q": "mining-technology.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Raclette - Grill kaufen : Tipps für passende Geräte | Kölner Stadt - Anzeiger",
+   "u": "https://www.ksta.de:443/shoppingwelt/raclette-grill-kaufen-tipps-fuer-passende-geraete-1-1440245",
+   "d": "2026-12-16",
+   "q": "ksta.de:443",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Beat That !: Partyspiel mit 160 Challenges im Überblick",
+   "u": "https://www.ksta.de:443/shoppingwelt/beat-that-partyspiel-mit-160-challenges-im-ueberblick-1-1440449",
+   "d": "2026-12-16",
+   "q": "ksta.de:443",
+   "type": "logistik",
    "c": null
   },
   {
@@ -108,6 +132,14 @@
    "c": null
   },
   {
+   "t": "Pete Hoekstra donates U . S . liquor to Canadian auction",
+   "u": "https://www.cp24.com/news/world/2026/12/16/hoekstra-donates-prohibition-collection-of-american-booze-to-canadian-auction/",
+   "d": "2026-12-16",
+   "q": "cp24.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Der Bergretter wagt den Gipfelsturm",
    "u": "https://www.come-on.de/stars/der-bergretter-wagt-den-gipfelsturm-zr-94641191.html",
    "d": "2026-12-16",
@@ -120,8 +152,24 @@
    "u": "https://www.come-on.de/politik/russland-baut-militaer-auf-ostsee-insel-moschtschny-aus-zr-94641150.html",
    "d": "2026-12-16",
    "q": "come-on.de",
-   "type": "politik",
+   "type": "logistik",
    "c": "eu"
+  },
+  {
+   "t": "„ Weg in die Armut ist kürzer : Immer mehr Rentner sind auf Tafel angewiesen",
+   "u": "https://www.come-on.de/deutschland-welt/weg-in-die-armut-ist-kuerzer-immer-mehr-rentner-sind-auf-tafel-angewiesen-zr-94641208.html",
+   "d": "2026-12-16",
+   "q": "come-on.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
+   "u": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
+   "d": "2026-12-16",
+   "q": "businesstoday.in",
+   "type": "finanz",
+   "c": "na"
   },
   {
    "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
@@ -170,6 +218,30 @@
    "q": "allafrica.com",
    "type": "politik",
    "c": "af"
+  },
+  {
+   "t": "Gold dips to two - week low as dollar , yields rise ; Fed hike concerns loom",
+   "u": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
+   "d": "2026-12-16",
+   "q": "kitco.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "UBS forecast sees gold back above $5 , 500 / oz in 2027 if AI bet fails and economy falters",
+   "u": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
+   "d": "2026-12-16",
+   "q": "kitco.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 – Commerzbank",
+   "u": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+   "d": "2026-12-16",
+   "q": "kitco.com",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Buchsbaum - Alternative : Japanische Stechpalme trotzt Zünsler",
@@ -316,6 +388,14 @@
    "c": null
   },
   {
+   "t": "CPF Basic Healthcare Sum to rise to S$83 , 000 for those under 65 from Jan 1 , 2027",
+   "u": "https://www.businesstimes.com.sg/singapore/cpf-basic-healthcare-sum-rise-s83000-those-under-65-jan-1-2027",
+   "d": "2026-12-15",
+   "q": "businesstimes.com.sg",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "G20 Summit : Xi Jinping concedes EU trade imbalances but warns against  de - Sinicisation",
    "u": "https://www.businesstimes.com.sg/international/g20-summit-xi-jinping-concedes-eu-trade-imbalances-warns-against-de-sinicisation",
    "d": "2026-12-15",
@@ -332,12 +412,28 @@
    "c": null
   },
   {
+   "t": "First major redesign of euro banknotes revealed",
+   "u": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
+   "d": "2026-12-15",
+   "q": "bbc.co.uk",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Trump : Türkei wird umstrittenes russisches Waffensystem S - 400 abgeben",
    "u": "https://www.abendblatt.de/politik/article413948938/trump-tuerkei-wird-umstrittenes-russisches-waffensystem-s-400-abgeben.html",
    "d": "2026-12-15",
    "q": "abendblatt.de",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+   "u": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+   "d": "2026-12-15",
+   "q": "bakersfieldnow.com",
+   "type": "finanz",
+   "c": "na"
   },
   {
    "t": "White House says there is no active criminal investigation of the Fed Cook before hearing",
