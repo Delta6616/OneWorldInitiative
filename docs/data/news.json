@@ -1,8 +1,56 @@
 {
- "stand": "2026-12-17T05:40:10Z",
+ "stand": "2026-12-17T12:11:51Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Asian stocks rally as AI trades roar back , central banks loom",
+   "u": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+   "d": "2026-12-17",
+   "q": "thestar.com.my",
+   "type": "finanz",
+   "c": "as"
+  },
+  {
+   "t": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
+   "u": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+   "d": "2026-12-17",
+   "q": "thehindu.com",
+   "type": "logistik",
+   "c": "eu"
+  },
+  {
+   "t": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+   "u": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970577.html",
+   "d": "2026-12-17",
+   "q": "prnewswire.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
+   "u": "https://www.morningstar.com/news/dow-jones/202612171722/norways-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes",
+   "d": "2026-12-17",
+   "q": "morningstar.com",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Rupee holds firm as $1 . 2b lands in SBP",
+   "u": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
+   "d": "2026-12-17",
+   "q": "tribune.com.pk",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "A Saudi - linked oil tanker sank off Djibouti and 7 people are missing",
+   "u": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+   "d": "2026-12-17",
+   "q": "abcnews.com",
+   "type": "logistik",
+   "c": "as"
+  },
   {
    "t": "Oman launches development bonds to raise $260mln",
    "u": "https://www.zawya.com/en/capital-markets/oman-launches-development-bonds-to-raise-260mln-2976690",
