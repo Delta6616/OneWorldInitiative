@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T12:52:08Z",
+ "stand": "2026-12-17T18:22:09Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,6 +12,14 @@
    "c": "as"
   },
   {
+   "t": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
+   "u": "https://www.theobserver.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says/",
+   "d": "2026-12-17",
+   "q": "theobserver.ca",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
    "t": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
    "u": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
    "d": "2026-12-17",
@@ -20,12 +28,20 @@
    "c": "eu"
   },
   {
-   "t": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
-   "u": "https://www.prnewswire.com/news-releases/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says-302970577.html",
+   "t": "Marktbericht : Gute Vorgaben für den DAX von der Wall Street",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
    "d": "2026-12-17",
-   "q": "prnewswire.com",
-   "type": "logistik",
+   "q": "tagesschau.de",
+   "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Ohne Haushalt geht ganz schnell beim EU - Gipfel in Brüssel",
+   "u": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
+   "d": "2026-12-17",
+   "q": "tagesschau.de",
+   "type": "finanz",
+   "c": "eu"
   },
   {
    "t": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
@@ -34,6 +50,30 @@
    "q": "morningstar.com",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Deutsche Börse - Aktie sinkt : US - Gericht verfügt Übertragung von Iran - Geldern bei Clearstream",
+   "u": "https://www.finanzen.net/nachricht/zinsen/rechtsstreit-deutsche-boerse-aktie-schwaechelt-tochter-clearstream-legt-berufung-gegen-us-urteil-zum-iran-vermoegen-ein-00-16122400",
+   "d": "2026-12-17",
+   "q": "finanzen.net",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "MÄRKTE EUROPA / Erholt vor EZB - Entscheid - Technologie - Aktien sehr fest",
+   "u": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-erholt-vor-ezb-entscheid-technologie-aktien-sehr-fest-16122397",
+   "d": "2026-12-17",
+   "q": "finanzen.net",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Deutsche Börse - Aktie schwächer : US - Gericht verfügt Transfer von Iran - Geldern bei Clearstream",
+   "u": "https://www.finanzen.ch/nachrichten/aktien/deutsche-boerse-aktie-schwacher-us-gericht-verfuegt-transfer-von-iran-geldern-bei-clearstream-1036845384",
+   "d": "2026-12-17",
+   "q": "finanzen.ch",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Rupee holds firm as $1 . 2b lands in SBP",
@@ -204,6 +244,14 @@
    "c": "eu"
   },
   {
+   "t": "Neue Euro - Banknoten : Wie viel Bargeld Sie für Notfälle brauchen",
+   "u": "https://www.come-on.de/politik/neue-euro-banknoten-wie-viel-bargeld-sie-fuer-notfaelle-brauchen-zr-94641180.html",
+   "d": "2026-12-16",
+   "q": "come-on.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "„ Weg in die Armut ist kürzer : Immer mehr Rentner sind auf Tafel angewiesen",
    "u": "https://www.come-on.de/deutschland-welt/weg-in-die-armut-ist-kuerzer-immer-mehr-rentner-sind-auf-tafel-angewiesen-zr-94641208.html",
    "d": "2026-12-16",
@@ -242,6 +290,22 @@
    "q": "akp.gov.kh",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Russlands Erdölförderung : Die Tankstelle der Welt trocknet aus",
+   "u": "https://taz.de/Russlands-Erdoelfoerderung/!6239049/",
+   "d": "2026-12-16",
+   "q": "taz.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Neuer EZB - Chef Pablo Hernández de Cos : Er verfolgt einen anderen Ansatz als Lagarde",
+   "u": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
+   "d": "2026-12-16",
+   "q": "taz.de",
+   "type": "finanz",
+   "c": "eu"
   },
   {
    "t": "The Woolworths cyber attack has hit food supplies hard . Fixing things wont be easy - 16 - Dec - 2026",
@@ -402,6 +466,14 @@
    "q": "freemalaysiatoday.com",
    "type": "rohstoffe",
    "c": "oc"
+  },
+  {
+   "t": "Colombia severs diplomatic ties with Cuba and Nicaragua",
+   "u": "https://www.freemalaysiatoday.com/category/world/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua",
+   "d": "2026-12-15",
+   "q": "freemalaysiatoday.com",
+   "type": "politik",
+   "c": "sa"
   },
   {
    "t": "Ampol sick of waiting for certainty : $3b biofuel refinery paused | Farm Weekly",
