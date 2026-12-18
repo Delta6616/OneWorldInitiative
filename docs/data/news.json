@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T22:46:12Z",
+ "stand": "2026-12-18T02:06:21Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -52,6 +52,22 @@
    "c": "eu"
   },
   {
+   "t": "Gasspeicher - Sorgen : Müssen arme Haushalte bald frieren ?",
+   "u": "https://www.hna.de/wirtschaft/hohe-gaspreise-muessen-aermere-haushalte-heizung-drosseln-zr-94643392.html",
+   "d": "2026-12-17",
+   "q": "hna.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "BERNSTEIN RESEARCH stuft Sartorius Stedim Biotech auf  Outperform",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70411923-bernstein-research-stuft-sartorius-stedim-biotech-auf-outperform-322.htm",
+   "d": "2026-12-17",
+   "q": "finanznachrichten.de",
+   "type": "energie",
+   "c": "na"
+  },
+  {
    "t": "Deutsche Börse - Aktie sinkt : US - Gericht verfügt Übertragung von Iran - Geldern bei Clearstream",
    "u": "https://www.finanzen.net/nachricht/zinsen/rechtsstreit-deutsche-boerse-aktie-schwaechelt-tochter-clearstream-legt-berufung-gegen-us-urteil-zum-iran-vermoegen-ein-00-16122400",
    "d": "2026-12-17",
@@ -89,6 +105,14 @@
    "d": "2026-12-17",
    "q": "tribune.com.pk",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "„ Industrie ist Motor der Erholung : Weltwirtschaftlicher Aufschwung stützt Österreichs Konjunktur – mnews – medianet . at",
+   "u": "https://medianet.at/news/retail/industrie-ist-motor-der-erholung-weltwirtschaftlicher-aufschwung-stuetzt-oesterreichs-konjunktur-79555.html",
+   "d": "2026-12-17",
+   "q": "medianet.at",
+   "type": "energie",
    "c": null
   },
   {
@@ -304,7 +328,7 @@
    "u": "https://taz.de/Russlands-Erdoelfoerderung/!6239049/",
    "d": "2026-12-16",
    "q": "taz.de",
-   "type": "politik",
+   "type": "energie",
    "c": null
   },
   {
@@ -314,6 +338,14 @@
    "q": "taz.de",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Gasversorgung im Winter : Die Marktgläubige hat versagt",
+   "u": "https://taz.de/Gasversorgung-im-Winter/!6238988/",
+   "d": "2026-12-16",
+   "q": "taz.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "The Woolworths cyber attack has hit food supplies hard . Fixing things wont be easy - 16 - Dec - 2026",
@@ -1074,126 +1106,6 @@
    "q": "asiabulletin.com",
    "type": "logistik",
    "c": null
-  },
-  {
-   "t": "Farm optimism takes hit : survey – Winnipeg Free Press",
-   "u": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
-   "d": "2026-12-12",
-   "q": "winnipegfreepress.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Modemarke aus Engerwitzdorf wurde als  Branchenikone  ausgezeichnet",
-   "u": "https://www.tips.at/nachrichten/urfahr-umgebung/land-leute/745214-modemarke-aus-engerwitzdorf-wurde-als-branchenikone-ausgezeichnet",
-   "d": "2026-12-12",
-   "q": "tips.at",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "The Hindu Morning Digest : December 12 , 2026",
-   "u": "https://www.thehindu.com/news/the-hindu-morning-digest-december-12-2026/article71806585.ece",
-   "d": "2026-12-12",
-   "q": "thehindu.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Enbridge Inc . and Westcoast Energy Inc . Announce Noteholder Approval of Proposed Debt Exchange Transaction",
-   "u": "https://www.stratfordbeaconherald.com/press-releases/pr-newswire/enbridge-inc-and-westcoast-energy-inc-announce-noteholder-approval-of-proposed-debt-exchange-transaction/",
-   "d": "2026-12-12",
-   "q": "stratfordbeaconherald.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "scone , n . meanings , etymology and more | Oxford English Dictionary",
-   "u": "https://www.oed.com/dictionary/scone_n",
-   "d": "2026-12-12",
-   "q": "oed.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Round hay bale prices nearly double in East Texas",
-   "u": "https://www.kltv.com/2026/12/11/round-hay-bale-prices-nearly-double-east-texas/",
-   "d": "2026-12-12",
-   "q": "kltv.com",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Farmer Focus : Advice from a font of hedge management",
-   "u": "https://www.fwi.co.uk/arable/farmer-focus/farmer-focus-advice-from-a-font-of-hedge-management",
-   "d": "2026-12-12",
-   "q": "fwi.co.uk",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "US to impose export controls on quantum computing technology",
-   "u": "https://www.freemalaysiatoday.com/category/business/2026/12/12/us-to-impose-export-controls-on-quantum-computing-technology",
-   "d": "2026-12-12",
-   "q": "freemalaysiatoday.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US",
-   "u": "https://www.citizensvoice.com/2026/12/11/canada-stellantis-plant/",
-   "d": "2026-12-12",
-   "q": "citizensvoice.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Profiles Of Valor : Guardian Angels Of The Chattanooga Choo Choo",
-   "u": "https://www.chattanoogan.com/2026/12/11/527218/Profiles-Of-Valor-Guardian-Angels-Of.aspx",
-   "d": "2026-12-12",
-   "q": "chattanoogan.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Dont let holiday shopping debt follow you into the new year",
-   "u": "https://www.atlantanewsfirst.com/2026/12/11/dont-let-holiday-shopping-debt-follow-you-into-new-year/",
-   "d": "2026-12-12",
-   "q": "atlantanewsfirst.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Ted Leonsis says Alex Ovechkin wont retire early despite difficult start to final NHL season with Capitals :  He wants to go out a winner",
-   "u": "https://russianmachineneverbreaks.com/2026/12/11/ted-leonsis-alex-ovechkin-early-retirement-final-nhl-season-capitals-winner/",
-   "d": "2026-12-12",
-   "q": "russianmachineneverbreaks.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "How New Shipping Containers Reach U . S . Buyers",
-   "u": "https://newsroompanama.com/2026/12/11/how-new-shipping-containers-reach-u-s-buyers-from-the-factory-to-your-yard/",
-   "d": "2026-12-12",
-   "q": "newsroompanama.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Erkältung : Diese 5 Heilpflanzen können helfen – eine überrascht",
-   "u": "http://www.kreisbote.de/welt/erkaeltung-diese-heilpflanzen-koennen-helfen-eine-ueberrascht-zr-94631144.html",
-   "d": "2026-12-12",
-   "q": "kreisbote.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
-   "u": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
-   "d": "2026-12-12",
-   "q": "israelherald.com",
-   "type": "energie",
-   "c": "eu"
   }
  ]
 }
