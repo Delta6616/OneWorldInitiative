@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T02:06:21Z",
+ "stand": "2026-12-18T08:04:10Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -60,6 +60,14 @@
    "c": null
   },
   {
+   "t": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
+   "u": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
+   "d": "2026-12-17",
+   "q": "ghanamma.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
    "t": "BERNSTEIN RESEARCH stuft Sartorius Stedim Biotech auf  Outperform",
    "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70411923-bernstein-research-stuft-sartorius-stedim-biotech-auf-outperform-322.htm",
    "d": "2026-12-17",
@@ -92,12 +100,28 @@
    "c": null
   },
   {
+   "t": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
+   "u": "https://www.express.co.uk/finance/personalfinance/2274806/interest-rates-live-bank-england",
+   "d": "2026-12-17",
+   "q": "express.co.uk",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "The Housing Market Is Warning Us About 2027 | Armstrong Economics",
    "u": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-housing-market-is-warning-us-about-2027/",
    "d": "2026-12-17",
    "q": "armstrongeconomics.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+   "u": "https://tribune.com.pk/story/2646010/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+   "d": "2026-12-17",
+   "q": "tribune.com.pk",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Rupee holds firm as $1 . 2b lands in SBP",
@@ -193,6 +217,14 @@
    "d": "2026-12-16",
    "q": "postcourier.com.pg",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Test elektrische Zahnbürste : CameraJet – so gut ist Dyson smarte Zahnbürste",
+   "u": "https://www.moz.de/themen/ratgeber/test-elektrische-zahnbuerste-camerajet-so-gut-ist-dysons-smarte-zahnbuerste-79840634.html",
+   "d": "2026-12-16",
+   "q": "moz.de",
+   "type": "logistik",
    "c": null
   },
   {
