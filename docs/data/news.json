@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T08:04:10Z",
+ "stand": "2026-12-18T14:54:36Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -42,6 +42,14 @@
    "q": "tagesschau.de",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Switzerland can boost trade with China without becoming dependent",
+   "u": "https://www.swissinfo.ch/eng/trade-policy/switzerland-can-boost-trade-with-china-without-becoming-dependent/92468622",
+   "d": "2026-12-17",
+   "q": "swissinfo.ch",
+   "type": "politik",
+   "c": "as"
   },
   {
    "t": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
@@ -132,11 +140,27 @@
    "c": null
   },
   {
+   "t": "Nvidia , China and the Cost of Broken Trust",
+   "u": "https://townhall.com/columnists/armstrongwilliams/2026/12/17/nvidia-china-and-the-cost-of-broken-trust-n2688201",
+   "d": "2026-12-17",
+   "q": "townhall.com",
+   "type": "politik",
+   "c": "as"
+  },
+  {
    "t": "„ Industrie ist Motor der Erholung : Weltwirtschaftlicher Aufschwung stützt Österreichs Konjunktur – mnews – medianet . at",
    "u": "https://medianet.at/news/retail/industrie-ist-motor-der-erholung-weltwirtschaftlicher-aufschwung-stuetzt-oesterreichs-konjunktur-79555.html",
    "d": "2026-12-17",
    "q": "medianet.at",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Former Marine accused of training Chinese military pilots has been extradited to the US",
+   "u": "https://kvia.com/news/us-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/",
+   "d": "2026-12-17",
+   "q": "kvia.com",
+   "type": "politik",
    "c": null
   },
   {
@@ -276,6 +300,14 @@
    "c": "eu"
   },
   {
+   "t": "Nano One Materials Corp .: Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70398409-nano-one-materials-corp-nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe-004.htm",
+   "d": "2026-12-16",
+   "q": "finanznachrichten.de",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
    "t": "„ Die Amerikaner haben sich geweigert : Russland gesteht Scheitern des Diesel - Deals mit den united states – DiePresse . com",
    "u": "https://www.diepresse.com/41554518/die-amerikaner-haben-sich-geweigert-russland-gesteht-scheitern-des-mit",
    "d": "2026-12-16",
@@ -321,6 +353,14 @@
    "d": "2026-12-16",
    "q": "come-on.de",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Trump tells Xi U . S . is willing to export more chips to China : Xinhua",
+   "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "d": "2026-12-16",
+   "q": "cnbc.com",
+   "type": "politik",
    "c": null
   },
   {
@@ -394,14 +434,6 @@
    "q": "financialpost.com",
    "type": "rohstoffe",
    "c": "eu"
-  },
-  {
-   "t": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
-   "u": "https://allafrica.com/stories/202612160099.html",
-   "d": "2026-12-16",
-   "q": "allafrica.com",
-   "type": "politik",
-   "c": "af"
   },
   {
    "t": "Gold dips to two - week low as dollar , yields rise ; Fed hike concerns loom",
