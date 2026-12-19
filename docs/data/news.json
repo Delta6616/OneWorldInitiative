@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T11:17:23Z",
+ "stand": "2026-12-19T15:50:07Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -42,6 +42,14 @@
    "q": "canadianminingjournal.com",
    "type": "rohstoffe",
    "c": "oc"
+  },
+  {
+   "t": "Today front pages - December 19 , 2026",
+   "u": "https://timesofmalta.com/article/today-front-pages-december-19-2026.1138816",
+   "d": "2026-12-19",
+   "q": "timesofmalta.com",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "What disgraced inmates Nick Reiner , Sean  Diddy  Combs and others are eating for Christmas behind bars",
@@ -530,6 +538,14 @@
    "q": "financialpost.com",
    "type": "rohstoffe",
    "c": "eu"
+  },
+  {
+   "t": "US industrial production falls 0 . 1 % in November , manufacturing output declines",
+   "u": "http://www.middleeaststar.com/news/279507957/us-industrial-production-falls-01-in-november-manufacturing-output-declines",
+   "d": "2026-12-16",
+   "q": "middleeaststar.com",
+   "type": "finanz",
+   "c": "na"
   },
   {
    "t": "Gold dips to two - week low as dollar , yields rise ; Fed hike concerns loom",
