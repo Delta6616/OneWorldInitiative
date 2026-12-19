@@ -1,8 +1,40 @@
 {
- "stand": "2026-12-19T04:55:42Z",
+ "stand": "2026-12-19T10:39:30Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Gold : Zinserhöhung im Anmarsch !",
+   "u": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
+   "d": "2026-12-19",
+   "q": "stock-world.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Putin in der Zinsfalle : Russlands Wirtschaftsprobleme wachsen",
+   "u": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
+   "d": "2026-12-19",
+   "q": "hna.de",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Indira Varma : Filme , Serien und Biografie",
+   "u": "http://www.serienjunkies.de/person/indira-varma/34959/",
+   "d": "2026-12-19",
+   "q": "serienjunkies.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Harry Potter - Episodenguide und News zur Serie",
+   "u": "http://www.serienjunkies.de/harry-potter/",
+   "d": "2026-12-19",
+   "q": "serienjunkies.de",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Asian stocks rally as AI trades roar back , central banks loom",
    "u": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
