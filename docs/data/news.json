@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T19:44:24Z",
+ "stand": "2026-12-19T22:57:40Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -22,6 +22,14 @@
   {
    "t": "Press Release",
    "u": "https://www.mining.com/press-release/?id=6b25c067b92d1e01e4eed034",
+   "d": "2026-12-19",
+   "q": "mining.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Op - Ed : Software vs Bootware",
+   "u": "https://www.mining.com/op-ed-software-vs-bootware/",
    "d": "2026-12-19",
    "q": "mining.com",
    "type": "rohstoffe",
