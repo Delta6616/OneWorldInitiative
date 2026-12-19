@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-19T10:39:30Z",
+ "stand": "2026-12-19T11:17:23Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Congress passes farm bill with changes for gas , groceries and farmers",
+   "u": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
+   "d": "2026-12-19",
+   "q": "wmur.com",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Gold : Zinserhöhung im Anmarsch !",
    "u": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
@@ -12,12 +20,36 @@
    "c": null
   },
   {
+   "t": "Press Release",
+   "u": "https://www.mining.com/press-release/?id=6b25c067b92d1e01e4eed034",
+   "d": "2026-12-19",
+   "q": "mining.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Putin in der Zinsfalle : Russlands Wirtschaftsprobleme wachsen",
    "u": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
    "d": "2026-12-19",
    "q": "hna.de",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Unlocking Australia Critical Minerals : Mine to Market - Canadian Mining Journal",
+   "u": "https://www.canadianminingjournal.com/event/unlocking-australias-critical-minerals-mine-to-market/",
+   "d": "2026-12-19",
+   "q": "canadianminingjournal.com",
+   "type": "rohstoffe",
+   "c": "oc"
+  },
+  {
+   "t": "What disgraced inmates Nick Reiner , Sean  Diddy  Combs and others are eating for Christmas behind bars",
+   "u": "https://pagesix.com/2026/12/18/celebrity-news/what-disgraced-inmates-nick-reiner-sean-diddy-combs-and-others-are-eating-for-christmas-behind-bars/",
+   "d": "2026-12-19",
+   "q": "pagesix.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Indira Varma : Filme , Serien und Biografie",
@@ -100,6 +132,14 @@
    "c": null
   },
   {
+   "t": "Vidarbha irrigation backlog to clear by June 2027 ; riverlink project tender in 2 months : Mahajan",
+   "u": "https://www.hindustantimes.com/india-news/vidarbha-irrigation-backlog-to-clear-by-june-2027-riverlink-project-tender-in-2-months-mahajan-101797499622061.html",
+   "d": "2026-12-17",
+   "q": "hindustantimes.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
    "u": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
    "d": "2026-12-17",
@@ -137,6 +177,22 @@
    "d": "2026-12-17",
    "q": "finanzen.ch",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Cakes and bread hit with law change at supermarkets - started on December 13",
+   "u": "https://www.express.co.uk/life-style/food/2274937/cakes-bread-hit-law-change",
+   "d": "2026-12-17",
+   "q": "express.co.uk",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Urgent  do not drink  warning issued for popular beer as recall issued",
+   "u": "https://www.express.co.uk/life-style/food/2274934/popular-beer-product-recall-alert",
+   "d": "2026-12-17",
+   "q": "express.co.uk",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -218,6 +274,14 @@
    "q": "wlz-online.de",
    "type": "rohstoffe",
    "c": "oc"
+  },
+  {
+   "t": "Rising fertilizer costs are trimming the budgets of Christmas tree farmers",
+   "u": "https://www.wgbh.org/news/local/2026-12-16/rising-fertilizer-costs-are-trimming-the-budgets-of-christmas-tree-farmers",
+   "d": "2026-12-16",
+   "q": "wgbh.org",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Noch viele Führerscheine nicht umgetauscht - So geht",
