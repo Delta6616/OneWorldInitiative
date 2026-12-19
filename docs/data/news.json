@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T15:50:07Z",
+ "stand": "2026-12-19T19:44:24Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -36,6 +36,14 @@
    "c": "eu"
   },
   {
+   "t": "World News : Call for safe passage of commercial ships",
+   "u": "https://www.gdnonline.com:443/Details/1416263",
+   "d": "2026-12-19",
+   "q": "gdnonline.com:443",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Unlocking Australia Critical Minerals : Mine to Market - Canadian Mining Journal",
    "u": "https://www.canadianminingjournal.com/event/unlocking-australias-critical-minerals-mine-to-market/",
    "d": "2026-12-19",
@@ -58,6 +66,14 @@
    "q": "pagesix.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
+   "u": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
+   "d": "2026-12-19",
+   "q": "thejakartapost.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Indira Varma : Filme , Serien und Biografie",
