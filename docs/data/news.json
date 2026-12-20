@@ -1,8 +1,48 @@
 {
- "stand": "2026-12-20T11:20:24Z",
+ "stand": "2026-12-20T14:21:31Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Trockene Haut im Winter : Was die Haut wirklich braucht",
+   "u": "https://www.wa.de/leben/wissen/trockene-haut-im-winter-was-die-haut-wirklich-braucht-zr-94642357.html",
+   "d": "2026-12-20",
+   "q": "wa.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Festnahmen nach Schweinefleisch - Skandal in China",
+   "u": "https://www.ruhrnachrichten.de/dpa-infoline-zvr/festnahmen-nach-schweinefleisch-skandal-in-china-w1290349-2002344767/",
+   "d": "2026-12-20",
+   "q": "ruhrnachrichten.de",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "Festnahmen nach Schweinefleisch - Skandal in China | Kölner Stadt - Anzeiger",
+   "u": "https://www.ksta.de:443/panorama/festnahmen-nach-schweinefleisch-skandal-in-china-1444700",
+   "d": "2026-12-20",
+   "q": "ksta.de:443",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
+   "u": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-103/",
+   "d": "2026-12-20",
+   "q": "ghanamma.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Philippine BoP swings to record $4 . 24 - billion surplus in November",
+   "u": "https://bworldonline.com/infographics/2026/12/20/802432/philippine-bop-swings-to-record-4-24-billion-surplus-in-november/",
+   "d": "2026-12-20",
+   "q": "bworldonline.com",
+   "type": "finanz",
+   "c": "na"
+  },
   {
    "t": "Congress passes farm bill with changes for gas , groceries and farmers",
    "u": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
@@ -24,6 +64,30 @@
    "u": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
    "d": "2026-12-19",
    "q": "stock-world.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "RBI Governor Sanjay Malhotra Visits Shillong for 626th Board Meet",
+   "u": "https://www.sentinelassam.com/breakingnews/rbi-governor-sanjay-malhotra-visits-shillong-meets-conrad-sangma-ahead-of-626th-board-meeting",
+   "d": "2026-12-19",
+   "q": "sentinelassam.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Property Buzz : The $1 . 9bn housing gamble , plus cyber attacks strike real estate",
+   "u": "https://www.realestatebusiness.com.au/industry/32888-property-buzz-the-1-9bn-housing-gamble-plus-cyber-attacks-strike-real-estate",
+   "d": "2026-12-19",
+   "q": "realestatebusiness.com.au",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
+   "u": "https://www.prokerala.com/news/articles/a1850940.html",
+   "d": "2026-12-19",
+   "q": "prokerala.com",
    "type": "finanz",
    "c": null
   },
@@ -56,7 +120,7 @@
    "u": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
    "d": "2026-12-19",
    "q": "hna.de",
-   "type": "finanz",
+   "type": "energie",
    "c": "eu"
   },
   {
@@ -65,6 +129,22 @@
    "d": "2026-12-19",
    "q": "hna.de",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Government to pay 14 . 45 %, 15 . 25 % interest rate on re - opened 4 - year bond , 7 - year bond – Ghanamma . com",
+   "u": "https://www.ghanamma.com/2026/12/19/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond-4/",
+   "d": "2026-12-19",
+   "q": "ghanamma.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
+   "u": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
+   "d": "2026-12-19",
+   "q": "ghanamma.com",
+   "type": "finanz",
    "c": null
   },
   {
