@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-20T14:21:31Z",
+ "stand": "2026-12-20T19:16:41Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
+   "u": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
+   "d": "2026-12-20",
+   "q": "wral.com",
+   "type": "politik",
+   "c": null
+  },
   {
    "t": "Trockene Haut im Winter : Was die Haut wirklich braucht",
    "u": "https://www.wa.de/leben/wissen/trockene-haut-im-winter-was-die-haut-wirklich-braucht-zr-94642357.html",
@@ -20,6 +28,30 @@
    "c": "as"
   },
   {
+   "t": "Who is MA Siddique ? Meet IAS officer with AIR 2 in UPSC , set to become Tamil Nadu Chief Secretary",
+   "u": "https://www.livemint.com/news/india/who-is-ma-siddique-meet-ias-officer-with-air-2-in-upsc-set-to-become-tamil-nadu-chief-secretary-11797779114035.html",
+   "d": "2026-12-20",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Delhi to create 123 - post GST executive cadre to tackle tax evasion and revenue loss : Details here",
+   "u": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
+   "d": "2026-12-20",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Ashok Khemka on Tukaram Mundhe tenure :  Political support  key to officers taking on powerful people",
+   "u": "https://www.livemint.com/news/india/ashok-khemka-on-tukaram-mundhe-s-tenure-political-support-key-to-officers-taking-on-powerful-people-11797784415107.html",
+   "d": "2026-12-20",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Festnahmen nach Schweinefleisch - Skandal in China | Kölner Stadt - Anzeiger",
    "u": "https://www.ksta.de:443/panorama/festnahmen-nach-schweinefleisch-skandal-in-china-1444700",
    "d": "2026-12-20",
@@ -32,6 +64,38 @@
    "u": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-103/",
    "d": "2026-12-20",
    "q": "ghanamma.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Banking system remains sound , says Bank Negara",
+   "u": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/banking-system-remains-sound-says-bank-negara",
+   "d": "2026-12-20",
+   "q": "freemalaysiatoday.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Canada - Brazil - Mexico partnership puts very different players on 1 team",
+   "u": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437",
+   "d": "2026-12-20",
+   "q": "cbc.ca",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
+   "u": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
+   "d": "2026-12-20",
+   "q": "businesstoday.in",
+   "type": "politik",
+   "c": "as"
+  },
+  {
+   "t": "Financial Services Lead CP Issuance As Corporate Bond Yields Climb To 21 . 50 %",
+   "u": "https://leadership.ng/financial-services-lead-cp-issuance-as-corporate-bond-yields-climb-to-21-50/",
+   "d": "2026-12-20",
+   "q": "leadership.ng",
    "type": "finanz",
    "c": null
   },
@@ -116,6 +180,14 @@
    "c": "na"
   },
   {
+   "t": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+   "u": "https://www.ksat.com/news/politics/2026/12/18/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress/",
+   "d": "2026-12-19",
+   "q": "ksat.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Putin in der Zinsfalle : Russlands Wirtschaftsprobleme wachsen",
    "u": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
    "d": "2026-12-19",
@@ -156,6 +228,14 @@
    "c": "eu"
   },
   {
+   "t": "World News : Zelenskiy presses for more US support",
+   "u": "https://www.gdnonline.com:443/Details/1416276",
+   "d": "2026-12-19",
+   "q": "gdnonline.com:443",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "World News : Call for safe passage of commercial ships",
    "u": "https://www.gdnonline.com:443/Details/1416263",
    "d": "2026-12-19",
@@ -170,6 +250,14 @@
    "q": "finanznachrichten.de",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "US stocks close higher for third day but Micron weighs on chip rally",
+   "u": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
+   "d": "2026-12-19",
+   "q": "channelnewsasia.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Unlocking Australia Critical Minerals : Mine to Market - Canadian Mining Journal",
@@ -204,12 +292,44 @@
    "c": null
   },
   {
+   "t": "Preferential Access to Nearly Half the World  - The Economic Times",
+   "u": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
+   "d": "2026-12-19",
+   "q": "economictimes.indiatimes.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
+   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
+   "d": "2026-12-19",
+   "q": "economictimes.indiatimes.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Beware of Guilt by Association : Commercial Cases Should Not Be Turned into  Espionage Stories",
+   "u": "https://chimpreports.com/beware-of-guilt-by-association-commercial-cases-should-not-be-turned-into-espionage-stories/",
+   "d": "2026-12-19",
+   "q": "chimpreports.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
    "u": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
    "d": "2026-12-19",
    "q": "thejakartapost.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal , sources say",
+   "u": "http://bworldonline.com/technology/2026/12/18/802253/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/",
+   "d": "2026-12-19",
+   "q": "bworldonline.com",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "DAX mit starkem Handelsauftakt , Volkswagen und Nordex im Fokus",
