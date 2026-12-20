@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T22:57:40Z",
+ "stand": "2026-12-20T01:50:03Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -42,6 +42,14 @@
    "q": "hna.de",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Beton mit Essig reinigen : Warum das Hausmittel schadet",
+   "u": "https://www.hna.de/verbraucher/beton-mit-essig-reinigen-warum-das-hausmittel-schadet-zr-94641739.html",
+   "d": "2026-12-19",
+   "q": "hna.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "World News : Call for safe passage of commercial ships",
@@ -100,6 +108,14 @@
    "c": null
   },
   {
+   "t": "DAX mit starkem Handelsauftakt , Volkswagen und Nordex im Fokus",
+   "u": "https://www.wallstreet-online.de/nachricht/21853308-dax-starkem-handelsauftakt-volkswagen-nordex-fokus",
+   "d": "2026-12-17",
+   "q": "wallstreet-online.de",
+   "type": "energie",
+   "c": "na"
+  },
+  {
    "t": "Asian stocks rally as AI trades roar back , central banks loom",
    "u": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
    "d": "2026-12-17",
@@ -146,6 +162,14 @@
    "q": "swissinfo.ch",
    "type": "politik",
    "c": "as"
+  },
+  {
+   "t": "Proteinshake gesund ? Top - Kardiologe macht klare Ansage zu Inhaltsstoffen",
+   "u": "https://www.otz.de/ratgeber-wissen/article413775095/proteinshake-gesund-inhaltsstoffe-zutaten-cholesterin.html",
+   "d": "2026-12-17",
+   "q": "otz.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
@@ -200,7 +224,7 @@
    "u": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-erholt-vor-ezb-entscheid-technologie-aktien-sehr-fest-16122397",
    "d": "2026-12-17",
    "q": "finanzen.net",
-   "type": "finanz",
+   "type": "energie",
    "c": "eu"
   },
   {
@@ -793,254 +817,6 @@
    "d": "2026-12-15",
    "q": "bakersfieldnow.com",
    "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "White House says there is no active criminal investigation of the Fed Cook before hearing",
-   "u": "https://www.wsls.com/news/politics/2026/12/14/white-house-says-there-is-no-criminal-investigation-of-the-feds-cook-before-hearing/",
-   "d": "2026-12-14",
-   "q": "wsls.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "EZB legt Design neuer Euro - Banknoten fest : Vögel und Flüsse",
-   "u": "https://www.weser-kurier.de/wirtschaft/ezb-legt-design-neuer-euro-banknoten-fest-voegel-und-fluesse-doc88weco7ilg01bdfxnenc",
-   "d": "2026-12-14",
-   "q": "weser-kurier.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "ROUNDUP / Aktien Europa Schluss : Stagnation - Warten auf Zinssignale der EZB | wallstreetONLINE",
-   "u": "https://www.wallstreet-online.de/nachricht/21837993-roundup-aktien-europa-schluss-stagnation-warten-zinssignale-ezb",
-   "d": "2026-12-14",
-   "q": "wallstreet-online.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "ROUNDUP / Aktien Frankfurt Schluss : Dax nur wenig erholt vor Zinsentscheidungen | wallstreetONLINE",
-   "u": "https://www.wallstreet-online.de/nachricht/21837897-roundup-aktien-frankfurt-schluss-dax-erholt-zinsentscheidungen",
-   "d": "2026-12-14",
-   "q": "wallstreet-online.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "So sehen die neuen Euro - Scheine aus",
-   "u": "https://www.vol.at/so-sehen-die-neuen-euro-scheine-aus/11669357",
-   "d": "2026-12-14",
-   "q": "vol.at",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "EZB : Neue Euro - Banknoten zeigen künftig Vögel und Flüsse",
-   "u": "https://www.vol.at/ezb-neue-euro-banknoten-zeigen-kuenftig-voegel-und-fluesse/11669324",
-   "d": "2026-12-14",
-   "q": "vol.at",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Neue Euro - Banknoten : Diese Motive kommen auf die Scheine",
-   "u": "https://www.vol.at/entscheidung-steht-so-sehen-die-neuen-euro-scheine-aus/11669276",
-   "d": "2026-12-14",
-   "q": "vol.at",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Saudi Crown Prince says peace and prosperity must drive investment",
-   "u": "https://www.trend.az/world/4257598.html",
-   "d": "2026-12-14",
-   "q": "trend.az",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Autofahrer aufgepasst : Polizei startet europaweite Kontrollwoche",
-   "u": "https://www.t-online.de/mobilitaet/aktuelles/id_101576238/autofahrer-aufgepasst-polizei-startet-europaweite-kontrollwoche.html",
-   "d": "2026-12-14",
-   "q": "t-online.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Egypt Plans US$50 Million Battery Factory",
-   "u": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
-   "d": "2026-12-14",
-   "q": "riotimesonline.com",
-   "type": "logistik",
-   "c": "af"
-  },
-  {
-   "t": "Colombia Oil Pipelines Hit in Arauca Attacks",
-   "u": "https://www.riotimesonline.com/colombia-oil-pipelines-attacked-arauca-cenit-emergency-plan/",
-   "d": "2026-12-14",
-   "q": "riotimesonline.com",
-   "type": "energie",
-   "c": "sa"
-  },
-  {
-   "t": "Chile Economists Urge December Rate Hold",
-   "u": "https://www.riotimesonline.com/chile-economists-urge-central-bank-rate-hold-4-5-percent-december-2026/",
-   "d": "2026-12-14",
-   "q": "riotimesonline.com",
-   "type": "finanz",
-   "c": "sa"
-  },
-  {
-   "t": "Brazil 2026 Inflation Forecast Rises to 5 . 2 %",
-   "u": "https://www.riotimesonline.com/brazil-inflation-forecast-5-2-percent-focus-december-2026/",
-   "d": "2026-12-14",
-   "q": "riotimesonline.com",
-   "type": "finanz",
-   "c": "sa"
-  },
-  {
-   "t": "EZB präsentiert Design : So sehen die Euro - Banknoten der nächsten Generation aus",
-   "u": "https://www.meinbezirk.at/c-wirtschaft/so-sehen-die-euro-banknoten-der-naechsten-generation-aus_a9071183",
-   "d": "2026-12-14",
-   "q": "meinbezirk.at",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Dalston fuel terminal near Carlisle reopens under new owner",
-   "u": "https://www.in-cumbria.com/news/26816459.dalston-fuel-terminal-near-carlisle-reopens-new-owner/",
-   "d": "2026-12-14",
-   "q": "in-cumbria.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Chip Stocks Have Lost More Than A Third Of Their Value Since June . Could A Nvidia Forecast Cut Be The Turning Point ?",
-   "u": "https://www.ibtimes.com/chip-stocks-nvidia-forecast-cut-semiconductor-selloff-3810852",
-   "d": "2026-12-14",
-   "q": "ibtimes.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Behörde meldet neuen Vorfall in Straße von Hormus",
-   "u": "https://www.finanzen.net/nachricht/rohstoffe/behoerde-meldet-neuen-vorfall-in-strasse-von-hormus-16117139",
-   "d": "2026-12-14",
-   "q": "finanzen.net",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "MÄRKTE EUROPA / Kraftloser Erholungsversuch - Autoaktien gesucht",
-   "u": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-kraftloser-erholungsversuch-autoaktien-gesucht-16117132",
-   "d": "2026-12-14",
-   "q": "finanzen.net",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Supply Chain Disruptions ⋆ Electronics Weekly",
-   "u": "https://www.electronicsweekly.com/blogs/mannerisms/markets/supply-chain-disruptions-2026-12/",
-   "d": "2026-12-14",
-   "q": "electronicsweekly.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Orlen Lietuva pledges EUR 150m solidarity payment",
-   "u": "https://www.delfi.lt/en/politics/orlen-lietuva-to-pay-at-least-eur-150mn-as-solidarity-contribution-pm-120348071",
-   "d": "2026-12-14",
-   "q": "delfi.lt",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "India needs a new resilient supply chain playbook with Japan",
-   "u": "https://www.business-standard.com/opinion/columns/india-needs-a-new-resilient-supply-chain-playbook-with-japan-126121401442_1.html",
-   "d": "2026-12-14",
-   "q": "business-standard.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Tata Sons listing : All eyes on Tata Trusts as battle for 75 % vote heats up",
-   "u": "https://www.business-standard.com/companies/news/tata-sons-listing-all-eyes-on-tata-trusts-as-battle-for-75-vote-heats-up-126121401395_1.html",
-   "d": "2026-12-14",
-   "q": "business-standard.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Zuzahlungserlass : „ Auch Untätigkeit führt zu Haftung",
-   "u": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/zuzahlungserlass-auch-untaetigkeit-fuehrt-zu-haftung/",
-   "d": "2026-12-14",
-   "q": "apotheke-adhoc.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News",
-   "u": "https://wtop.com/national/2026/12/iran-claims-drone-attack-on-air-base-in-kuwait-used-by-the-u-s-military-and-other-mideast-news/",
-   "d": "2026-12-14",
-   "q": "wtop.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Not an invasion : Putin defends Ukraine conflict , blasts western sanctions at G20 summit",
-   "u": "https://timesofindia.indiatimes.com/world/us/not-an-invasion-putin-defends-ukraine-conflict-blasts-western-sanctions-at-g20-summit/articleshow/136735677.cms",
-   "d": "2026-12-14",
-   "q": "timesofindia.indiatimes.com",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "G20 Summit 2026 : G20 summit : Xi takes swipe at Trump tariffs , calls for US - China cooperation ; top developments",
-   "u": "https://timesofindia.indiatimes.com/world/us/g20-summit-xi-takes-swipe-at-trumps-tariffs-calls-for-us-china-cooperation-top-developments/articleshow/136736030.cms",
-   "d": "2026-12-14",
-   "q": "timesofindia.indiatimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Two Indians missing , three injured after attack on ship off Oman coast",
-   "u": "https://scroll.in/latest/1097745/two-indians-missing-three-injured-after-attack-on-ship-off-oman-coast",
-   "d": "2026-12-14",
-   "q": "scroll.in",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Xi Jinping warns G20 against trade restrictions , says cooperation key to addressing global trade imbalances",
-   "u": "https://news.webindia123.com/news/Articles/World/20261214/4532751.html",
-   "d": "2026-12-14",
-   "q": "news.webindia123.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Iran will never yield to US economic pressure , sanctions or blockade : Araghchi",
-   "u": "https://news.webindia123.com/news/Articles/World/20261214/4532340.html",
-   "d": "2026-12-14",
-   "q": "news.webindia123.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Cashewkerne im Check : Nährwerte , Studien und gesunde Effekte",
-   "u": "http://www.merkur.de/leben/fitness/cashewkerne-im-check-naehrwerte-studien-und-gesunde-effekte-zr-94637670.html",
-   "d": "2026-12-14",
-   "q": "merkur.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Tinubu Pushes Security , Minerals and Energy Deals with US Ahead of Miami G20 Summit",
-   "u": "http://silverbirdtv.com/tinubu-pushes-security-minerals-and-energy-deals-with-us-ahead-of-miami-g20-summit/",
-   "d": "2026-12-14",
-   "q": "silverbirdtv.com",
-   "type": "rohstoffe",
    "c": "na"
   }
  ]
