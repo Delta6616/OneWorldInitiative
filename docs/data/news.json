@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T07:55:15Z",
+ "stand": "2026-12-20T11:20:24Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -10,6 +10,14 @@
    "q": "wmur.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Farm bill passes , providing much - needed help to Texas farmers",
+   "u": "https://www.texastribune.org/2026/12/18/texas-farm-bill-approved-congress/",
+   "d": "2026-12-19",
+   "q": "texastribune.org",
+   "type": "rohstoffe",
+   "c": "na"
   },
   {
    "t": "Gold : Zinserhöhung im Anmarsch !",
@@ -36,6 +44,14 @@
    "c": null
   },
   {
+   "t": "Texas farmers and ranchers relieved after Congress passes new farm bill",
+   "u": "https://www.ksat.com/news/texas/2026/12/18/texas-farmers-and-ranchers-relieved-after-congress-passes-new-farm-bill/",
+   "d": "2026-12-19",
+   "q": "ksat.com",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
    "t": "Putin in der Zinsfalle : Russlands Wirtschaftsprobleme wachsen",
    "u": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
    "d": "2026-12-19",
@@ -52,11 +68,27 @@
    "c": null
   },
   {
+   "t": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
+   "u": "https://www.gdnonline.com:443/Details/1416277",
+   "d": "2026-12-19",
+   "q": "gdnonline.com:443",
+   "type": "rohstoffe",
+   "c": "eu"
+  },
+  {
    "t": "World News : Call for safe passage of commercial ships",
    "u": "https://www.gdnonline.com:443/Details/1416263",
    "d": "2026-12-19",
    "q": "gdnonline.com:443",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Phenom Resources Corp .: Phenom Extends Marketing Services Agreements with The Market Link and Kalkine Media",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70429898-phenom-resources-corp-phenom-extends-marketing-services-agreements-with-the-market-link-and-kalkine-media-296.htm",
+   "d": "2026-12-19",
+   "q": "finanznachrichten.de",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -66,6 +98,14 @@
    "q": "canadianminingjournal.com",
    "type": "rohstoffe",
    "c": "oc"
+  },
+  {
+   "t": "Hearts have free hit at Ibrox as future Blooms and short - termism saps Old Firm",
+   "u": "https://www.aol.co.uk/articles/hearts-free-hit-ibrox-future-080031000.html",
+   "d": "2026-12-19",
+   "q": "aol.co.uk",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Today front pages - December 19 , 2026",
@@ -90,22 +130,6 @@
    "q": "thejakartapost.com",
    "type": "logistik",
    "c": "as"
-  },
-  {
-   "t": "Indira Varma : Filme , Serien und Biografie",
-   "u": "http://www.serienjunkies.de/person/indira-varma/34959/",
-   "d": "2026-12-19",
-   "q": "serienjunkies.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Harry Potter - Episodenguide und News zur Serie",
-   "u": "http://www.serienjunkies.de/harry-potter/",
-   "d": "2026-12-19",
-   "q": "serienjunkies.de",
-   "type": "rohstoffe",
-   "c": null
   },
   {
    "t": "DAX mit starkem Handelsauftakt , Volkswagen und Nordex im Fokus",
