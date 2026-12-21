@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T14:55:31Z",
+ "stand": "2026-12-21T22:32:13Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -24,7 +24,7 @@
    "u": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
    "d": "2026-12-21",
    "q": "cnbc.com",
-   "type": "politik",
+   "type": "logistik",
    "c": "na"
   },
   {
@@ -44,12 +44,44 @@
    "c": null
   },
   {
+   "t": "YEAR - ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen",
+   "u": "https://aa.com.tr/en/middle-east/year-ender-2026-brings-renewed-war-and-deeper-humanitarian-pain-to-yemen/4165886",
+   "d": "2026-12-21",
+   "q": "aa.com.tr",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
+   "u": "http://www.caribbeanherald.com/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
+   "d": "2026-12-21",
+   "q": "caribbeanherald.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
+   "u": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
+   "d": "2026-12-21",
+   "q": "arabherald.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
    "t": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
    "u": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
    "d": "2026-12-20",
    "q": "wral.com",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Simon de Pury über sein Leben in Monaco zwischen Kunst , Luxus und Nachtclubs",
+   "u": "https://www.welt.de/iconist/gesellschaft/article6b180ec97d0b967444a5d3c4/simon-de-pury-ueber-sein-leben-in-monaco-zwischen-kunst-luxus-und-nachtclubs.html",
+   "d": "2026-12-20",
+   "q": "welt.de",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Trockene Haut im Winter : Was die Haut wirklich braucht",
@@ -66,6 +98,38 @@
    "q": "ruhrnachrichten.de",
    "type": "energie",
    "c": "as"
+  },
+  {
+   "t": "No Pinoy seafarer on ship attacked in Arabian Gulf",
+   "u": "https://www.philstar.com/nation/2026/12/21/2578109/no-pinoy-seafarer-ship-attacked-arabian-gulf",
+   "d": "2026-12-20",
+   "q": "philstar.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Staats - TV : Moskauer Minister vergleicht EU mit Drittem Reich",
+   "u": "https://www.onvista.de/news/2026/12-20-staats-tv-moskauer-minister-vergleicht-eu-mit-drittem-reich-0-10-26595108",
+   "d": "2026-12-20",
+   "q": "onvista.de",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
+   "t": "Profis setzen wieder voll auf Aktien – ich sehe das skeptisch",
+   "u": "https://www.onvista.de/news/2026/12-20-profis-setzen-wieder-voll-auf-aktien-ich-sehe-das-skeptisch-41121334-47-26594528",
+   "d": "2026-12-20",
+   "q": "onvista.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Frankreich stellt Israel bessere Beziehungen in Aussicht",
+   "u": "https://www.onvista.de/news/2026/12-20-frankreich-stellt-israel-bessere-beziehungen-in-aussicht-0-10-26595118",
+   "d": "2026-12-20",
+   "q": "onvista.de",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "Who is MA Siddique ? Meet IAS officer with AIR 2 in UPSC , set to become Tamil Nadu Chief Secretary",
@@ -132,6 +196,46 @@
    "c": "as"
   },
   {
+   "t": "Spotify - Konto löschen oder Abo kündigen : der Unterschied",
+   "u": "https://www.blogspan.net/spotify-konto-loeschen-abo-kuendigen/",
+   "d": "2026-12-20",
+   "q": "blogspan.net",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Grok Build : Coding - Agenten bauen iPhone - Apps auf virtuellen Macs",
+   "u": "https://www.blogspan.net/grok-build-macos-vm-ios-apps/",
+   "d": "2026-12-20",
+   "q": "blogspan.net",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Batteriespeicher : drei Millionen , aber nur 1 , 6 Stunden Leistung",
+   "u": "https://www.blogspan.net/drei-millionen-batteriespeicher-speicherdauer/",
+   "d": "2026-12-20",
+   "q": "blogspan.net",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Bis zu 8 Euro sparen : Verbrenner jetzt tanken , Ladestrom wird bald billiger",
+   "u": "https://www.berliner-zeitung.de:443/article/tankrabatt-ende-spritpreise-ladestrom-stromsteuer-10720852",
+   "d": "2026-12-20",
+   "q": "berliner-zeitung.de:443",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Arab News | Pakistani PM to visit Oman on Monday",
+   "u": "https://www.arabnews.com/middle-east/pakistani-pm-to-visit-oman-on-monday-3017169",
+   "d": "2026-12-20",
+   "q": "arabnews.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
    "t": "Financial Services Lead CP Issuance As Corporate Bond Yields Climb To 21 . 50 %",
    "u": "https://leadership.ng/financial-services-lead-cp-issuance-as-corporate-bond-yields-climb-to-21-50/",
    "d": "2026-12-20",
@@ -146,6 +250,14 @@
    "q": "bworldonline.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
+   "u": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
+   "d": "2026-12-20",
+   "q": "aa.com.tr",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Congress passes farm bill with changes for gas , groceries and farmers",
