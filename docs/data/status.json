@@ -15,9 +15,9 @@
  },
  "gdelt": {
   "ok": true,
-  "zeit": "2026-12-21T05:13:47Z",
-  "neu_oder_geaendert": 0,
-  "zeilen_gesamt": 2287,
+  "zeit": "2026-12-21T14:53:28Z",
+  "neu_oder_geaendert": 5,
+  "zeilen_gesamt": 2292,
   "warnungen": [
    "logistik/english: HTTP 429",
    "energie/english: HTTP 429",

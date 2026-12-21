@@ -1,8 +1,48 @@
 {
- "stand": "2026-12-21T05:16:04Z",
+ "stand": "2026-12-21T14:55:31Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "India Holds Just 1 % Of Canada $550 Billion Market",
+   "u": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
+   "d": "2026-12-21",
+   "q": "rediff.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Senate Unanimously Passes Bill To Curb AI Chip Exports Amid China Concerns",
+   "u": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+   "d": "2026-12-21",
+   "q": "engadget.com",
+   "type": "politik",
+   "c": "as"
+  },
+  {
+   "t": "AI trade in focus as Senate passes bill to tighten chip export controls",
+   "u": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
+   "d": "2026-12-21",
+   "q": "cnbc.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Current price of oil as of Dec . 21 , 2026",
+   "u": "https://fortune.com/article/price-of-oil-12-21-2026/",
+   "d": "2026-12-21",
+   "q": "fortune.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
+   "u": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+   "d": "2026-12-21",
+   "q": "cointelegraph.com",
+   "type": "politik",
+   "c": null
+  },
   {
    "t": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
    "u": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
