@@ -1,8 +1,32 @@
 {
- "stand": "2026-12-22T03:49:47Z",
+ "stand": "2026-12-22T11:20:52Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Studie : Parken in Städten häufig noch für einen Euro möglich - Wirtschaft",
+   "u": "https://www.zvw.de/mehr-nachrichten/wirtschaft/studie-parken-in-st%C3%A4dten-h%C3%A4ufig-noch-f%C3%BCr-einen-euro-m%C3%B6glich_arid-1153855",
+   "d": "2026-12-22",
+   "q": "zvw.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Studie : Parken in Städten häufig noch für einen Euro möglich",
+   "u": "https://www.schwaebische.de/wirtschaft/studie-parken-in-staedten-haeufig-noch-fuer-einen-euro-moeglich-5104080",
+   "d": "2026-12-22",
+   "q": "schwaebische.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Mozambique Court Orders Galp to Pay US$176m",
+   "u": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
+   "d": "2026-12-22",
+   "q": "riotimesonline.com",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue",
    "u": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
@@ -12,12 +36,60 @@
    "c": "as"
   },
   {
+   "t": "EIG MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+   "u": "https://www.elliotlakestandard.ca/press-releases/business-wire/eigs-midocean-energy-completes-acquisition-of-additional-gorgon-lng-interest-from-jera/",
+   "d": "2026-12-22",
+   "q": "elliotlakestandard.ca",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Putin - Freund Schröder muss Russland - Posten aufgeben",
+   "u": "https://www.derwesten.de/politik/schroeder-putin-russland-globus-eu-sanktionen-sanktion-id302220050.html",
+   "d": "2026-12-22",
+   "q": "derwesten.de",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
    "t": "Oil steadies with vessel attacks , Trump - Eisenkot meeting in focus",
    "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-steadies-vessel-attacks-trump-eisenkot-meeting-focus",
    "d": "2026-12-22",
    "q": "businesstimes.com.sg",
    "type": "logistik",
    "c": "na"
+  },
+  {
+   "t": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
+   "u": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
+   "d": "2026-12-22",
+   "q": "sputnikglobe.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
+   "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+   "d": "2026-12-22",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "APA Secures Five - Year Gas Pipeline Deal With AGL Energy",
+   "u": "https://oilprice.com/Company-News/APA-Secures-Five-Year-Gas-Pipeline-Deal-With-AGL-Energy.html",
+   "d": "2026-12-22",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Turkmenistan , China review prospects for further bilateral cooperation",
+   "u": "https://www.trend.az/casia/turkmenistan/4260152.html",
+   "d": "2026-12-21",
+   "q": "trend.az",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Two vessels struck , set ablaze in Hormuz",
@@ -36,6 +108,14 @@
    "c": null
   },
   {
+   "t": "Hyundai Samho orders compressors for LNG trio | Hellenic Shipping News Worldwide",
+   "u": "https://www.hellenicshippingnews.com/hyundai-samho-orders-compressors-for-lng-trio/",
+   "d": "2026-12-21",
+   "q": "hellenicshippingnews.com",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Senate Unanimously Passes Bill To Curb AI Chip Exports Amid China Concerns",
    "u": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
    "d": "2026-12-21",
@@ -49,6 +129,14 @@
    "d": "2026-12-21",
    "q": "cnbc.com",
    "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Weekly policy watch : Infra output , bank deposits , forex reserves in focus",
+   "u": "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
+   "d": "2026-12-21",
+   "q": "business-standard.com",
+   "type": "energie",
    "c": "na"
   },
   {
@@ -72,7 +160,7 @@
    "u": "https://fortune.com/article/price-of-oil-12-21-2026/",
    "d": "2026-12-21",
    "q": "fortune.com",
-   "type": "politik",
+   "type": "energie",
    "c": null
   },
   {
