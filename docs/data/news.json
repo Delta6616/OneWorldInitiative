@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T19:09:22Z",
+ "stand": "2026-12-22T23:50:02Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -10,6 +10,14 @@
    "q": "zvw.de",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia , no injuries reported",
+   "u": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece",
+   "d": "2026-12-22",
+   "q": "thehindu.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Studie : Parken in Städten häufig noch für einen Euro möglich",
@@ -50,6 +58,14 @@
    "q": "infranken.de",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "3 Tankers Carrying Indian Seafarers Hit By Projectiles In Gulf Waters , India Closely Monitors Situation Amid Maritime Security Concerns",
+   "u": "https://www.freepressjournal.in/world/3-tankers-carrying-indian-seafarers-hit-by-projectiles-in-gulf-waters-india-closely-monitors-situation-amid-maritime-security-concerns",
+   "d": "2026-12-22",
+   "q": "freepressjournal.in",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
@@ -124,6 +140,14 @@
    "c": "na"
   },
   {
+   "t": "From Iran war to Trump - Xi - Putin talks : How geopolitics shaped 2026 globally",
+   "u": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
+   "d": "2026-12-22",
+   "q": "business-standard.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
    "u": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
    "d": "2026-12-22",
@@ -162,6 +186,14 @@
    "q": "cointelegraph.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Iran vows to break US naval blockade in Strait of Hormuz",
+   "u": "http://www.iranherald.com/news/279517807/iran-vows-to-break-us-naval-blockade-in-strait-of-hormuz",
+   "d": "2026-12-22",
+   "q": "iranherald.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "House passes AI export control bill in aftermath of Nvidia hearings",
