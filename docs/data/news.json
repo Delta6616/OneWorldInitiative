@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T11:20:52Z",
+ "stand": "2026-12-22T13:14:01Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -20,6 +20,14 @@
    "c": null
   },
   {
+   "t": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+   "u": "https://www.santafenewmexican.com/ap/business/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_490f48a2-b969-5134-ada8-b175f025f062.html",
+   "d": "2026-12-22",
+   "q": "santafenewmexican.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Mozambique Court Orders Galp to Pay US$176m",
    "u": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
    "d": "2026-12-22",
@@ -36,6 +44,22 @@
    "c": "as"
   },
   {
+   "t": "Preise für Gold und Silber - worauf es 2027 ankommen dürfte",
+   "u": "https://www.infranken.de/deutschland/preise-fuer-gold-und-silber-worauf-es-2027-ankommen-duerfte-art-6420262",
+   "d": "2026-12-22",
+   "q": "infranken.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
+   "u": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
+   "d": "2026-12-22",
+   "q": "finanzen.net",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "EIG MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
    "u": "https://www.elliotlakestandard.ca/press-releases/business-wire/eigs-midocean-energy-completes-acquisition-of-additional-gorgon-lng-interest-from-jera/",
    "d": "2026-12-22",
@@ -44,12 +68,52 @@
    "c": null
   },
   {
+   "t": "US : Congress approves restrictions on chip exports",
+   "u": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290",
+   "d": "2026-12-22",
+   "q": "dw.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "Putin - Freund Schröder muss Russland - Posten aufgeben",
    "u": "https://www.derwesten.de/politik/schroeder-putin-russland-globus-eu-sanktionen-sanktion-id302220050.html",
    "d": "2026-12-22",
    "q": "derwesten.de",
    "type": "politik",
    "c": "eu"
+  },
+  {
+   "t": "Weihnachtsbaum kaufen : Familienausflug zum Hof Tillmann",
+   "u": "https://www.come-on.de/lennetal/balve/weihnachtsbaum-kaufen-familienausflug-zum-hof-tillmann-94648622.html",
+   "d": "2026-12-22",
+   "q": "come-on.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Haus Krüdewagen steht seit 13 Jahren leer – Stadt nennt den Grund",
+   "u": "https://www.come-on.de/lennetal/balve/haus-kruedewagen-steht-seit-13-jahren-leer-stadt-nennt-den-grund-94649556.html",
+   "d": "2026-12-22",
+   "q": "come-on.de",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Sanfte Ammoniaksynthese : Luft und elektrische Spannung aktivieren Eisen",
+   "u": "https://www.chemie.de/news/1190625/sanfte-ammoniaksynthese-luft-und-elektrische-spannung-aktivieren-eisen.html",
+   "d": "2026-12-22",
+   "q": "chemie.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?",
+   "u": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
+   "d": "2026-12-22",
+   "q": "businesstimes.com.sg",
+   "type": "finanz",
+   "c": "as"
   },
   {
    "t": "Oil steadies with vessel attacks , Trump - Eisenkot meeting in focus",
@@ -84,12 +148,68 @@
    "c": null
   },
   {
+   "t": "Mounting government debt keeps global bond yields elevated , raises risk of further repricing : IMF",
+   "u": "https://news.webindia123.com/news/Articles/Business/20261222/4536046.html",
+   "d": "2026-12-22",
+   "q": "news.webindia123.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Bangladesh Banks Restore Online Services After Cyber Scare",
+   "u": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
+   "d": "2026-12-22",
+   "q": "cointelegraph.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "House passes AI export control bill in aftermath of Nvidia hearings",
+   "u": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
+   "d": "2026-12-21",
+   "q": "wmur.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Jeder Vierte feiert Weihnachten mit Kunstbaum",
+   "u": "https://www.vol.at/jeder-vierte-feiert-weihnachten-mit-kunstbaum/11687987",
+   "d": "2026-12-21",
+   "q": "vol.at",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Wellen reißen Schutzmauer weg – kurz darauf stehen 255 E - Autos in Flammen",
+   "u": "https://www.vienna.at/wellen-reissen-schutzmauer-weg-kurz-darauf-stehen-255-e-autos-in-flammen/11690837",
+   "d": "2026-12-21",
+   "q": "vienna.at",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "EZB - Aufseherin empfiehlt Bargeld für Notfälle bei Cyberangriffen",
+   "u": "https://www.vienna.at/cyberangriffe-auf-banken-ezb-aufseherin-raet-zu-bargeld-fuer-notfall/11689040",
+   "d": "2026-12-21",
+   "q": "vienna.at",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
    "t": "Turkmenistan , China review prospects for further bilateral cooperation",
    "u": "https://www.trend.az/casia/turkmenistan/4260152.html",
    "d": "2026-12-21",
    "q": "trend.az",
    "type": "energie",
    "c": "as"
+  },
+  {
+   "t": "Sebastian Ströbel - Menschen der Anden - Dünne Luft ( Land und Leute ): Dienstag , 22 . 12 ., 22 : 35 , ZDF",
+   "u": "https://www.tele.at/tv-programm/sendungen/174337/sebastian-strobel-menschen-der-anden-dunne-luft",
+   "d": "2026-12-21",
+   "q": "tele.at",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Two vessels struck , set ablaze in Hormuz",
@@ -106,6 +226,14 @@
    "q": "rediff.com",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "US Congress approves chips export - control bill",
+   "u": "https://www.perthnow.com.au/news/business/us-congress-approves-chips-export-control-bill-c-23329508",
+   "d": "2026-12-21",
+   "q": "perthnow.com.au",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Hyundai Samho orders compressors for LNG trio | Hellenic Shipping News Worldwide",
@@ -132,12 +260,68 @@
    "c": "na"
   },
   {
+   "t": "Gold rises on softer greenback ahead of key US inflation data",
+   "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+   "d": "2026-12-21",
+   "q": "businesstimes.com.sg",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Weekly policy watch : Infra output , bank deposits , forex reserves in focus",
    "u": "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
    "d": "2026-12-21",
    "q": "business-standard.com",
    "type": "energie",
    "c": "na"
+  },
+  {
+   "t": "Stock market news : U . S . stocks roll to another gain",
+   "u": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
+   "d": "2026-12-21",
+   "q": "bnnbloomberg.ca",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Frage an den Fachmann : Wie wird ein Schadenfall richtig eingeschätzt ?",
+   "u": "https://www.bauernzeitung.ch/artikel/beratung/wie-wird-ein-schadenfall-richtig-eingeschaetzt",
+   "d": "2026-12-21",
+   "q": "bauernzeitung.ch",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+   "d": "2026-12-21",
+   "q": "aljazeera.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
+   "u": "https://www.adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings/",
+   "d": "2026-12-21",
+   "q": "adn.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "US futures climb following last week blistering pace",
+   "u": "https://www.2news.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_21b12ce6-ed68-5378-b53b-6b530e558e21.html",
+   "d": "2026-12-21",
+   "q": "2news.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "CTPAT Participants Must Assess Supply Chain Security Risks",
+   "u": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
+   "d": "2026-12-21",
+   "q": "natlawreview.com",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
@@ -148,12 +332,28 @@
    "c": "as"
   },
   {
+   "t": "Congress just made it harder to sell Nvidia chips to China . Here what in the bill",
+   "u": "https://knpr.org/npr/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
+   "d": "2026-12-21",
+   "q": "knpr.org",
+   "type": "politik",
+   "c": "as"
+  },
+  {
    "t": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
    "u": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
    "d": "2026-12-21",
    "q": "gcaptain.com",
    "type": "logistik",
    "c": null
+  },
+  {
+   "t": "DSA Demands US Pay  Reparation to Cuba , Prosecute Rubio , Bessent , Hegseth for  Crimes Against Humanity",
+   "u": "https://freebeacon.com/trump-administration/dsa-demands-us-pay-reparations-to-cuba-prosecute-rubio-bessent-hegseth-for-crimes-against-humanity/",
+   "d": "2026-12-21",
+   "q": "freebeacon.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Current price of oil as of Dec . 21 , 2026",
@@ -169,6 +369,14 @@
    "d": "2026-12-21",
    "q": "cointelegraph.com",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Piedmont Lithium erweitert sein Führungsteam",
+   "u": "https://boerse-social.com/2023/06/22/piedmont_lithium_erweitert_sein_fahrungsteam",
+   "d": "2026-12-21",
+   "q": "boerse-social.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
