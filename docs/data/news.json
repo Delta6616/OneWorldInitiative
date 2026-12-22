@@ -1,8 +1,32 @@
 {
- "stand": "2026-12-21T22:32:13Z",
+ "stand": "2026-12-22T03:49:47Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue",
+   "u": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
+   "d": "2026-12-22",
+   "q": "military.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Oil steadies with vessel attacks , Trump - Eisenkot meeting in focus",
+   "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-steadies-vessel-attacks-trump-eisenkot-meeting-focus",
+   "d": "2026-12-22",
+   "q": "businesstimes.com.sg",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Two vessels struck , set ablaze in Hormuz",
+   "u": "https://www.surinametimes.com/artikel/two-vessels-struck-set-ablaze-in-hormuz",
+   "d": "2026-12-21",
+   "q": "surinametimes.com",
+   "type": "logistik",
+   "c": "as"
+  },
   {
    "t": "India Holds Just 1 % Of Canada $550 Billion Market",
    "u": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
@@ -26,6 +50,22 @@
    "q": "cnbc.com",
    "type": "logistik",
    "c": "na"
+  },
+  {
+   "t": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
+   "u": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+   "d": "2026-12-21",
+   "q": "maritime-executive.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
+   "u": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
+   "d": "2026-12-21",
+   "q": "gcaptain.com",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "Current price of oil as of Dec . 21 , 2026",
@@ -689,318 +729,6 @@
    "d": "2026-12-17",
    "q": "abcnews.com",
    "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Oman launches development bonds to raise $260mln",
-   "u": "https://www.zawya.com/en/capital-markets/oman-launches-development-bonds-to-raise-260mln-2976690",
-   "d": "2026-12-16",
-   "q": "zawya.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Hitzewelle in Australien : Bis zu 44 Grad – El Niño sorgt für Extremwetter",
-   "u": "https://www.wlz-online.de/panorama/hitzewelle-in-australien-bis-zu-44-grad-el-nin-sorgt-fuer-extremwetter-zr-94642403.html",
-   "d": "2026-12-16",
-   "q": "wlz-online.de",
-   "type": "rohstoffe",
-   "c": "oc"
-  },
-  {
-   "t": "Rising fertilizer costs are trimming the budgets of Christmas tree farmers",
-   "u": "https://www.wgbh.org/news/local/2026-12-16/rising-fertilizer-costs-are-trimming-the-budgets-of-christmas-tree-farmers",
-   "d": "2026-12-16",
-   "q": "wgbh.org",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Noch viele Führerscheine nicht umgetauscht - So geht",
-   "u": "https://www.welt.de/regionales/niedersachsen/article6b220d630a225cf940a838a2/noch-viele-fuehrerscheine-nicht-umgetauscht-so-gehts.html",
-   "d": "2026-12-16",
-   "q": "welt.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Deutschlands Energieverbrauch fällt auf Rekordtief",
-   "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b220cea0a225cf940a83899/deutschlands-energieverbrauch-faellt-auf-rekordtief.html",
-   "d": "2026-12-16",
-   "q": "welt.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "US - China trade tensions : Trump - Xi summits leave tariffs , rare earth disputes unresolved",
-   "u": "https://www.thehindubusinessline.com/news/world/china-gains-upper-hand-in-trade-war-as-trump-xi-diplomacy-yields-few-results/article71821366.ece",
-   "d": "2026-12-16",
-   "q": "thehindubusinessline.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Gefangenenaustausch und Weihnachtsruhe : Naht das Kriegsende ?",
-   "u": "https://www.stimme.de/politik/welt/politik/ausland/gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende-art-5247165",
-   "d": "2026-12-16",
-   "q": "stimme.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Extortion  | Inside Trump plan to sell off Cuba oil , land",
-   "u": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
-   "d": "2026-12-16",
-   "q": "spokesman.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Trump und Putin : Diesel - Deal scheitert – Russland findet Käufer",
-   "u": "https://www.soester-anzeiger.de/wirtschaft/trump-und-putin-diesel-deal-scheitert-russland-findet-kaeufer-zr-94642894.html",
-   "d": "2026-12-16",
-   "q": "soester-anzeiger.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "1 . 82 million people affected by El Niño drought as PNG and UN launch US$3 . 4m response",
-   "u": "https://www.postcourier.com.pg/1-82-million-people-affected-by-el-nino-drought-as-png-and-un-launch-us33-4m-response/",
-   "d": "2026-12-16",
-   "q": "postcourier.com.pg",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Test elektrische Zahnbürste : CameraJet – so gut ist Dyson smarte Zahnbürste",
-   "u": "https://www.moz.de/themen/ratgeber/test-elektrische-zahnbuerste-camerajet-so-gut-ist-dysons-smarte-zahnbuerste-79840634.html",
-   "d": "2026-12-16",
-   "q": "moz.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Global Lithium receives works approval for Manna project",
-   "u": "https://www.mining-technology.com/news/global-lithium-approval-manna-project/",
-   "d": "2026-12-16",
-   "q": "mining-technology.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Raclette - Grill kaufen : Tipps für passende Geräte | Kölner Stadt - Anzeiger",
-   "u": "https://www.ksta.de:443/shoppingwelt/raclette-grill-kaufen-tipps-fuer-passende-geraete-1-1440245",
-   "d": "2026-12-16",
-   "q": "ksta.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Beat That !: Partyspiel mit 160 Challenges im Überblick",
-   "u": "https://www.ksta.de:443/shoppingwelt/beat-that-partyspiel-mit-160-challenges-im-ueberblick-1-1440449",
-   "d": "2026-12-16",
-   "q": "ksta.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Top 10 : Das beste Tablet im Test – Samsung Galaxy Tab S12 Ultra vor iPad Pro M5",
-   "u": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tablet-im-test-samsung-galaxy-tab-s12-ultra-vor-ipad-pro-m5/xdbnr3b",
-   "d": "2026-12-16",
-   "q": "heise.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Ukraine - Krieg : Gefangenenaustausch und Weihnachtsruhe : Naht das Kriegsende ?",
-   "u": "https://www.handelsblatt.com/politik/international/ukraine-krieg-gefangenenaustausch-und-weihnachtsruhe-naht-das-kriegsende/100278152.html",
-   "d": "2026-12-16",
-   "q": "handelsblatt.com",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Seit der Wiedervereinigung : Deutschlands Energieverbrauch fällt auf Rekordtief",
-   "u": "https://www.handelsblatt.com/politik/deutschland/seit-der-wiedervereinigung-deutschlands-energieverbrauch-faellt-auf-rekordtief/100278167.html",
-   "d": "2026-12-16",
-   "q": "handelsblatt.com",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Nano One Materials Corp .: Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70398409-nano-one-materials-corp-nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe-004.htm",
-   "d": "2026-12-16",
-   "q": "finanznachrichten.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "„ Die Amerikaner haben sich geweigert : Russland gesteht Scheitern des Diesel - Deals mit den united states – DiePresse . com",
-   "u": "https://www.diepresse.com/41554518/die-amerikaner-haben-sich-geweigert-russland-gesteht-scheitern-des-mit",
-   "d": "2026-12-16",
-   "q": "diepresse.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Pete Hoekstra donates U . S . liquor to Canadian auction",
-   "u": "https://www.cp24.com/news/world/2026/12/16/hoekstra-donates-prohibition-collection-of-american-booze-to-canadian-auction/",
-   "d": "2026-12-16",
-   "q": "cp24.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Der Bergretter wagt den Gipfelsturm",
-   "u": "https://www.come-on.de/stars/der-bergretter-wagt-den-gipfelsturm-zr-94641191.html",
-   "d": "2026-12-16",
-   "q": "come-on.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Russland baut Militär auf Ostsee - Insel Moschtschny aus",
-   "u": "https://www.come-on.de/politik/russland-baut-militaer-auf-ostsee-insel-moschtschny-aus-zr-94641150.html",
-   "d": "2026-12-16",
-   "q": "come-on.de",
-   "type": "logistik",
-   "c": "eu"
-  },
-  {
-   "t": "Neue Euro - Banknoten : Wie viel Bargeld Sie für Notfälle brauchen",
-   "u": "https://www.come-on.de/politik/neue-euro-banknoten-wie-viel-bargeld-sie-fuer-notfaelle-brauchen-zr-94641180.html",
-   "d": "2026-12-16",
-   "q": "come-on.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "„ Weg in die Armut ist kürzer : Immer mehr Rentner sind auf Tafel angewiesen",
-   "u": "https://www.come-on.de/deutschland-welt/weg-in-die-armut-ist-kuerzer-immer-mehr-rentner-sind-auf-tafel-angewiesen-zr-94641208.html",
-   "d": "2026-12-16",
-   "q": "come-on.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Trump tells Xi U . S . is willing to export more chips to China : Xinhua",
-   "u": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-   "d": "2026-12-16",
-   "q": "cnbc.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Gold , silver slide as Fed rate hike bets hit bullion ; 82 % odds of January hike",
-   "u": "https://www.businesstoday.in/markets/stocks/story/gold-silver-slide-as-fed-rate-hike-bets-hit-bullion-82-odds-of-january-hike-573602-2026-12-16",
-   "d": "2026-12-16",
-   "q": "businesstoday.in",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
-   "u": "https://www.boerse-online.de/dpa-afx/roundup-eu-kommission-erhoeht-druck-auf-deutschland-wegen-gebaeuderichtlinie-573551.html",
-   "d": "2026-12-16",
-   "q": "boerse-online.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "G20 - Gipfel bei Donald Trump : Die Ergebnisse von Doral",
-   "u": "https://www.az-online.de/politik/g20-gipfel-bei-donald-trump-die-ergebnisse-von-doral-zr-94641138.html",
-   "d": "2026-12-16",
-   "q": "az-online.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Emergency Water Pumping Underway to Rescue Parched Cambodian Rice Paddies",
-   "u": "https://www.akp.gov.kh/post/detail/389760",
-   "d": "2026-12-16",
-   "q": "akp.gov.kh",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Russlands Erdölförderung : Die Tankstelle der Welt trocknet aus",
-   "u": "https://taz.de/Russlands-Erdoelfoerderung/!6239049/",
-   "d": "2026-12-16",
-   "q": "taz.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Neuer EZB - Chef Pablo Hernández de Cos : Er verfolgt einen anderen Ansatz als Lagarde",
-   "u": "https://taz.de/Neuer-EZB-Chef-Pablo-Hernandez-de-Cos-Er-verfolgt-einen-anderen-Ansatz-als-Lagarde/!6239094/",
-   "d": "2026-12-16",
-   "q": "taz.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Gasversorgung im Winter : Die Marktgläubige hat versagt",
-   "u": "https://taz.de/Gasversorgung-im-Winter/!6238988/",
-   "d": "2026-12-16",
-   "q": "taz.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "The Woolworths cyber attack has hit food supplies hard . Fixing things wont be easy - 16 - Dec - 2026",
-   "u": "https://home.nzcity.co.nz/news/article.aspx?id=460052",
-   "d": "2026-12-16",
-   "q": "home.nzcity.co.nz",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe",
-   "u": "https://financialpost.com/press-releases/business-wire/nano-one-to-establish-development-company-in-the-european-union-to-advance-lfp-cathode-production-project-in-europe/",
-   "d": "2026-12-16",
-   "q": "financialpost.com",
-   "type": "rohstoffe",
-   "c": "eu"
-  },
-  {
-   "t": "US industrial production falls 0 . 1 % in November , manufacturing output declines",
-   "u": "http://www.middleeaststar.com/news/279507957/us-industrial-production-falls-01-in-november-manufacturing-output-declines",
-   "d": "2026-12-16",
-   "q": "middleeaststar.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Gold dips to two - week low as dollar , yields rise ; Fed hike concerns loom",
-   "u": "http://www.kitco.com/news/off-the-wire/2026-12-16/gold-dips-two-week-low-dollar-yields-rise-fed-hike-concerns-loom",
-   "d": "2026-12-16",
-   "q": "kitco.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "UBS forecast sees gold back above $5 , 500 / oz in 2027 if AI bet fails and economy falters",
-   "u": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
-   "d": "2026-12-16",
-   "q": "kitco.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 – Commerzbank",
-   "u": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
-   "d": "2026-12-16",
-   "q": "kitco.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Buchsbaum - Alternative : Japanische Stechpalme trotzt Zünsler",
-   "u": "http://www.costanachrichten.com/verbraucher/konsum/buchsbaum-alternative-japanische-stechpalme-trotzt-zuensler-zr-94640181.html",
-   "d": "2026-12-16",
-   "q": "costanachrichten.com",
-   "type": "rohstoffe",
    "c": "as"
   }
  ]
