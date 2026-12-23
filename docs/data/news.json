@@ -1,8 +1,24 @@
 {
- "stand": "2026-12-23T13:35:01Z",
+ "stand": "2026-12-23T19:54:55Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Seltene Erden als „ Zwickmühle  für deutsche Unternehmen : China droht mit Exportstopp",
+   "u": "https://www.wa.de/wirtschaft/seltene-erden-als-zwickmuehle-fuer-deutsche-unternehmen-china-droht-mit-exportstopp-zr-94652731.html",
+   "d": "2026-12-23",
+   "q": "wa.de",
+   "type": "politik",
+   "c": "as"
+  },
+  {
+   "t": "US - Militär vor Kuba : Trump und Rubio erhöhen Druck auf Havanna",
+   "u": "https://www.wa.de/politik/us-militaer-vor-kuba-trump-und-rubio-erhoehen-druck-auf-havanna-zr-94652528.html",
+   "d": "2026-12-23",
+   "q": "wa.de",
+   "type": "politik",
+   "c": "na"
+  },
   {
    "t": "Studie : Parken in Städten häufig noch für einen Euro möglich - Wirtschaft",
    "u": "https://www.zvw.de/mehr-nachrichten/wirtschaft/studie-parken-in-st%C3%A4dten-h%C3%A4ufig-noch-f%C3%BCr-einen-euro-m%C3%B6glich_arid-1153855",
@@ -276,6 +292,14 @@
    "c": "as"
   },
   {
+   "t": "US - Kongress beschließt Gesetze zu Chiplieferungen nach China",
+   "u": "https://www.shz.de/deutschland-welt/wirtschaft/artikel/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china-51932256",
+   "d": "2026-12-21",
+   "q": "shz.de",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "India Holds Just 1 % Of Canada $550 Billion Market",
    "u": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
    "d": "2026-12-21",
@@ -417,14 +441,6 @@
    "d": "2026-12-21",
    "q": "fortune.com",
    "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
-   "u": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
-   "d": "2026-12-21",
-   "q": "cointelegraph.com",
-   "type": "politik",
    "c": null
   },
   {
