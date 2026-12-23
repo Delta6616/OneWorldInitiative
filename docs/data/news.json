@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T23:50:02Z",
+ "stand": "2026-12-23T05:49:52Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -148,6 +148,22 @@
    "c": null
   },
   {
+   "t": "König Charles und Idris Elba sorgen mit Internet - Trend für Lacher",
+   "u": "https://www.bunte.de/royals/britisches-koenigshaus/koenig-charles-und-idris-elba-sorgen-mit-netflix-meme-fuer-lacher_f6a9334f-8727-479a-b76c-76306908cdba.html",
+   "d": "2026-12-22",
+   "q": "bunte.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Documenta - Chef Andreas Hoffmann : Ein Loblied auf das Ungewisse",
+   "u": "https://www.bunte.de/family/kunst-kultur/documenta-chef-andreas-hoffmann-ein-loblied-auf-das-ungewisse_b1563973-eee1-436a-9a8b-e65fa334c3c7.html",
+   "d": "2026-12-22",
+   "q": "bunte.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
    "u": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
    "d": "2026-12-22",
@@ -186,6 +202,14 @@
    "q": "cointelegraph.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "African Energy Chamber / Press release | UTM $2 . 5B Floating Liquefied Natural Gas ( FLNG ) Final Investment Decision Signals a New Era for African - Led Gas Development",
+   "u": "https://africanenergychamber.africa-newsroom.com/press/utm-offshore-limiteds-25b-floating-liquefied-natural-gas-flng-final-investment-decision-signals-a-new-era-for-africanled-gas-development",
+   "d": "2026-12-22",
+   "q": "africanenergychamber.africa-newsroom.com",
+   "type": "energie",
+   "c": "af"
   },
   {
    "t": "Iran vows to break US naval blockade in Strait of Hormuz",
@@ -850,214 +874,6 @@
    "q": "bworldonline.com",
    "type": "politik",
    "c": null
-  },
-  {
-   "t": "DAX mit starkem Handelsauftakt , Volkswagen und Nordex im Fokus",
-   "u": "https://www.wallstreet-online.de/nachricht/21853308-dax-starkem-handelsauftakt-volkswagen-nordex-fokus",
-   "d": "2026-12-17",
-   "q": "wallstreet-online.de",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Asian stocks rally as AI trades roar back , central banks loom",
-   "u": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
-   "d": "2026-12-17",
-   "q": "thestar.com.my",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "Global economy enters 2027 increasingly dependent on AI investment , Atradius says",
-   "u": "https://www.theobserver.ca/press-releases/pr-newswire/global-economy-enters-2027-increasingly-dependent-on-ai-investment-atradius-says/",
-   "d": "2026-12-17",
-   "q": "theobserver.ca",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
-   "u": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
-   "d": "2026-12-17",
-   "q": "thehindu.com",
-   "type": "logistik",
-   "c": "eu"
-  },
-  {
-   "t": "Marktbericht : Gute Vorgaben für den DAX von der Wall Street",
-   "u": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-   "d": "2026-12-17",
-   "q": "tagesschau.de",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Ohne Haushalt geht ganz schnell beim EU - Gipfel in Brüssel",
-   "u": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
-   "d": "2026-12-17",
-   "q": "tagesschau.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Switzerland can boost trade with China without becoming dependent",
-   "u": "https://www.swissinfo.ch/eng/trade-policy/switzerland-can-boost-trade-with-china-without-becoming-dependent/92468622",
-   "d": "2026-12-17",
-   "q": "swissinfo.ch",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Proteinshake gesund ? Top - Kardiologe macht klare Ansage zu Inhaltsstoffen",
-   "u": "https://www.otz.de/ratgeber-wissen/article413775095/proteinshake-gesund-inhaltsstoffe-zutaten-cholesterin.html",
-   "d": "2026-12-17",
-   "q": "otz.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
-   "u": "https://www.morningstar.com/news/dow-jones/202612171722/norways-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes",
-   "d": "2026-12-17",
-   "q": "morningstar.com",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Gasspeicher - Sorgen : Müssen arme Haushalte bald frieren ?",
-   "u": "https://www.hna.de/wirtschaft/hohe-gaspreise-muessen-aermere-haushalte-heizung-drosseln-zr-94643392.html",
-   "d": "2026-12-17",
-   "q": "hna.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Vidarbha irrigation backlog to clear by June 2027 ; riverlink project tender in 2 months : Mahajan",
-   "u": "https://www.hindustantimes.com/india-news/vidarbha-irrigation-backlog-to-clear-by-june-2027-riverlink-project-tender-in-2-months-mahajan-101797499622061.html",
-   "d": "2026-12-17",
-   "q": "hindustantimes.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Oil nears US$88 as Gulf tanker attacks spread – Ghanamma . com",
-   "u": "https://www.ghanamma.com/2026/12/17/oil-nears-us88-as-gulf-tanker-attacks-spread-2/",
-   "d": "2026-12-17",
-   "q": "ghanamma.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "BERNSTEIN RESEARCH stuft Sartorius Stedim Biotech auf  Outperform",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70411923-bernstein-research-stuft-sartorius-stedim-biotech-auf-outperform-322.htm",
-   "d": "2026-12-17",
-   "q": "finanznachrichten.de",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Deutsche Börse - Aktie sinkt : US - Gericht verfügt Übertragung von Iran - Geldern bei Clearstream",
-   "u": "https://www.finanzen.net/nachricht/zinsen/rechtsstreit-deutsche-boerse-aktie-schwaechelt-tochter-clearstream-legt-berufung-gegen-us-urteil-zum-iran-vermoegen-ein-00-16122400",
-   "d": "2026-12-17",
-   "q": "finanzen.net",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "MÄRKTE EUROPA / Erholt vor EZB - Entscheid - Technologie - Aktien sehr fest",
-   "u": "https://www.finanzen.net/nachricht/aktien/maerkte-europa-erholt-vor-ezb-entscheid-technologie-aktien-sehr-fest-16122397",
-   "d": "2026-12-17",
-   "q": "finanzen.net",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Deutsche Börse - Aktie schwächer : US - Gericht verfügt Transfer von Iran - Geldern bei Clearstream",
-   "u": "https://www.finanzen.ch/nachrichten/aktien/deutsche-boerse-aktie-schwacher-us-gericht-verfuegt-transfer-von-iran-geldern-bei-clearstream-1036845384",
-   "d": "2026-12-17",
-   "q": "finanzen.ch",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Cakes and bread hit with law change at supermarkets - started on December 13",
-   "u": "https://www.express.co.uk/life-style/food/2274937/cakes-bread-hit-law-change",
-   "d": "2026-12-17",
-   "q": "express.co.uk",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Urgent  do not drink  warning issued for popular beer as recall issued",
-   "u": "https://www.express.co.uk/life-style/food/2274934/popular-beer-product-recall-alert",
-   "d": "2026-12-17",
-   "q": "express.co.uk",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Interest rates LIVE : Bank of England to announce major decision at 12pm | Personal Finance | Finance",
-   "u": "https://www.express.co.uk/finance/personalfinance/2274806/interest-rates-live-bank-england",
-   "d": "2026-12-17",
-   "q": "express.co.uk",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "The Housing Market Is Warning Us About 2027 | Armstrong Economics",
-   "u": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-housing-market-is-warning-us-about-2027/",
-   "d": "2026-12-17",
-   "q": "armstrongeconomics.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-   "u": "https://tribune.com.pk/story/2646010/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
-   "d": "2026-12-17",
-   "q": "tribune.com.pk",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Rupee holds firm as $1 . 2b lands in SBP",
-   "u": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
-   "d": "2026-12-17",
-   "q": "tribune.com.pk",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Nvidia , China and the Cost of Broken Trust",
-   "u": "https://townhall.com/columnists/armstrongwilliams/2026/12/17/nvidia-china-and-the-cost-of-broken-trust-n2688201",
-   "d": "2026-12-17",
-   "q": "townhall.com",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "„ Industrie ist Motor der Erholung : Weltwirtschaftlicher Aufschwung stützt Österreichs Konjunktur – mnews – medianet . at",
-   "u": "https://medianet.at/news/retail/industrie-ist-motor-der-erholung-weltwirtschaftlicher-aufschwung-stuetzt-oesterreichs-konjunktur-79555.html",
-   "d": "2026-12-17",
-   "q": "medianet.at",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Former Marine accused of training Chinese military pilots has been extradited to the US",
-   "u": "https://kvia.com/news/us-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/",
-   "d": "2026-12-17",
-   "q": "kvia.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "A Saudi - linked oil tanker sank off Djibouti and 7 people are missing",
-   "u": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
-   "d": "2026-12-17",
-   "q": "abcnews.com",
-   "type": "logistik",
-   "c": "as"
   }
  ]
 }
