@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-24T07:19:43Z",
+ "stand": "2026-12-24T15:39:57Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Serbien : Geheimdienste vermuten russische Sabotage",
+   "u": "https://www.tagesanzeiger.ch/geheimdienste-vermuten-russische-sabotage-bei-explosionen-992163940863",
+   "d": "2026-12-24",
+   "q": "tagesanzeiger.ch",
+   "type": "politik",
+   "c": null
+  },
   {
    "t": "Rezept : Kartoffelsalat à la Sven Bach",
    "u": "https://www.swr.de/leben/rezepte/fleisch/kartoffelsalat-von-sven-bach-100.html",
@@ -49,6 +57,14 @@
    "d": "2026-12-23",
    "q": "wa.de",
    "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Oil Prices Drop 3 % After Trump Confirms No Military",
+   "u": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
+   "d": "2026-12-23",
+   "q": "marinelink.com",
+   "type": "logistik",
    "c": "na"
   },
   {
