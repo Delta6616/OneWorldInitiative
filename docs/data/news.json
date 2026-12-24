@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T15:39:57Z",
+ "stand": "2026-12-24T21:16:08Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -18,6 +18,22 @@
    "q": "swr.de",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "Milliardenschwere US - Flüssiggaslieferungen für Europa",
+   "u": "https://www.sn.at/wirtschaft/welt/milliardenschwere-us-fluessiggaslieferungen-fuer-europa-art-691064",
+   "d": "2026-12-24",
+   "q": "sn.at",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Ukraine - Krieg im Liveticker : +++ 16 : 13 Stromausfälle an Heiligabend in Kiew und fünf weiteren Gebieten nach russischen Angriffen +++",
+   "u": "https://www.n-tv.de/politik/16-13-Stromausfaelle-an-Heiligabend-in-Kiew-und-fuenf-weiteren-Gebieten-nach-russischen-Angriffen-id30859357.html",
+   "d": "2026-12-24",
+   "q": "n-tv.de",
+   "type": "energie",
+   "c": "eu"
   },
   {
    "t": "Trump extends China trade truce , holding down tariffs",
