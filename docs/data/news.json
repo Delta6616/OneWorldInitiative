@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-23T19:54:55Z",
+ "stand": "2026-12-24T00:11:50Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -20,11 +20,59 @@
    "c": "na"
   },
   {
+   "t": "US rare earth miners rally after Reuters report on China export curbs",
+   "u": "https://www.933thedrive.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/",
+   "d": "2026-12-23",
+   "q": "933thedrive.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Trump reportedly sees a trade - war fuse in Congress chip - export bill · Digg",
+   "u": "https://digg.com/world-business/vw8koc3f",
+   "d": "2026-12-23",
+   "q": "digg.com",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
+   "t": "Trump Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
+   "u": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/",
+   "d": "2026-12-23",
+   "q": "dailycaller.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
+   "u": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
+   "d": "2026-12-23",
+   "q": "iraqsun.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "Studie : Parken in Städten häufig noch für einen Euro möglich - Wirtschaft",
    "u": "https://www.zvw.de/mehr-nachrichten/wirtschaft/studie-parken-in-st%C3%A4dten-h%C3%A4ufig-noch-f%C3%BCr-einen-euro-m%C3%B6glich_arid-1153855",
    "d": "2026-12-22",
    "q": "zvw.de",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Multimillion - dollar water grants come to Edwards Aquifer Authority , SAWS",
+   "u": "https://www.tpr.org/economy-and-labor/2026-12-21/multimillion-dollar-water-grants-come-to-edwards-aquifer-authority-saws",
+   "d": "2026-12-22",
+   "q": "tpr.org",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Resouro Announces the Proposed Appointment of Clovis Torres as Independent Non - Executive Director",
+   "u": "https://www.thesudburystar.com/press-releases/globe-newswire/resouro-announces-the-proposed-appointment-of-clovis-torres-as-independent-non-executive-director/",
+   "d": "2026-12-22",
+   "q": "thesudburystar.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -34,6 +82,14 @@
    "q": "thehindu.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "King River takes aim at buried NT copper - gold targets",
+   "u": "https://www.smh.com.au/business/companies/king-river-takes-aim-at-buried-nt-copper-gold-targets-20261222-p61o79.html",
+   "d": "2026-12-22",
+   "q": "smh.com.au",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Studie : Parken in Städten häufig noch für einen Euro möglich",
@@ -57,6 +113,14 @@
    "d": "2026-12-22",
    "q": "riotimesonline.com",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "China rare - earth magnet exports to US highest since early 2025",
+   "u": "https://www.moneycontrol.com/news/business/china-s-rare-earth-magnet-exports-to-us-highest-since-early-2025-14108870.html",
+   "d": "2026-12-22",
+   "q": "moneycontrol.com",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -186,6 +250,14 @@
    "q": "sputnikglobe.com",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
+   "u": "https://panow.com/2026/12/22/the-canada-u-s-tariff-row-is-the-canadian-press-news-story-of-the-year/",
+   "d": "2026-12-22",
+   "q": "panow.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
@@ -324,12 +396,28 @@
    "c": null
   },
   {
+   "t": "The Pentagon Ban on Chinese Rare - Earth Magnets Starts Jan . 1 . Here the Stock With the Most to Gain -- and It Down About 80 %.",
+   "u": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/?source=iedfolrf0000001",
+   "d": "2026-12-21",
+   "q": "fool.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Senate Unanimously Passes Bill To Curb AI Chip Exports Amid China Concerns",
    "u": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
    "d": "2026-12-21",
    "q": "engadget.com",
    "type": "politik",
    "c": "as"
+  },
+  {
+   "t": "Scotts Miracle - Gro underperformed in 2026 . JPMorgan says it a buy",
+   "u": "https://www.cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html",
+   "d": "2026-12-21",
+   "q": "cnbc.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "AI trade in focus as Senate passes bill to tighten chip export controls",
@@ -394,6 +482,14 @@
    "q": "2news.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "City of Georgetown lifting the moderate drought alert",
+   "u": "https://wpde.com/news/local/city-of-georgetown-lifting-the-moderate-drought-alert",
+   "d": "2026-12-21",
+   "q": "wpde.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "CTPAT Participants Must Assess Supply Chain Security Risks",
