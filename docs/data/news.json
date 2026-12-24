@@ -1,8 +1,40 @@
 {
- "stand": "2026-12-24T00:11:50Z",
+ "stand": "2026-12-24T07:19:43Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Rezept : Kartoffelsalat à la Sven Bach",
+   "u": "https://www.swr.de/leben/rezepte/fleisch/kartoffelsalat-von-sven-bach-100.html",
+   "d": "2026-12-24",
+   "q": "swr.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Trump extends China trade truce , holding down tariffs",
+   "u": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
+   "d": "2026-12-24",
+   "q": "inquisitr.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "US and China agree to extend Busan trade pact till July 2027",
+   "u": "https://www.afr.com/world/north-america/us-and-china-agree-six-month-extension-of-busan-trade-pact-20261224-p61olz",
+   "d": "2026-12-24",
+   "q": "afr.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Trump says U . S . & China extend trade truce for 6 months",
+   "u": "https://wwmt.com/news/nation-world/trump-says-us-china-extend-trade-truce-for-6-months-busan-agreement-chinese-leader-xi-jinping-tariffs-exports-politics-president-donald-trump",
+   "d": "2026-12-24",
+   "q": "wwmt.com",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Seltene Erden als „ Zwickmühle  für deutsche Unternehmen : China droht mit Exportstopp",
    "u": "https://www.wa.de/wirtschaft/seltene-erden-als-zwickmuehle-fuer-deutsche-unternehmen-china-droht-mit-exportstopp-zr-94652731.html",
@@ -17,6 +49,14 @@
    "d": "2026-12-23",
    "q": "wa.de",
    "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "MÄRKTE united states / Wall Street vor Hängepartie - PCE - Daten ohne Reaktion",
+   "u": "https://www.finanzen.ch/nachrichten/aktien/maerkte-usa-wall-street-vor-hangepartie-pce-daten-ohne-reaktion-1036851639",
+   "d": "2026-12-23",
+   "q": "finanzen.ch",
+   "type": "energie",
    "c": "na"
   },
   {
@@ -58,6 +98,22 @@
    "q": "zvw.de",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Dieselspur nach Unfall : A4 Richtung Frankfurt gesperrt",
+   "u": "https://www.welt.de/regionales/thueringen/article6b2a06cc369371d2290f136d/dieselspur-nach-unfall-a4-richtung-frankfurt-gesperrt.html",
+   "d": "2026-12-22",
+   "q": "welt.de",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "USA greifen iranische Ziele im Irak an | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
+   "u": "https://www.tt.com/artikel/30949636/usa-greifen-iranische-ziele-im-irak-an",
+   "d": "2026-12-22",
+   "q": "tt.com",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Multimillion - dollar water grants come to Edwards Aquifer Authority , SAWS",
@@ -116,6 +172,14 @@
    "c": null
   },
   {
+   "t": "Ukraine - Krieg im Liveticker : +++ 18 : 45 Usbekistan stoppt Benzinexporte - Lieferungen aus Russland stocken wegen ukrainischer Angriffe +++",
+   "u": "https://www.n-tv.de/politik/18-45-Usbekistan-stoppt-Benzinexporte-Lieferungen-aus-Russland-stocken-wegen-ukrainischer-Angriffe-id30859357.html",
+   "d": "2026-12-22",
+   "q": "n-tv.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "China rare - earth magnet exports to US highest since early 2025",
    "u": "https://www.moneycontrol.com/news/business/china-s-rare-earth-magnet-exports-to-us-highest-since-early-2025-14108870.html",
    "d": "2026-12-22",
@@ -148,6 +212,14 @@
    "c": "as"
   },
   {
+   "t": "MÄRKTE united states / Schwache Technologietitel drücken Börsen",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70452366-maerkte-usa-schwache-technologietitel-druecken-boersen-015.htm",
+   "d": "2026-12-22",
+   "q": "finanznachrichten.de",
+   "type": "energie",
+   "c": "na"
+  },
+  {
    "t": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
    "u": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
    "d": "2026-12-22",
@@ -172,6 +244,14 @@
    "c": "na"
   },
   {
+   "t": "Rewe Bio oder Bio - Marke ? Preisvergleich zeigt Unterschiede",
+   "u": "https://www.derwesten.de/verbraucher/rewe/rewe-bio-marken-bio-preisunterschied-grundpreis-vergleich-clone-marke-id302218007.html",
+   "d": "2026-12-22",
+   "q": "derwesten.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Putin - Freund Schröder muss Russland - Posten aufgeben",
    "u": "https://www.derwesten.de/politik/schroeder-putin-russland-globus-eu-sanktionen-sanktion-id302220050.html",
    "d": "2026-12-22",
@@ -194,6 +274,14 @@
    "q": "come-on.de",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Vegane Topinambur - Suppe mit knusprigen Toppings",
+   "u": "https://www.come-on.de/leben/einfach-tasty/vegane-topinambur-suppe-mit-wurzelgemuese-und-knusprigen-toppings-zr-94649575.html",
+   "d": "2026-12-22",
+   "q": "come-on.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Sanfte Ammoniaksynthese : Luft und elektrische Spannung aktivieren Eisen",
@@ -244,6 +332,14 @@
    "c": null
   },
   {
+   "t": "A7 bei Hüttlingen TG war nach Gasleck fast fünf Stunden gesperrt",
+   "u": "https://www.20min.ch/story/huettlingen-tg-gasaustritt-bei-lastwagen-autobahn-a7-fast-fuenf-stunden-gesperrt-103690199",
+   "d": "2026-12-22",
+   "q": "20min.ch",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
    "u": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
    "d": "2026-12-22",
@@ -260,22 +356,6 @@
    "c": "na"
   },
   {
-   "t": "Oil Prices Slip as Saudi Crude Exports Hit an Eight - Month High",
-   "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
-   "d": "2026-12-22",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "APA Secures Five - Year Gas Pipeline Deal With AGL Energy",
-   "u": "https://oilprice.com/Company-News/APA-Secures-Five-Year-Gas-Pipeline-Deal-With-AGL-Energy.html",
-   "d": "2026-12-22",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": null
-  },
-  {
    "t": "Mounting government debt keeps global bond yields elevated , raises risk of further repricing : IMF",
    "u": "https://news.webindia123.com/news/Articles/Business/20261222/4536046.html",
    "d": "2026-12-22",
@@ -290,14 +370,6 @@
    "q": "cointelegraph.com",
    "type": "finanz",
    "c": null
-  },
-  {
-   "t": "African Energy Chamber / Press release | UTM $2 . 5B Floating Liquefied Natural Gas ( FLNG ) Final Investment Decision Signals a New Era for African - Led Gas Development",
-   "u": "https://africanenergychamber.africa-newsroom.com/press/utm-offshore-limiteds-25b-floating-liquefied-natural-gas-flng-final-investment-decision-signals-a-new-era-for-africanled-gas-development",
-   "d": "2026-12-22",
-   "q": "africanenergychamber.africa-newsroom.com",
-   "type": "energie",
-   "c": "af"
   },
   {
    "t": "Iran vows to break US naval blockade in Strait of Hormuz",
@@ -362,6 +434,14 @@
    "q": "surinametimes.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Hausgemachtes Joghurt mit Fenchelpollen , Honig , Olivenöl und Fleur de sel von Ralph Schelling",
+   "u": "https://www.spiegel.de/effilee/rezept/hausgemachtes-joghurt-mit-fenchelpollen-honig-olivenoel-und-fleur-de-sel-von-ralph-schelling-a-7144e95b-418b-4573-a724-93d3006b922b",
+   "d": "2026-12-21",
+   "q": "spiegel.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "US - Kongress beschließt Gesetze zu Chiplieferungen nach China",
