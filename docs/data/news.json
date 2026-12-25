@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-25T02:24:39Z",
+ "stand": "2026-12-25T10:12:45Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
+   "u": "https://www.voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
+   "d": "2026-12-24",
+   "q": "voanews.com",
+   "type": "politik",
+   "c": null
+  },
   {
    "t": "Serbien : Geheimdienste vermuten russische Sabotage",
    "u": "https://www.tagesanzeiger.ch/geheimdienste-vermuten-russische-sabotage-bei-explosionen-992163940863",
@@ -25,6 +33,22 @@
    "d": "2026-12-24",
    "q": "sn.at",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "China urges US to uphold stable economic , trade ties",
+   "u": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
+   "d": "2026-12-24",
+   "q": "pakistantoday.com.pk",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "US , China agree to extend trade truce for six months despite chip tensions",
+   "u": "https://www.newstribune.com/news/2026/dec/24/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/",
+   "d": "2026-12-24",
+   "q": "newstribune.com",
+   "type": "politik",
    "c": null
   },
   {
@@ -66,6 +90,14 @@
    "q": "wwmt.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus - WSVN 7News | Miami News , Weather , Sports",
+   "u": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/",
+   "d": "2026-12-24",
+   "q": "wsvn.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
