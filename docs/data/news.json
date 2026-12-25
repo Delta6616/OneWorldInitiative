@@ -1,8 +1,48 @@
 {
- "stand": "2026-12-25T10:12:45Z",
+ "stand": "2026-12-25T12:47:57Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
+   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=vc0eol34iiihjf9542cpf68ed1",
+   "d": "2026-12-25",
+   "q": "funkytaurusmedia.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
+   "u": "http://www.zimbabwestar.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
+   "d": "2026-12-25",
+   "q": "zimbabwestar.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Iranian , French presidents discuss regional crisis by phone",
+   "u": "http://www.iranherald.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
+   "d": "2026-12-25",
+   "q": "iranherald.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Trump says he will sign the bill tightening advanced AI chips exports",
+   "u": "http://www.beijingbulletin.com/news/279524161/trump-says-he-will-sign-the-bill-tightening-advanced-ai-chips-exports",
+   "d": "2026-12-25",
+   "q": "beijingbulletin.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+   "u": "http://www.afghanistannews.net/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
+   "d": "2026-12-25",
+   "q": "afghanistannews.net",
+   "type": "logistik",
+   "c": "na"
+  },
   {
    "t": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China",
    "u": "https://www.voanews.com/a/us-congress-sends-sweeping-chip-export-control-bill-to-trump-with-potential-exception-for-south-korean-plants-in-china/8239625.html",
@@ -74,6 +114,14 @@
    "q": "inquisitr.com",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Funky Taurus Media - Music Photo Agency & Products",
+   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=3&XTCsid=8na0lm131ahovtt8dsv5higg87",
+   "d": "2026-12-24",
+   "q": "funkytaurusmedia.com",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "US and China agree to extend Busan trade pact till July 2027",
@@ -180,12 +228,28 @@
    "c": "na"
   },
   {
+   "t": "Silvester - Klassiker bei Lidl : Raclette schon ab 8 , 99 Euro bestellen",
+   "u": "https://www.ksta.de:443/shoppingwelt/raclette-grill-silvester-klassiker-bei-lidl-bestellen-drei-silvercrest-raclette-geraete-kompakter-mini-grill-bis-fondue-kombi-im-check-1446943",
+   "d": "2026-12-23",
+   "q": "ksta.de:443",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "MÄRKTE united states / Wall Street vor Hängepartie - PCE - Daten ohne Reaktion",
    "u": "https://www.finanzen.ch/nachrichten/aktien/maerkte-usa-wall-street-vor-hangepartie-pce-daten-ohne-reaktion-1036851639",
    "d": "2026-12-23",
    "q": "finanzen.ch",
    "type": "energie",
    "c": "na"
+  },
+  {
+   "t": "SAP plant die Übernahme von Pigment für KI - gestützte Planung",
+   "u": "https://www.computerworld.ch/themen/kuenstliche-intelligenz-ki/sap-plant-die-uebernahme-von-pigment-fuer-ki-gestuetzte-planung",
+   "d": "2026-12-23",
+   "q": "computerworld.ch",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "US rare earth miners rally after Reuters report on China export curbs",
@@ -308,11 +372,27 @@
    "c": null
   },
   {
+   "t": "Lego Star Wars Weihnachts - Set : Warum dieser berühmte Weltraum - Bösewicht jetzt ganz anders aussieht",
+   "u": "https://www.rundschau-online.de:443/shoppingwelt/lego-star-wars-weihnachts-set-warum-dieser-beruehmte-weltraum-boesewicht-jetzt-ganz-anders-aussieht-23-1409271",
+   "d": "2026-12-22",
+   "q": "rundschau-online.de:443",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Mozambique Court Orders Galp to Pay US$176m",
    "u": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
    "d": "2026-12-22",
    "q": "riotimesonline.com",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Schnäppchen : TCL 75Q7D Pro mit Google TV und Subwoofer",
+   "u": "https://www.prad.de/schnaeppchen-tcl-75q7d-pro-mit-120-hz-freesync-premium-pro-und-eingebautem-subwoofer/",
+   "d": "2026-12-22",
+   "q": "prad.de",
+   "type": "logistik",
    "c": null
   },
   {
