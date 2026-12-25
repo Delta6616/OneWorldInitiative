@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T21:16:08Z",
+ "stand": "2026-12-25T02:24:39Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -36,6 +36,14 @@
    "c": "eu"
   },
   {
+   "t": "Christmas is costing Americans more , and paying it off could soon get even more expensive",
+   "u": "https://www.kmbc.com/article/christmas-is-costing-americans-more-and-paying-it-off-could-soon-get-even-more-expensive/74785182",
+   "d": "2026-12-24",
+   "q": "kmbc.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Trump extends China trade truce , holding down tariffs",
    "u": "https://www.inquisitr.com/trump-extends-china-trade-truce/",
    "d": "2026-12-24",
@@ -60,6 +68,54 @@
    "c": null
   },
   {
+   "t": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
+   "u": "https://wspd.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "d": "2026-12-24",
+   "q": "wspd.iheart.com",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "U . S . And China Extend Trade Truce Through July 2027",
+   "u": "https://wmrn.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "d": "2026-12-24",
+   "q": "wmrn.iheart.com",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "U . S . And China Extend Trade Truce Through July 2027 | Twin Cities News Talk",
+   "u": "https://twincitiesnewstalk.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "d": "2026-12-24",
+   "q": "twincitiesnewstalk.iheart.com",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "Housing market under pressure from Bank of Canada rate hikes in 2027",
+   "u": "https://toronto.citynews.ca/2026/12/24/housing-market-under-pressure-from-bank-of-canada-rate-hikes-in-2027/",
+   "d": "2026-12-24",
+   "q": "toronto.citynews.ca",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
+   "u": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
+   "d": "2026-12-24",
+   "q": "kxic.iheart.com",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
+   "u": "http://www.israelherald.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+   "d": "2026-12-24",
+   "q": "israelherald.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Seltene Erden als „ Zwickmühle  für deutsche Unternehmen : China droht mit Exportstopp",
    "u": "https://www.wa.de/wirtschaft/seltene-erden-als-zwickmuehle-fuer-deutsche-unternehmen-china-droht-mit-exportstopp-zr-94652731.html",
    "d": "2026-12-23",
@@ -73,6 +129,14 @@
    "d": "2026-12-23",
    "q": "wa.de",
    "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
+   "u": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
+   "d": "2026-12-23",
+   "q": "sandiegouniontribune.com",
+   "type": "finanz",
    "c": "na"
   },
   {
@@ -100,6 +164,14 @@
    "c": null
   },
   {
+   "t": "PCE Report Shows Core Inflation At 3 - Year High | News Talk 99 . 5 WRNO",
+   "u": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+   "d": "2026-12-23",
+   "q": "wrno.iheart.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Trump reportedly sees a trade - war fuse in Congress chip - export bill · Digg",
    "u": "https://digg.com/world-business/vw8koc3f",
    "d": "2026-12-23",
@@ -114,6 +186,14 @@
    "q": "dailycaller.com",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "PCE Report Shows Core Inflation At 3 - Year High",
+   "u": "https://570wkbn.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
+   "d": "2026-12-23",
+   "q": "570wkbn.iheart.com",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
@@ -874,230 +954,6 @@
    "q": "aa.com.tr",
    "type": "logistik",
    "c": "as"
-  },
-  {
-   "t": "Congress passes farm bill with changes for gas , groceries and farmers",
-   "u": "https://www.wmur.com/article/congress-passes-farm-bill-with-changes-for-gas-groceries-and-farmers/74747176",
-   "d": "2026-12-19",
-   "q": "wmur.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Farm bill passes , providing much - needed help to Texas farmers",
-   "u": "https://www.texastribune.org/2026/12/18/texas-farm-bill-approved-congress/",
-   "d": "2026-12-19",
-   "q": "texastribune.org",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Gold : Zinserhöhung im Anmarsch !",
-   "u": "https://www.stock-world.de/gold-zinserhoehung-im-anmarsch/",
-   "d": "2026-12-19",
-   "q": "stock-world.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "RBI Governor Sanjay Malhotra Visits Shillong for 626th Board Meet",
-   "u": "https://www.sentinelassam.com/breakingnews/rbi-governor-sanjay-malhotra-visits-shillong-meets-conrad-sangma-ahead-of-626th-board-meeting",
-   "d": "2026-12-19",
-   "q": "sentinelassam.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Property Buzz : The $1 . 9bn housing gamble , plus cyber attacks strike real estate",
-   "u": "https://www.realestatebusiness.com.au/industry/32888-property-buzz-the-1-9bn-housing-gamble-plus-cyber-attacks-strike-real-estate",
-   "d": "2026-12-19",
-   "q": "realestatebusiness.com.au",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "No rate hike likely till Union Budget , FY27 GDP growth may hit 7 . 7 pc : SBI",
-   "u": "https://www.prokerala.com/news/articles/a1850940.html",
-   "d": "2026-12-19",
-   "q": "prokerala.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Press Release",
-   "u": "https://www.mining.com/press-release/?id=6b25c067b92d1e01e4eed034",
-   "d": "2026-12-19",
-   "q": "mining.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Op - Ed : Software vs Bootware",
-   "u": "https://www.mining.com/op-ed-software-vs-bootware/",
-   "d": "2026-12-19",
-   "q": "mining.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Texas farmers and ranchers relieved after Congress passes new farm bill",
-   "u": "https://www.ksat.com/news/texas/2026/12/18/texas-farmers-and-ranchers-relieved-after-congress-passes-new-farm-bill/",
-   "d": "2026-12-19",
-   "q": "ksat.com",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
-   "u": "https://www.ksat.com/news/politics/2026/12/18/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress/",
-   "d": "2026-12-19",
-   "q": "ksat.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Putin in der Zinsfalle : Russlands Wirtschaftsprobleme wachsen",
-   "u": "https://www.hna.de/wirtschaft/putin-in-der-zinsfalle-russlands-wirtschaftsprobleme-wachsen-zr-94646878.html",
-   "d": "2026-12-19",
-   "q": "hna.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Beton mit Essig reinigen : Warum das Hausmittel schadet",
-   "u": "https://www.hna.de/verbraucher/beton-mit-essig-reinigen-warum-das-hausmittel-schadet-zr-94641739.html",
-   "d": "2026-12-19",
-   "q": "hna.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Government to pay 14 . 45 %, 15 . 25 % interest rate on re - opened 4 - year bond , 7 - year bond – Ghanamma . com",
-   "u": "https://www.ghanamma.com/2026/12/19/government-to-pay-14-45-15-25-interest-rate-on-re-opened-4-year-bond-7-year-bond-4/",
-   "d": "2026-12-19",
-   "q": "ghanamma.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Gold Carried Ghana Through the Oil Shock . The Harder Test Starts Now – Ghanamma . com",
-   "u": "https://www.ghanamma.com/2026/12/19/gold-carried-ghana-through-the-oil-shock-the-harder-test-starts-now-2/",
-   "d": "2026-12-19",
-   "q": "ghanamma.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "World News : Ukraine strike damages vital Crimean bridge ahead of holiday ceasefires",
-   "u": "https://www.gdnonline.com:443/Details/1416277",
-   "d": "2026-12-19",
-   "q": "gdnonline.com:443",
-   "type": "rohstoffe",
-   "c": "eu"
-  },
-  {
-   "t": "World News : Zelenskiy presses for more US support",
-   "u": "https://www.gdnonline.com:443/Details/1416276",
-   "d": "2026-12-19",
-   "q": "gdnonline.com:443",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "World News : Call for safe passage of commercial ships",
-   "u": "https://www.gdnonline.com:443/Details/1416263",
-   "d": "2026-12-19",
-   "q": "gdnonline.com:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Phenom Resources Corp .: Phenom Extends Marketing Services Agreements with The Market Link and Kalkine Media",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70429898-phenom-resources-corp-phenom-extends-marketing-services-agreements-with-the-market-link-and-kalkine-media-296.htm",
-   "d": "2026-12-19",
-   "q": "finanznachrichten.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "US stocks close higher for third day but Micron weighs on chip rally",
-   "u": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
-   "d": "2026-12-19",
-   "q": "channelnewsasia.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Unlocking Australia Critical Minerals : Mine to Market - Canadian Mining Journal",
-   "u": "https://www.canadianminingjournal.com/event/unlocking-australias-critical-minerals-mine-to-market/",
-   "d": "2026-12-19",
-   "q": "canadianminingjournal.com",
-   "type": "rohstoffe",
-   "c": "oc"
-  },
-  {
-   "t": "Hearts have free hit at Ibrox as future Blooms and short - termism saps Old Firm",
-   "u": "https://www.aol.co.uk/articles/hearts-free-hit-ibrox-future-080031000.html",
-   "d": "2026-12-19",
-   "q": "aol.co.uk",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Today front pages - December 19 , 2026",
-   "u": "https://timesofmalta.com/article/today-front-pages-december-19-2026.1138816",
-   "d": "2026-12-19",
-   "q": "timesofmalta.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "What disgraced inmates Nick Reiner , Sean  Diddy  Combs and others are eating for Christmas behind bars",
-   "u": "https://pagesix.com/2026/12/18/celebrity-news/what-disgraced-inmates-nick-reiner-sean-diddy-combs-and-others-are-eating-for-christmas-behind-bars/",
-   "d": "2026-12-19",
-   "q": "pagesix.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Preferential Access to Nearly Half the World  - The Economic Times",
-   "u": "https://economictimes.indiatimes.com/satet-front/preferential-access-to-nearly-half-the-world/articleshow/136863556.cms",
-   "d": "2026-12-19",
-   "q": "economictimes.indiatimes.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "India trade deals with Canada , US and EU grant preferential access to nearly half the world , says Piyush Goyal",
-   "u": "https://economictimes.indiatimes.com/news/economy/foreign-trade/latest-india-united-states-canada-eu-trade-deals-grant-preferential-access-to-nearly-half-the-world-says-piyush-goyal-import-tariffs-on-indian-goods/articleshow/136860263.cms",
-   "d": "2026-12-19",
-   "q": "economictimes.indiatimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Beware of Guilt by Association : Commercial Cases Should Not Be Turned into  Espionage Stories",
-   "u": "https://chimpreports.com/beware-of-guilt-by-association-commercial-cases-should-not-be-turned-into-espionage-stories/",
-   "d": "2026-12-19",
-   "q": "chimpreports.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Analysis : Stuck at the top : Indonesia inflexible airfares - Academia",
-   "u": "http://www.thejakartapost.com/opinion/2026/12/19/analysis-stuck-at-the-top-indonesias-inflexible-airfares",
-   "d": "2026-12-19",
-   "q": "thejakartapost.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal , sources say",
-   "u": "http://bworldonline.com/technology/2026/12/18/802253/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/",
-   "d": "2026-12-19",
-   "q": "bworldonline.com",
-   "type": "politik",
-   "c": null
   }
  ]
 }
