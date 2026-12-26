@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T12:12:56Z",
+ "stand": "2026-12-26T16:16:06Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -92,6 +92,14 @@
    "c": null
   },
   {
+   "t": "Trump nennt Zeitrahmen für Militäreinsatz - Entscheidung gegen Kuba",
+   "u": "https://www.gmx.ch/magazine/politik/us-politik/trump-nennt-zeitrahmen-militaereinsatz-entscheidung-kuba-43086334",
+   "d": "2026-12-25",
+   "q": "gmx.ch",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "Warum Bargeld nicht abgeschafft werden wird",
    "u": "https://www.gmx.ch/magazine/politik/oekonomisch-tragbar-bargeld-abgeschafft-43061864",
    "d": "2026-12-25",
@@ -116,14 +124,6 @@
    "c": "na"
   },
   {
-   "t": "Trump nennt Zeitrahmen für Militäreinsatz - Entscheidung gegen Kuba",
-   "u": "https://web.de/magazine/politik/us-politik/trump-nennt-zeitrahmen-militaereinsatz-entscheidung-kuba-43086334",
-   "d": "2026-12-25",
-   "q": "web.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
    "t": "Schröders Friedensappell ohne ein Wort über Russland",
    "u": "https://web.de/magazine/politik/inland/schroeders-friedensappell-wort-russland-43086538",
    "d": "2026-12-25",
@@ -138,6 +138,14 @@
    "q": "townhall.com",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+   "u": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "d": "2026-12-25",
+   "q": "zimbabwestar.com",
+   "type": "finanz",
+   "c": "as"
   },
   {
    "t": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
@@ -193,6 +201,14 @@
    "d": "2026-12-24",
    "q": "swr.de",
    "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Rheinmetall sammelt Aufträge , das Geld kommt später",
+   "u": "https://www.stock-world.de/rheinmetall-sammelt-auftraege-das-geld-kommt-spaeter/",
+   "d": "2026-12-24",
+   "q": "stock-world.de",
+   "type": "politik",
    "c": null
   },
   {
@@ -365,9 +381,9 @@
   },
   {
    "t": "US Fed likely to raise interest rates twice in early 2027 , tighter policy could weigh on emerging markets : EY - Parthenon Chief Economist",
-   "u": "http://www.israelherald.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
+   "u": "http://www.parisguardian.com/news/279522504/us-fed-likely-to-raise-interest-rates-twice-in-early-2027-tighter-policy-could-weigh-on-emerging-markets-ey-parthenon-chief-economist",
    "d": "2026-12-24",
-   "q": "israelherald.com",
+   "q": "parisguardian.com",
    "type": "finanz",
    "c": "na"
   },
