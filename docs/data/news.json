@@ -1,8 +1,32 @@
 {
- "stand": "2026-12-25T22:44:54Z",
+ "stand": "2026-12-26T02:55:25Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Schweiz : Bund stoppt Freigabe der Diesel - Pflichtlager",
+   "u": "https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich",
+   "d": "2026-12-25",
+   "q": "srf.ch",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Schweizer Innovationen : Von Mikrobots bis Flugtreibstoff",
+   "u": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
+   "d": "2026-12-25",
+   "q": "srf.ch",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Woodside Ships First LNG From $12 . 5B Project",
+   "u": "https://www.rigzone.com/news/wire/woodside_ships_first_lng_from_125b_project-25-dec-2026-185387-article/",
+   "d": "2026-12-25",
+   "q": "rigzone.com",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
    "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=vc0eol34iiihjf9542cpf68ed1",
@@ -10,6 +34,14 @@
    "q": "funkytaurusmedia.com",
    "type": "logistik",
    "c": "na"
+  },
+  {
+   "t": "Regional Commission Fracking Ban in Gas - Rich Pennsylvania County Heading to Court",
+   "u": "https://townhall.com/columnists/bonner-russell-cohen/2026/12/25/regional-commissions-fracking-ban-in-gas-rich-pennsylvania-county-heading-to-court-n2688554",
+   "d": "2026-12-25",
+   "q": "townhall.com",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
@@ -84,6 +116,14 @@
    "c": null
   },
   {
+   "t": "1 million people in Yemen Taiz trapped by fighting",
+   "u": "https://www.pakistantoday.com.pk/2026/12/24/1-million-people-in-yemens-taiz-trapped-by-fighting-cut-off-from-supplies-un",
+   "d": "2026-12-24",
+   "q": "pakistantoday.com.pk",
+   "type": "energie",
+   "c": "as"
+  },
+  {
    "t": "US , China agree to extend trade truce for six months despite chip tensions",
    "u": "https://www.newstribune.com/news/2026/dec/24/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions/",
    "d": "2026-12-24",
@@ -98,6 +138,14 @@
    "q": "n-tv.de",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced",
+   "u": "https://www.manilatimes.net/2026/12/24/world/americas-emea/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced/2497382",
+   "d": "2026-12-24",
+   "q": "manilatimes.net",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Christmas is costing Americans more , and paying it off could soon get even more expensive",
@@ -180,6 +228,14 @@
    "c": "na"
   },
   {
+   "t": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+   "u": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+   "d": "2026-12-24",
+   "q": "toronto.citynews.ca",
+   "type": "energie",
+   "c": "as"
+  },
+  {
    "t": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
    "u": "https://kxic.iheart.com/content/2026-12-24-us-and-china-extend-trade-truce-through-july-2027/",
    "d": "2026-12-24",
@@ -194,6 +250,14 @@
    "q": "israelherald.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Qatar among GCC fastest - growing economies in 2027 with projected 10 . 9 % surge : Fitch",
+   "u": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
+   "d": "2026-12-23",
+   "q": "zawya.com",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Seltene Erden als „ Zwickmühle  für deutsche Unternehmen : China droht mit Exportstopp",
@@ -220,11 +284,19 @@
    "c": "na"
   },
   {
+   "t": "Russian Oil Revenue Set To Drop By 6 %, Lowest Since",
+   "u": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
+   "d": "2026-12-23",
+   "q": "marinelink.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "Oil Prices Drop 3 % After Trump Confirms No Military",
    "u": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
    "d": "2026-12-23",
    "q": "marinelink.com",
-   "type": "logistik",
+   "type": "energie",
    "c": "na"
   },
   {
@@ -290,6 +362,14 @@
    "q": "570wkbn.iheart.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Qatar condemns Iranian attack on Al Shamal LNG carrier , reaffirms right to protect its security",
+   "u": "http://www.iraqsun.com/news/279521343/qatar-condemns-iranian-attack-on-al-shamal-lng-carrier-reaffirms-right-to-protect-its-security",
+   "d": "2026-12-23",
+   "q": "iraqsun.com",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
@@ -872,198 +952,6 @@
    "u": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
    "d": "2026-12-21",
    "q": "arabherald.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-   "u": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
-   "d": "2026-12-20",
-   "q": "wral.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Simon de Pury über sein Leben in Monaco zwischen Kunst , Luxus und Nachtclubs",
-   "u": "https://www.welt.de/iconist/gesellschaft/article6b180ec97d0b967444a5d3c4/simon-de-pury-ueber-sein-leben-in-monaco-zwischen-kunst-luxus-und-nachtclubs.html",
-   "d": "2026-12-20",
-   "q": "welt.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Trockene Haut im Winter : Was die Haut wirklich braucht",
-   "u": "https://www.wa.de/leben/wissen/trockene-haut-im-winter-was-die-haut-wirklich-braucht-zr-94642357.html",
-   "d": "2026-12-20",
-   "q": "wa.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Festnahmen nach Schweinefleisch - Skandal in China",
-   "u": "https://www.ruhrnachrichten.de/dpa-infoline-zvr/festnahmen-nach-schweinefleisch-skandal-in-china-w1290349-2002344767/",
-   "d": "2026-12-20",
-   "q": "ruhrnachrichten.de",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "No Pinoy seafarer on ship attacked in Arabian Gulf",
-   "u": "https://www.philstar.com/nation/2026/12/21/2578109/no-pinoy-seafarer-ship-attacked-arabian-gulf",
-   "d": "2026-12-20",
-   "q": "philstar.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Staats - TV : Moskauer Minister vergleicht EU mit Drittem Reich",
-   "u": "https://www.onvista.de/news/2026/12-20-staats-tv-moskauer-minister-vergleicht-eu-mit-drittem-reich-0-10-26595108",
-   "d": "2026-12-20",
-   "q": "onvista.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Profis setzen wieder voll auf Aktien – ich sehe das skeptisch",
-   "u": "https://www.onvista.de/news/2026/12-20-profis-setzen-wieder-voll-auf-aktien-ich-sehe-das-skeptisch-41121334-47-26594528",
-   "d": "2026-12-20",
-   "q": "onvista.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Frankreich stellt Israel bessere Beziehungen in Aussicht",
-   "u": "https://www.onvista.de/news/2026/12-20-frankreich-stellt-israel-bessere-beziehungen-in-aussicht-0-10-26595118",
-   "d": "2026-12-20",
-   "q": "onvista.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Who is MA Siddique ? Meet IAS officer with AIR 2 in UPSC , set to become Tamil Nadu Chief Secretary",
-   "u": "https://www.livemint.com/news/india/who-is-ma-siddique-meet-ias-officer-with-air-2-in-upsc-set-to-become-tamil-nadu-chief-secretary-11797779114035.html",
-   "d": "2026-12-20",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Delhi to create 123 - post GST executive cadre to tackle tax evasion and revenue loss : Details here",
-   "u": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
-   "d": "2026-12-20",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Ashok Khemka on Tukaram Mundhe tenure :  Political support  key to officers taking on powerful people",
-   "u": "https://www.livemint.com/news/india/ashok-khemka-on-tukaram-mundhe-s-tenure-political-support-key-to-officers-taking-on-powerful-people-11797784415107.html",
-   "d": "2026-12-20",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Festnahmen nach Schweinefleisch - Skandal in China | Kölner Stadt - Anzeiger",
-   "u": "https://www.ksta.de:443/panorama/festnahmen-nach-schweinefleisch-skandal-in-china-1444700",
-   "d": "2026-12-20",
-   "q": "ksta.de:443",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Ghana political economy at the midpoint : Macroeconomic healing meets the street - level test – Ghanamma . com",
-   "u": "https://www.ghanamma.com/2026/12/20/ghanas-political-economy-at-the-midpoint-macroeconomic-healing-meets-the-street-level-test-103/",
-   "d": "2026-12-20",
-   "q": "ghanamma.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Banking system remains sound , says Bank Negara",
-   "u": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/banking-system-remains-sound-says-bank-negara",
-   "d": "2026-12-20",
-   "q": "freemalaysiatoday.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Canada - Brazil - Mexico partnership puts very different players on 1 team",
-   "u": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437",
-   "d": "2026-12-20",
-   "q": "cbc.ca",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "No country has succeeded without good export : Montek Singh Ahluwalia welcomes India trade deals",
-   "u": "https://www.businesstoday.in/latest/economy/story/no-country-has-succeeded-without-good-exports-montek-singh-ahluwalia-welcomes-indias-trade-deals-574586-2026-12-20",
-   "d": "2026-12-20",
-   "q": "businesstoday.in",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Spotify - Konto löschen oder Abo kündigen : der Unterschied",
-   "u": "https://www.blogspan.net/spotify-konto-loeschen-abo-kuendigen/",
-   "d": "2026-12-20",
-   "q": "blogspan.net",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Grok Build : Coding - Agenten bauen iPhone - Apps auf virtuellen Macs",
-   "u": "https://www.blogspan.net/grok-build-macos-vm-ios-apps/",
-   "d": "2026-12-20",
-   "q": "blogspan.net",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Batteriespeicher : drei Millionen , aber nur 1 , 6 Stunden Leistung",
-   "u": "https://www.blogspan.net/drei-millionen-batteriespeicher-speicherdauer/",
-   "d": "2026-12-20",
-   "q": "blogspan.net",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Bis zu 8 Euro sparen : Verbrenner jetzt tanken , Ladestrom wird bald billiger",
-   "u": "https://www.berliner-zeitung.de:443/article/tankrabatt-ende-spritpreise-ladestrom-stromsteuer-10720852",
-   "d": "2026-12-20",
-   "q": "berliner-zeitung.de:443",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Arab News | Pakistani PM to visit Oman on Monday",
-   "u": "https://www.arabnews.com/middle-east/pakistani-pm-to-visit-oman-on-monday-3017169",
-   "d": "2026-12-20",
-   "q": "arabnews.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Financial Services Lead CP Issuance As Corporate Bond Yields Climb To 21 . 50 %",
-   "u": "https://leadership.ng/financial-services-lead-cp-issuance-as-corporate-bond-yields-climb-to-21-50/",
-   "d": "2026-12-20",
-   "q": "leadership.ng",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Philippine BoP swings to record $4 . 24 - billion surplus in November",
-   "u": "https://bworldonline.com/infographics/2026/12/20/802432/philippine-bop-swings-to-record-4-24-billion-surplus-in-november/",
-   "d": "2026-12-20",
-   "q": "bworldonline.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Iran says 2 oil tankers hit sea mines in Strait of Hormuz",
-   "u": "https://aa.com.tr/en/middle-east/iran-says-2-oil-tankers-hit-sea-mines-in-strait-of-hormuz/4165340",
-   "d": "2026-12-20",
-   "q": "aa.com.tr",
    "type": "logistik",
    "c": "as"
   }
