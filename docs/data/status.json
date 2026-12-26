@@ -15,18 +15,17 @@
  },
  "gdelt": {
   "ok": true,
-  "zeit": "2026-12-26T02:52:41Z",
-  "neu_oder_geaendert": 12,
-  "zeilen_gesamt": 2453,
+  "zeit": "2026-12-26T09:41:16Z",
+  "neu_oder_geaendert": 19,
+  "zeilen_gesamt": 2472,
   "warnungen": [
-   "logistik/english: HTTP 429",
+   "energie/english: HTTP 429",
    "finanz/english: HTTP 429",
    "politik/english: HTTP 429",
    "rohstoffe/english: HTTP 429",
    "logistik/german: HTTP 429",
    "energie/german: HTTP 429",
-   "finanz/german: HTTP 429",
-   "politik/german: HTTP 429"
+   "rohstoffe/german: HTTP 429"
   ]
  },
  "rohstoffe": {

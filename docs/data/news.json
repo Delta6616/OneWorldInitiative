@@ -1,8 +1,40 @@
 {
- "stand": "2026-12-26T02:55:25Z",
+ "stand": "2026-12-26T09:44:19Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Tages - und Festgeld in Deutschland : Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
+   "u": "https://www.schwarzwaelder-bote.de/wirtschaft/tages-und-festgeld-in-deutschland-steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer-79895453.html",
+   "d": "2026-12-26",
+   "q": "schwarzwaelder-bote.de",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Iran - Krieg : Russland profitiert von globaler Energiekrise",
+   "u": "https://www.tz.de/wirtschaft/iran-krieg-russland-profitiert-von-globaler-energiekrise-zr-94654059.html",
+   "d": "2026-12-25",
+   "q": "tz.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Inflation könnte wieder über drei Prozent steigen – was jetzt auf Verbraucher zukommt",
+   "u": "https://www.tz.de/wirtschaft/inflation-koennte-wieder-ueber-drei-prozent-steigen-was-jetzt-auf-verbraucher-zukommt-zr-94652518.html",
+   "d": "2026-12-25",
+   "q": "tz.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Explosion in Serbien : Trump stellt Russland - Spur infrage",
+   "u": "https://www.tz.de/politik/explosion-in-serbien-trump-stellt-russland-spur-infrage-zr-94654081.html",
+   "d": "2026-12-25",
+   "q": "tz.de",
+   "type": "politik",
+   "c": null
+  },
   {
    "t": "Schweiz : Bund stoppt Freigabe der Diesel - Pflichtlager",
    "u": "https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich",
@@ -28,12 +60,52 @@
    "c": null
   },
   {
+   "t": "Neue Gesetze , Fristen und Preise : Das ändert sich 2027 für Verbraucher",
+   "u": "https://www.infranken.de/ratgeber/verbraucher/neue-gesetze-2027-deutschlandticket-fluggastrechte-stromsteuer-fuehrerschein-art-6420327",
+   "d": "2026-12-25",
+   "q": "infranken.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Warum Bargeld nicht abgeschafft werden wird",
+   "u": "https://www.gmx.ch/magazine/politik/oekonomisch-tragbar-bargeld-abgeschafft-43061864",
+   "d": "2026-12-25",
+   "q": "gmx.ch",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Macron calls on Iranian president to stop  hostile action against France – Ghanamma . com",
+   "u": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
+   "d": "2026-12-25",
+   "q": "ghanamma.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
    "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=vc0eol34iiihjf9542cpf68ed1",
    "d": "2026-12-25",
    "q": "funkytaurusmedia.com",
    "type": "logistik",
    "c": "na"
+  },
+  {
+   "t": "Trump nennt Zeitrahmen für Militäreinsatz - Entscheidung gegen Kuba",
+   "u": "https://web.de/magazine/politik/us-politik/trump-nennt-zeitrahmen-militaereinsatz-entscheidung-kuba-43086334",
+   "d": "2026-12-25",
+   "q": "web.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Schröders Friedensappell ohne ein Wort über Russland",
+   "u": "https://web.de/magazine/politik/inland/schroeders-friedensappell-wort-russland-43086538",
+   "d": "2026-12-25",
+   "q": "web.de",
+   "type": "politik",
+   "c": "eu"
   },
   {
    "t": "Regional Commission Fracking Ban in Gas - Rich Pennsylvania County Heading to Court",
@@ -172,6 +244,22 @@
    "c": "na"
   },
   {
+   "t": "Devisen : Euro steigt über 1 , 07 US - Dollar",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70466989-devisen-euro-steigt-ueber-1-07-us-dollar-016.htm",
+   "d": "2026-12-24",
+   "q": "finanznachrichten.de",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Ex - Bundesbankpräsident warnt vor Konstruktionsfehler des Euro",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70462755-ex-bundesbankpraesident-warnt-vor-konstruktionsfehler-des-euro-003.htm",
+   "d": "2026-12-24",
+   "q": "finanznachrichten.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "US and China agree to extend Busan trade pact till July 2027",
    "u": "https://www.afr.com/world/north-america/us-and-china-agree-six-month-extension-of-busan-trade-pact-20261224-p61olz",
    "d": "2026-12-24",
@@ -234,6 +322,14 @@
    "q": "toronto.citynews.ca",
    "type": "energie",
    "c": "as"
+  },
+  {
+   "t": "After Eisenkot Visit , Trump Strategy of Pressuring Iran Faces Growing Limits – NIAC",
+   "u": "https://niacouncil.org/after-eisenkots-visit-trumps-strategy-of-pressuring-iran-faces-growing-limits/",
+   "d": "2026-12-24",
+   "q": "niacouncil.org",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "U . S . And China Extend Trade Truce Through July 2027 | Sports Radio 800 KXIC",
@@ -305,6 +401,14 @@
    "d": "2026-12-23",
    "q": "ksta.de:443",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Geht nicht automatisch – Sozialhilfe wird gekürzt , wenn diese Schritte fehlen",
+   "u": "https://www.heute.at/s/sozialhilfe-wird-gekuerzt-wenn-diese-schritte-fehlen-120301320",
+   "d": "2026-12-23",
+   "q": "heute.at",
+   "type": "politik",
    "c": null
   },
   {
