@@ -1,8 +1,24 @@
 {
- "stand": "2026-12-27T14:25:26Z",
+ "stand": "2026-12-27T19:38:34Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Shocks And Chaos : Beijing Vows To Hit Back At Trump Chip Bill . Here Are 4 Ways It Could , And How It Could Get Really Ugly",
+   "u": "https://www.zerohedge.com/markets/shocks-and-chaos-beijing-vows-hit-back-trumps-chip-bill-here-are-4-ways-it-could-and-how-it",
+   "d": "2026-12-27",
+   "q": "zerohedge.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Diebe stehlen Kreuze und Figuren von Friedhöfen",
+   "u": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b3148ae625fcca3b820e4ca/diebe-stehlen-kreuze-und-figuren-von-friedhoefen.html",
+   "d": "2026-12-27",
+   "q": "welt.de",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Díaz - Canel : Kuba würde sich bei einem US - Angriff nicht ergeben",
    "u": "https://www.watson.ch/international/usa/397772915-diaz-canel-kuba-wuerde-sich-bei-einem-us-angriff-nicht-ergeben",
@@ -12,12 +28,36 @@
    "c": "na"
   },
   {
+   "t": "Tankrabatt endet : Lieber noch mal vollmachen - und dann ? | wallstreetONLINE",
+   "u": "https://www.wallstreet-online.de/nachricht/21889584-tankrabatt-endet-lieber-vollmachen-dann",
+   "d": "2026-12-27",
+   "q": "wallstreet-online.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Spannungen united states - Kuba : Kuba schließt Kapitulation vor den united states aus",
    "u": "https://www.volksstimme.de/deutschland-und-welt/politik/kuba-schliesst-kapitulation-vor-den-usa-aus-4379986",
    "d": "2026-12-27",
    "q": "volksstimme.de",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Wirtschaftsjahr : Teuerung , KI und Firmenpleiten",
+   "u": "https://www.vol.at/wirtschaftsjahr-teuerung-ki-und-firmenpleiten/11701109",
+   "d": "2026-12-27",
+   "q": "vol.at",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Gaspreis 2027 : Warum Erdgas sogar teurer werden könnte",
+   "u": "https://www.topagrar.com/markt/news/warum-gas-2027-teurer-werden-konnte-20032584.html",
+   "d": "2026-12-27",
+   "q": "topagrar.com",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "Traktor Führerschein : Wann reicht Klasse T , wann ist der Lkw Führerschein Pflicht ?",
@@ -40,6 +80,14 @@
    "u": "https://www.test.de/Festzuschuesse-beim-Zahnersatz-Wie-sich-die-Gesundheitsreform-auf-Zahnzusatzversicherungen-auswirkt-10006211/",
    "d": "2026-12-27",
    "q": "test.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Cuba says it will not surrender to US aggression",
+   "u": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression",
+   "d": "2026-12-27",
+   "q": "straitstimes.com",
    "type": "politik",
    "c": "na"
   },
@@ -68,12 +116,44 @@
    "c": null
   },
   {
+   "t": "E - Bike - Akku richtig laden & pflegen : 5 Fehler vermeiden",
+   "u": "https://www.rundschau-online.de:443/shoppingwelt/e-bike-akku-richtig-laden-pflegen-lebensdauer-verkuerzen-fehler-vermeiden-40-1369421",
+   "d": "2026-12-27",
+   "q": "rundschau-online.de:443",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Seltene Vögel am Futterhaus : Mit diesen Zutaten locken Sie sie an",
+   "u": "https://www.op-online.de/leben/wohnen/seltene-voegel-am-futterhaus-mit-diesen-zutaten-locken-sie-sie-an-zr-94653815.html",
+   "d": "2026-12-27",
+   "q": "op-online.de",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
+   "t": "LUNR Aerospace gibt die Fertigstellung des Flüssigerdgas - Tanks für „ Anchor 1  bekannt und treibt die Vorbereitungen für den ENGINE - 0 - Test voran • onvista",
+   "u": "https://www.onvista.de/news/2026/12-26-lunr-aerospace-gibt-die-fertigstellung-des-fluessigerdgas-tanks-fuer-anchor-1-bekannt-und-treibt-die-vorbereitungen-fuer-den-engine-0-test-voran-0-37-26597095",
+   "d": "2026-12-27",
+   "q": "onvista.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Forecast 2027 : MCX Gold rates on losing streak for 3rd week ; down 31 % from 2026 peak - What do technical indicators say ?",
    "u": "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html",
    "d": "2026-12-27",
    "q": "livemint.com",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus",
+   "u": "https://www.ksl.com:443/article/51654820/as-trump-considers-military-intervention-the-rocky-us-cuba-relationship-comes-into-focus",
+   "d": "2026-12-27",
+   "q": "ksl.com:443",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Federal Reserve takes its fight against inflation into 2027",
@@ -100,6 +180,30 @@
    "c": "na"
   },
   {
+   "t": "Why Micron Stock Could Soar in 2027 | The Motley Fool",
+   "u": "https://www.fool.com/investing/2026/12/27/why-micron-stock-could-soar-in-2027/?source=iedfolrf0000001",
+   "d": "2026-12-27",
+   "q": "fool.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "South Africa urges US and Cuba to return to dialogue",
+   "u": "https://www.ewn.co.za/2026/12/27/south-africa-urges-us-and-cuba-to-return-to-dialogue",
+   "d": "2026-12-27",
+   "q": "ewn.co.za",
+   "type": "politik",
+   "c": "af"
+  },
+  {
+   "t": "Putins Öl - Dilemma : Russland muss mehr Kraftstoff importieren",
+   "u": "https://www.come-on.de/wirtschaft/putin-russland-oel-kraftstoffimporte-benzin-diesel-ukraine-krieg-zr-94654941.html",
+   "d": "2026-12-27",
+   "q": "come-on.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "Greenback heads for best year since 2022 on Fed rate outlook , renminbi gains",
    "u": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains",
    "d": "2026-12-27",
@@ -116,20 +220,20 @@
    "c": "na"
   },
   {
+   "t": "2027 milestones coming down the pipe for Canada energy patch",
+   "u": "https://www.bnnbloomberg.ca/investing/commodities/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
+   "d": "2026-12-27",
+   "q": "bnnbloomberg.ca",
+   "type": "energie",
+   "c": "na"
+  },
+  {
    "t": "Russia unveils 506 new weapons in 2026 as global energy crisis boosts oil revenue",
    "u": "https://www.bankingnews.gr/diethni/articles/919388/russia-unveils-506-new-weapons-in-2026-as-global-energy-crisis-boosts-oil-revenue%20title=",
    "d": "2026-12-27",
    "q": "bankingnews.gr",
    "type": "energie",
    "c": "eu"
-  },
-  {
-   "t": "Kuba schließt Kapitulation vor den united states aus - Politik Ausland",
-   "u": "https://www.badische-zeitung.de/kuba-schliesst-kapitulation-vor-den-usa-aus",
-   "d": "2026-12-27",
-   "q": "badische-zeitung.de",
-   "type": "politik",
-   "c": "na"
   },
   {
    "t": "NRW - Landwirte ziehen gemischte Zwischenbilanz",
@@ -148,20 +252,28 @@
    "c": null
   },
   {
-   "t": "What will happen to global oil prices in 2028 ? Forecasts from leading banks and energy agencies",
-   "u": "https://news.az/news/what-will-happen-to-global-oil-prices-in-2028-forecasts-from-leading-banks-and-energy-agencies",
+   "t": "The key milestones coming down the pipe in 2027 for Canada energy patch",
+   "u": "https://toronto.citynews.ca/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
    "d": "2026-12-27",
-   "q": "news.az",
+   "q": "toronto.citynews.ca",
+   "type": "energie",
+   "c": "na"
+  },
+  {
+   "t": "Plan aims to bring natural gas to 21 Saskatchewan First Nations without service",
+   "u": "https://panow.com/2026/12/27/plan-aims-to-bring-natural-gas-to-21-saskatchewan-first-nations-without-service/",
+   "d": "2026-12-27",
+   "q": "panow.com",
    "type": "energie",
    "c": null
   },
   {
-   "t": "LUNR Aerospace Announces Completion of Liquefied Natural Gas Run Tank for Anchor 1 , Progressing Toward ENGINE - 0 Test Preparation",
-   "u": "http://www.stlouisstar.com/news/279526890/lunr-aerospace-announces-completion-of-liquefied-natural-gas-run-tank-for-anchor-1-progressing-toward-engine-0-test-preparation",
+   "t": "Hitze in Bolivien , Flut in Paraguay : El Niño trifft Südamerika mit voller Wucht",
+   "u": "https://de.euronews.com/2026/12/27/hitze-bolivien-flut-paraguay-el-nino-sudamerika",
    "d": "2026-12-27",
-   "q": "stlouisstar.com",
-   "type": "energie",
-   "c": null
+   "q": "de.euronews.com",
+   "type": "rohstoffe",
+   "c": "sa"
   },
   {
    "t": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
@@ -506,14 +618,6 @@
    "q": "wwmt.com",
    "type": "rohstoffe",
    "c": null
-  },
-  {
-   "t": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus - WSVN 7News | Miami News , Weather , Sports",
-   "u": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/",
-   "d": "2026-12-24",
-   "q": "wsvn.com",
-   "type": "politik",
-   "c": "na"
   },
   {
    "t": "U . S . And China Extend Trade Truce Through July 2027 | NewsRadio 1370 AM & 92 . 9 FM WSPD",
