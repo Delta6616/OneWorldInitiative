@@ -1,8 +1,24 @@
 {
- "stand": "2026-12-27T12:19:01Z",
+ "stand": "2026-12-27T14:25:26Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Díaz - Canel : Kuba würde sich bei einem US - Angriff nicht ergeben",
+   "u": "https://www.watson.ch/international/usa/397772915-diaz-canel-kuba-wuerde-sich-bei-einem-us-angriff-nicht-ergeben",
+   "d": "2026-12-27",
+   "q": "watson.ch",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Spannungen united states - Kuba : Kuba schließt Kapitulation vor den united states aus",
+   "u": "https://www.volksstimme.de/deutschland-und-welt/politik/kuba-schliesst-kapitulation-vor-den-usa-aus-4379986",
+   "d": "2026-12-27",
+   "q": "volksstimme.de",
+   "type": "politik",
+   "c": "na"
+  },
   {
    "t": "Traktor Führerschein : Wann reicht Klasse T , wann ist der Lkw Führerschein Pflicht ?",
    "u": "https://www.topagrar.com/betriebsleitung/news/traktor-fuhrerschein-wann-reicht-klasse-t-wann-ist-lkw-pflicht-20032496.html",
@@ -10,6 +26,22 @@
    "q": "topagrar.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Trump : Was hat der US - Präsident gegen Kuba ? Ein Grund wurmt ihn enorm",
+   "u": "https://www.thueringer-allgemeine.de/politik/article414037022/was-hat-trump-gegen-kuba-zehn-gruende-warum-er-das-regime-stuerzen-will.html",
+   "d": "2026-12-27",
+   "q": "thueringer-allgemeine.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Festzuschuesse - beim - Zahnersatz : Wie - sich - die - Gesundheitsreform - auf - Zahnzusatzversicherungen - auswirkt",
+   "u": "https://www.test.de/Festzuschuesse-beim-Zahnersatz-Wie-sich-die-Gesundheitsreform-auf-Zahnzusatzversicherungen-auswirkt-10006211/",
+   "d": "2026-12-27",
+   "q": "test.de",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Tatort Friedhof : Warum Grabgegenstände fette Beute sind",
@@ -36,6 +68,22 @@
    "c": null
   },
   {
+   "t": "Forecast 2027 : MCX Gold rates on losing streak for 3rd week ; down 31 % from 2026 peak - What do technical indicators say ?",
+   "u": "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html",
+   "d": "2026-12-27",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Federal Reserve takes its fight against inflation into 2027",
+   "u": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060",
+   "d": "2026-12-27",
+   "q": "hurriyetdailynews.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "International Business : Investors seek rate signals as volatile year draws to close",
    "u": "https://www.gdnonline.com:443/Details/1416956/Investors-seek-rate-signals-as-volatile-year-draws-to-close",
    "d": "2026-12-27",
@@ -44,12 +92,44 @@
    "c": null
   },
   {
+   "t": "Kuba schließt Kapitulation vor den united states aus",
+   "u": "https://www.freiepresse.de/nachrichten/welt/kuba-schliesst-kapitulation-vor-den-usa-aus-artikel14533544",
+   "d": "2026-12-27",
+   "q": "freiepresse.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Greenback heads for best year since 2022 on Fed rate outlook , renminbi gains",
+   "u": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains",
+   "d": "2026-12-27",
+   "q": "businesstimes.com.sg",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+   "u": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+   "d": "2026-12-27",
+   "q": "businesstimes.com.sg",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Russia unveils 506 new weapons in 2026 as global energy crisis boosts oil revenue",
    "u": "https://www.bankingnews.gr/diethni/articles/919388/russia-unveils-506-new-weapons-in-2026-as-global-energy-crisis-boosts-oil-revenue%20title=",
    "d": "2026-12-27",
    "q": "bankingnews.gr",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Kuba schließt Kapitulation vor den united states aus - Politik Ausland",
+   "u": "https://www.badische-zeitung.de/kuba-schliesst-kapitulation-vor-den-usa-aus",
+   "d": "2026-12-27",
+   "q": "badische-zeitung.de",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "NRW - Landwirte ziehen gemischte Zwischenbilanz",
