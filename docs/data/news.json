@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T19:38:34Z",
+ "stand": "2026-12-27T23:42:04Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -122,6 +122,14 @@
    "q": "rundschau-online.de:443",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Over 112 vessels damaged east of Strait of Hormuz after violating Iran regulations : Navy",
+   "u": "https://www.presstv.co.uk/Detail/2026/12/27/784200/mo-than-112-vessels-damaged-east-of-strait-of-hormuz-for-violating-irans-regulations-navy",
+   "d": "2026-12-27",
+   "q": "presstv.co.uk",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Seltene Vögel am Futterhaus : Mit diesen Zutaten locken Sie sie an",
@@ -260,12 +268,36 @@
    "c": "na"
   },
   {
+   "t": "Mideast seeks way out of turmoil",
+   "u": "https://pmnewsnigeria.com/2026/12/27/mideast-seeks-way-out-of-turmoil/",
+   "d": "2026-12-27",
+   "q": "pmnewsnigeria.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Plan aims to bring natural gas to 21 Saskatchewan First Nations without service",
    "u": "https://panow.com/2026/12/27/plan-aims-to-bring-natural-gas-to-21-saskatchewan-first-nations-without-service/",
    "d": "2026-12-27",
    "q": "panow.com",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "Saudi - Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+   "u": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+   "d": "2026-12-27",
+   "q": "gcaptain.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+   "u": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+   "d": "2026-12-27",
+   "q": "gcaptain.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Hitze in Bolivien , Flut in Paraguay : El Niño trifft Südamerika mit voller Wucht",
@@ -282,6 +314,22 @@
    "q": "londonmercury.com",
    "type": "finanz",
    "c": "as"
+  },
+  {
+   "t": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
+   "u": "http://www.londonmercury.com/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
+   "d": "2026-12-27",
+   "q": "londonmercury.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
+   "u": "http://www.idahopress.com/news/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_c6244920-e697-58f8-9158-9480af98931e.html",
+   "d": "2026-12-27",
+   "q": "idahopress.com",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "Putins Wirtschaft unter Druck : Russlands Stahlgigant in Not",
@@ -481,14 +529,6 @@
    "d": "2026-12-25",
    "q": "beijingbulletin.com",
    "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
-   "u": "http://www.afghanistannews.net/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
-   "d": "2026-12-25",
-   "q": "afghanistannews.net",
-   "type": "logistik",
    "c": "na"
   },
   {
