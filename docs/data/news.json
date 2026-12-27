@@ -1,8 +1,56 @@
 {
- "stand": "2026-12-27T00:35:09Z",
+ "stand": "2026-12-27T07:03:22Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Traktor Führerschein : Wann reicht Klasse T , wann ist der Lkw Führerschein Pflicht ?",
+   "u": "https://www.topagrar.com/betriebsleitung/news/traktor-fuhrerschein-wann-reicht-klasse-t-wann-ist-lkw-pflicht-20032496.html",
+   "d": "2026-12-27",
+   "q": "topagrar.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Tatort Friedhof : Warum Grabgegenstände fette Beute sind",
+   "u": "https://www.stimme.de/baden-wuerttemberg/nachrichten/tatort-friedhof-warum-grabgegenstaende-fette-beute-sind-art-5250561",
+   "d": "2026-12-27",
+   "q": "stimme.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Rhein im Wandel – Was kommt auf Menschen und Umwelt zu ?",
+   "u": "https://www.rundschau-online.de:443/wirtschaft/rhein-im-wandel-was-kommt-auf-menschen-und-umwelt-zu-1448749",
+   "d": "2026-12-27",
+   "q": "rundschau-online.de:443",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "International Business : Investors seek rate signals as volatile year draws to close",
+   "u": "https://www.gdnonline.com:443/Details/1416956/Investors-seek-rate-signals-as-volatile-year-draws-to-close",
+   "d": "2026-12-27",
+   "q": "gdnonline.com:443",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "NRW - Landwirte ziehen gemischte Zwischenbilanz",
+   "u": "https://www.azonline.de/nrw/nrw-landwirte-ziehen-gemischte-zwischenbilanz-3772665",
+   "d": "2026-12-27",
+   "q": "azonline.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+   "u": "http://www.londonmercury.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "d": "2026-12-27",
+   "q": "londonmercury.com",
+   "type": "finanz",
+   "c": "as"
+  },
   {
    "t": "Putins Wirtschaft unter Druck : Russlands Stahlgigant in Not",
    "u": "https://www.wa.de/wirtschaft/putin-russland-wirtschaft-industriekrise-stahlkonzern-tmk-schulden-zr-94654786.html",
@@ -170,14 +218,6 @@
    "q": "townhall.com",
    "type": "energie",
    "c": null
-  },
-  {
-   "t": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
-   "u": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
-   "d": "2026-12-25",
-   "q": "zimbabwestar.com",
-   "type": "finanz",
-   "c": "as"
   },
   {
    "t": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
