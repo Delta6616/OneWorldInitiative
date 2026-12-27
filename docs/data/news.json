@@ -1,8 +1,24 @@
 {
- "stand": "2026-12-26T20:47:24Z",
+ "stand": "2026-12-27T00:35:09Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Putins Wirtschaft unter Druck : Russlands Stahlgigant in Not",
+   "u": "https://www.wa.de/wirtschaft/putin-russland-wirtschaft-industriekrise-stahlkonzern-tmk-schulden-zr-94654786.html",
+   "d": "2026-12-26",
+   "q": "wa.de",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
+   "t": "Russlands Elite wagt bei Putin - Treffen den Aufstand",
+   "u": "https://www.wa.de/wirtschaft/kreml-treffen-oligarchen-rechnen-mit-zwei-weiteren-kriegsjahren-zr-94654778.html",
+   "d": "2026-12-26",
+   "q": "wa.de",
+   "type": "finanz",
+   "c": "eu"
+  },
   {
    "t": "Tages - und Festgeld in Deutschland : Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
    "u": "https://www.schwarzwaelder-bote.de/wirtschaft/tages-und-festgeld-in-deutschland-steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer-79895453.html",
@@ -18,6 +34,30 @@
    "q": "ksta.de:443",
    "type": "logistik",
    "c": null
+  },
+  {
+   "t": "Was geschah am 27 . Dezember ?",
+   "u": "https://www.infranken.de/deutschland/kalenderblatt/was-geschah-am-27-dezember-art-6421126",
+   "d": "2026-12-26",
+   "q": "infranken.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Funky Taurus Media - Music Photo Agency & Products",
+   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=3&XTCsid=digdmu0nts5q027j95vqi14rc4",
+   "d": "2026-12-26",
+   "q": "funkytaurusmedia.com",
+   "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
+   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=digdmu0nts5q027j95vqi14rc4",
+   "d": "2026-12-26",
+   "q": "funkytaurusmedia.com",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "Copper One Resources stellt Jahresrückblick für 2026 bereit und beschreibt die Explorationsstrategie 2027 für sein Portfolio an Kupferprojekten in Nordamerika",
@@ -114,14 +154,6 @@
    "q": "ghanamma.com",
    "type": "logistik",
    "c": null
-  },
-  {
-   "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
-   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=vc0eol34iiihjf9542cpf68ed1",
-   "d": "2026-12-25",
-   "q": "funkytaurusmedia.com",
-   "type": "logistik",
-   "c": "na"
   },
   {
    "t": "Schröders Friedensappell ohne ein Wort über Russland",
@@ -274,14 +306,6 @@
    "q": "inquisitr.com",
    "type": "politik",
    "c": null
-  },
-  {
-   "t": "Funky Taurus Media - Music Photo Agency & Products",
-   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=3&XTCsid=8na0lm131ahovtt8dsv5higg87",
-   "d": "2026-12-24",
-   "q": "funkytaurusmedia.com",
-   "type": "logistik",
-   "c": "na"
   },
   {
    "t": "Devisen : Euro steigt über 1 , 07 US - Dollar",
@@ -816,278 +840,6 @@
    "u": "http://www.iranherald.com/news/279517807/iran-vows-to-break-us-naval-blockade-in-strait-of-hormuz",
    "d": "2026-12-22",
    "q": "iranherald.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "House passes AI export control bill in aftermath of Nvidia hearings",
-   "u": "https://www.wmur.com/article/house-passes-ai-export-control-bill-nvidia/74764046",
-   "d": "2026-12-21",
-   "q": "wmur.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Jeder Vierte feiert Weihnachten mit Kunstbaum",
-   "u": "https://www.vol.at/jeder-vierte-feiert-weihnachten-mit-kunstbaum/11687987",
-   "d": "2026-12-21",
-   "q": "vol.at",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Wellen reißen Schutzmauer weg – kurz darauf stehen 255 E - Autos in Flammen",
-   "u": "https://www.vienna.at/wellen-reissen-schutzmauer-weg-kurz-darauf-stehen-255-e-autos-in-flammen/11690837",
-   "d": "2026-12-21",
-   "q": "vienna.at",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "EZB - Aufseherin empfiehlt Bargeld für Notfälle bei Cyberangriffen",
-   "u": "https://www.vienna.at/cyberangriffe-auf-banken-ezb-aufseherin-raet-zu-bargeld-fuer-notfall/11689040",
-   "d": "2026-12-21",
-   "q": "vienna.at",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Turkmenistan , China review prospects for further bilateral cooperation",
-   "u": "https://www.trend.az/casia/turkmenistan/4260152.html",
-   "d": "2026-12-21",
-   "q": "trend.az",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Sebastian Ströbel - Menschen der Anden - Dünne Luft ( Land und Leute ): Dienstag , 22 . 12 ., 22 : 35 , ZDF",
-   "u": "https://www.tele.at/tv-programm/sendungen/174337/sebastian-strobel-menschen-der-anden-dunne-luft",
-   "d": "2026-12-21",
-   "q": "tele.at",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Two vessels struck , set ablaze in Hormuz",
-   "u": "https://www.surinametimes.com/artikel/two-vessels-struck-set-ablaze-in-hormuz",
-   "d": "2026-12-21",
-   "q": "surinametimes.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Hausgemachtes Joghurt mit Fenchelpollen , Honig , Olivenöl und Fleur de sel von Ralph Schelling",
-   "u": "https://www.spiegel.de/effilee/rezept/hausgemachtes-joghurt-mit-fenchelpollen-honig-olivenoel-und-fleur-de-sel-von-ralph-schelling-a-7144e95b-418b-4573-a724-93d3006b922b",
-   "d": "2026-12-21",
-   "q": "spiegel.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "US - Kongress beschließt Gesetze zu Chiplieferungen nach China",
-   "u": "https://www.shz.de/deutschland-welt/wirtschaft/artikel/us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china-51932256",
-   "d": "2026-12-21",
-   "q": "shz.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "India Holds Just 1 % Of Canada $550 Billion Market",
-   "u": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
-   "d": "2026-12-21",
-   "q": "rediff.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "US Congress approves chips export - control bill",
-   "u": "https://www.perthnow.com.au/news/business/us-congress-approves-chips-export-control-bill-c-23329508",
-   "d": "2026-12-21",
-   "q": "perthnow.com.au",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Hyundai Samho orders compressors for LNG trio | Hellenic Shipping News Worldwide",
-   "u": "https://www.hellenicshippingnews.com/hyundai-samho-orders-compressors-for-lng-trio/",
-   "d": "2026-12-21",
-   "q": "hellenicshippingnews.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "The Pentagon Ban on Chinese Rare - Earth Magnets Starts Jan . 1 . Here the Stock With the Most to Gain -- and It Down About 80 %.",
-   "u": "https://www.fool.com/investing/2026/12/21/the-pentagon-s-ban-on-chinese-rare-earth-magnets-starts-jan-1-here-s-the-stock-with-the-most-to-gain-and-it-s-down-about-80/?source=iedfolrf0000001",
-   "d": "2026-12-21",
-   "q": "fool.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Senate Unanimously Passes Bill To Curb AI Chip Exports Amid China Concerns",
-   "u": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
-   "d": "2026-12-21",
-   "q": "engadget.com",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "Scotts Miracle - Gro underperformed in 2026 . JPMorgan says it a buy",
-   "u": "https://www.cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html",
-   "d": "2026-12-21",
-   "q": "cnbc.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "AI trade in focus as Senate passes bill to tighten chip export controls",
-   "u": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html",
-   "d": "2026-12-21",
-   "q": "cnbc.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Gold rises on softer greenback ahead of key US inflation data",
-   "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
-   "d": "2026-12-21",
-   "q": "businesstimes.com.sg",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Weekly policy watch : Infra output , bank deposits , forex reserves in focus",
-   "u": "https://www.business-standard.com/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html",
-   "d": "2026-12-21",
-   "q": "business-standard.com",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Stock market news : U . S . stocks roll to another gain",
-   "u": "https://www.bnnbloomberg.ca/markets/2026/12/21/us-stocks-roll-to-another-gain-and-wall-streets-longest-winning-streak-since-october/",
-   "d": "2026-12-21",
-   "q": "bnnbloomberg.ca",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Frage an den Fachmann : Wie wird ein Schadenfall richtig eingeschätzt ?",
-   "u": "https://www.bauernzeitung.ch/artikel/beratung/wie-wird-ein-schadenfall-richtig-eingeschaetzt",
-   "d": "2026-12-21",
-   "q": "bauernzeitung.ch",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
-   "u": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
-   "d": "2026-12-21",
-   "q": "aljazeera.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "House passes bill to tighten AI chip export controls in aftermath of Nvidia hearings",
-   "u": "https://www.adn.com/nation-world/2026/12/21/house-passes-bill-to-tighten-ai-chip-export-controls-in-aftermath-of-nvidia-hearings/",
-   "d": "2026-12-21",
-   "q": "adn.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "US futures climb following last week blistering pace",
-   "u": "https://www.2news.com/news/national/us-futures-climb-following-last-weeks-blistering-pace/article_21b12ce6-ed68-5378-b53b-6b530e558e21.html",
-   "d": "2026-12-21",
-   "q": "2news.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "City of Georgetown lifting the moderate drought alert",
-   "u": "https://wpde.com/news/local/city-of-georgetown-lifting-the-moderate-drought-alert",
-   "d": "2026-12-21",
-   "q": "wpde.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "CTPAT Participants Must Assess Supply Chain Security Risks",
-   "u": "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
-   "d": "2026-12-21",
-   "q": "natlawreview.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-   "u": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
-   "d": "2026-12-21",
-   "q": "maritime-executive.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Congress just made it harder to sell Nvidia chips to China . Here what in the bill",
-   "u": "https://knpr.org/npr/2026-12-21/congress-just-made-it-harder-to-sell-nvidia-chips-to-china-heres-whats-in-the-bill",
-   "d": "2026-12-21",
-   "q": "knpr.org",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "IMO Chief Demands Action After 15 Ships Attacked in a Single Week",
-   "u": "https://gcaptain.com/imo-chief-demands-action-after-15-ships-attacked-in-a-single-week/",
-   "d": "2026-12-21",
-   "q": "gcaptain.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "DSA Demands US Pay  Reparation to Cuba , Prosecute Rubio , Bessent , Hegseth for  Crimes Against Humanity",
-   "u": "https://freebeacon.com/trump-administration/dsa-demands-us-pay-reparations-to-cuba-prosecute-rubio-bessent-hegseth-for-crimes-against-humanity/",
-   "d": "2026-12-21",
-   "q": "freebeacon.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Current price of oil as of Dec . 21 , 2026",
-   "u": "https://fortune.com/article/price-of-oil-12-21-2026/",
-   "d": "2026-12-21",
-   "q": "fortune.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Piedmont Lithium erweitert sein Führungsteam",
-   "u": "https://boerse-social.com/2023/06/22/piedmont_lithium_erweitert_sein_fahrungsteam",
-   "d": "2026-12-21",
-   "q": "boerse-social.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "YEAR - ENDER - 2026 brings renewed war and deeper humanitarian pain to Yemen",
-   "u": "https://aa.com.tr/en/middle-east/year-ender-2026-brings-renewed-war-and-deeper-humanitarian-pain-to-yemen/4165886",
-   "d": "2026-12-21",
-   "q": "aa.com.tr",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Two oil tankers catch fire after hitting sea mines in Strait of Hormuz : Report",
-   "u": "http://www.caribbeanherald.com/news/279515784/two-oil-tankers-catch-fire-after-hitting-sea-mines-in-strait-of-hormuz-report",
-   "d": "2026-12-21",
-   "q": "caribbeanherald.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
-   "u": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
-   "d": "2026-12-21",
-   "q": "arabherald.com",
    "type": "logistik",
    "c": "as"
   }
