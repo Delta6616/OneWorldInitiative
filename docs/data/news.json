@@ -1,8 +1,32 @@
 {
- "stand": "2026-12-27T23:42:04Z",
+ "stand": "2026-12-28T05:58:28Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Trump calls Fed the  biggest  US enemy over China or Russia",
+   "u": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676",
+   "d": "2026-12-28",
+   "q": "channelnewsasia.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Arab News | Trump calls Fed the  biggest  US enemy over China or Russia",
+   "u": "https://www.arabnews.com/world/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia-3017998",
+   "d": "2026-12-28",
+   "q": "arabnews.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Investors eye Fed minutes to close out volatile US stocks year",
+   "u": "https://www.aol.com/articles/investors-eye-fed-minutes-close-012835000.html",
+   "d": "2026-12-28",
+   "q": "aol.com",
+   "type": "finanz",
+   "c": "na"
+  },
   {
    "t": "Shocks And Chaos : Beijing Vows To Hit Back At Trump Chip Bill . Here Are 4 Ways It Could , And How It Could Get Really Ugly",
    "u": "https://www.zerohedge.com/markets/shocks-and-chaos-beijing-vows-hit-back-trumps-chip-bill-here-are-4-ways-it-could-and-how-it",
@@ -284,6 +308,14 @@
    "c": null
   },
   {
+   "t": "France Debt , Europe Headache – HotAir",
+   "u": "https://hotair.com/headlines/2026/12/27/frances-debt-europes-headache-n3822243",
+   "d": "2026-12-27",
+   "q": "hotair.com",
+   "type": "finanz",
+   "c": "eu"
+  },
+  {
    "t": "Saudi - Led Coalition Targets Four More Ships Accused of Supplying Houthis",
    "u": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
    "d": "2026-12-27",
@@ -298,6 +330,14 @@
    "q": "gcaptain.com",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "U . S . Stock Market : S & P 500 , Nasdaq , Dow Jones set to be driven by key factors on last Monday of 2026 , check Wall Street outlook for January , 2027",
+   "u": "https://economictimes.indiatimes.com/world/business/u-s-stock-market-sp-500-nasdaq-dow-jones-set-to-be-driven-by-key-factors-on-last-monday-of-2026-check-wall-street-outlook-for-january-2027/articleshow/137086486.cms",
+   "d": "2026-12-27",
+   "q": "economictimes.indiatimes.com",
+   "type": "finanz",
+   "c": "na"
   },
   {
    "t": "Hitze in Bolivien , Flut in Paraguay : El Niño trifft Südamerika mit voller Wucht",
@@ -850,310 +890,6 @@
    "q": "iraqsun.com",
    "type": "politik",
    "c": "na"
-  },
-  {
-   "t": "Studie : Parken in Städten häufig noch für einen Euro möglich - Wirtschaft",
-   "u": "https://www.zvw.de/mehr-nachrichten/wirtschaft/studie-parken-in-st%C3%A4dten-h%C3%A4ufig-noch-f%C3%BCr-einen-euro-m%C3%B6glich_arid-1153855",
-   "d": "2026-12-22",
-   "q": "zvw.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Dieselspur nach Unfall : A4 Richtung Frankfurt gesperrt",
-   "u": "https://www.welt.de/regionales/thueringen/article6b2a06cc369371d2290f136d/dieselspur-nach-unfall-a4-richtung-frankfurt-gesperrt.html",
-   "d": "2026-12-22",
-   "q": "welt.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "USA greifen iranische Ziele im Irak an | Tiroler Tageszeitung – Aktuelle Nachrichten auf tt . com",
-   "u": "https://www.tt.com/artikel/30949636/usa-greifen-iranische-ziele-im-irak-an",
-   "d": "2026-12-22",
-   "q": "tt.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Multimillion - dollar water grants come to Edwards Aquifer Authority , SAWS",
-   "u": "https://www.tpr.org/economy-and-labor/2026-12-21/multimillion-dollar-water-grants-come-to-edwards-aquifer-authority-saws",
-   "d": "2026-12-22",
-   "q": "tpr.org",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Resouro Announces the Proposed Appointment of Clovis Torres as Independent Non - Executive Director",
-   "u": "https://www.thesudburystar.com/press-releases/globe-newswire/resouro-announces-the-proposed-appointment-of-clovis-torres-as-independent-non-executive-director/",
-   "d": "2026-12-22",
-   "q": "thesudburystar.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Two merchant vessels carrying Indian crew struck by projectiles in West Asia , no injuries reported",
-   "u": "https://www.thehindu.com/news/national/two-merchant-vessels-carrying-indian-crew-struck-by-projectiles-in-west-asia-no-injuries-reported/article71845429.ece",
-   "d": "2026-12-22",
-   "q": "thehindu.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "King River takes aim at buried NT copper - gold targets",
-   "u": "https://www.smh.com.au/business/companies/king-river-takes-aim-at-buried-nt-copper-gold-targets-20261222-p61o79.html",
-   "d": "2026-12-22",
-   "q": "smh.com.au",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Studie : Parken in Städten häufig noch für einen Euro möglich",
-   "u": "https://www.schwaebische.de/wirtschaft/studie-parken-in-staedten-haeufig-noch-fuer-einen-euro-moeglich-5104080",
-   "d": "2026-12-22",
-   "q": "schwaebische.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-   "u": "https://www.santafenewmexican.com/ap/business/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/article_490f48a2-b969-5134-ada8-b175f025f062.html",
-   "d": "2026-12-22",
-   "q": "santafenewmexican.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Lego Star Wars Weihnachts - Set : Warum dieser berühmte Weltraum - Bösewicht jetzt ganz anders aussieht",
-   "u": "https://www.rundschau-online.de:443/shoppingwelt/lego-star-wars-weihnachts-set-warum-dieser-beruehmte-weltraum-boesewicht-jetzt-ganz-anders-aussieht-23-1409271",
-   "d": "2026-12-22",
-   "q": "rundschau-online.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Mozambique Court Orders Galp to Pay US$176m",
-   "u": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
-   "d": "2026-12-22",
-   "q": "riotimesonline.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Schnäppchen : TCL 75Q7D Pro mit Google TV und Subwoofer",
-   "u": "https://www.prad.de/schnaeppchen-tcl-75q7d-pro-mit-120-hz-freesync-premium-pro-und-eingebautem-subwoofer/",
-   "d": "2026-12-22",
-   "q": "prad.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Ukraine - Krieg im Liveticker : +++ 18 : 45 Usbekistan stoppt Benzinexporte - Lieferungen aus Russland stocken wegen ukrainischer Angriffe +++",
-   "u": "https://www.n-tv.de/politik/18-45-Usbekistan-stoppt-Benzinexporte-Lieferungen-aus-Russland-stocken-wegen-ukrainischer-Angriffe-id30859357.html",
-   "d": "2026-12-22",
-   "q": "n-tv.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "China rare - earth magnet exports to US highest since early 2025",
-   "u": "https://www.moneycontrol.com/news/business/china-s-rare-earth-magnet-exports-to-us-highest-since-early-2025-14108870.html",
-   "d": "2026-12-22",
-   "q": "moneycontrol.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Rubio Says US Is Not Closer to Ending Iran War as Strait of Hormuz Tanker Attacks Continue",
-   "u": "https://www.military.com/rubio-says-us-is-not-closer-to-ending-iran-war-as-strait-of-hormuz-tanker-attacks-continue",
-   "d": "2026-12-22",
-   "q": "military.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Preise für Gold und Silber - worauf es 2027 ankommen dürfte",
-   "u": "https://www.infranken.de/deutschland/preise-fuer-gold-und-silber-worauf-es-2027-ankommen-duerfte-art-6420262",
-   "d": "2026-12-22",
-   "q": "infranken.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "3 Tankers Carrying Indian Seafarers Hit By Projectiles In Gulf Waters , India Closely Monitors Situation Amid Maritime Security Concerns",
-   "u": "https://www.freepressjournal.in/world/3-tankers-carrying-indian-seafarers-hit-by-projectiles-in-gulf-waters-india-closely-monitors-situation-amid-maritime-security-concerns",
-   "d": "2026-12-22",
-   "q": "freepressjournal.in",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "MÄRKTE united states / Schwache Technologietitel drücken Börsen",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70452366-maerkte-usa-schwache-technologietitel-druecken-boersen-015.htm",
-   "d": "2026-12-22",
-   "q": "finanznachrichten.de",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Wallet - Hacks , Quanten - Alarm , Kursrutsch : Was Anleger jetzt über Bitcoin - ETPs wissen sollten",
-   "u": "https://www.finanzen.net/nachricht/zertifikate/werbung-wallet-hacks-quanten-alarm-kursrutsch-was-anleger-jetzt-ueber-bitcoin-etps-wissen-sollten-16127194",
-   "d": "2026-12-22",
-   "q": "finanzen.net",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "EIG MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
-   "u": "https://www.elliotlakestandard.ca/press-releases/business-wire/eigs-midocean-energy-completes-acquisition-of-additional-gorgon-lng-interest-from-jera/",
-   "d": "2026-12-22",
-   "q": "elliotlakestandard.ca",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "US : Congress approves restrictions on chip exports",
-   "u": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290",
-   "d": "2026-12-22",
-   "q": "dw.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Rewe Bio oder Bio - Marke ? Preisvergleich zeigt Unterschiede",
-   "u": "https://www.derwesten.de/verbraucher/rewe/rewe-bio-marken-bio-preisunterschied-grundpreis-vergleich-clone-marke-id302218007.html",
-   "d": "2026-12-22",
-   "q": "derwesten.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Putin - Freund Schröder muss Russland - Posten aufgeben",
-   "u": "https://www.derwesten.de/politik/schroeder-putin-russland-globus-eu-sanktionen-sanktion-id302220050.html",
-   "d": "2026-12-22",
-   "q": "derwesten.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Weihnachtsbaum kaufen : Familienausflug zum Hof Tillmann",
-   "u": "https://www.come-on.de/lennetal/balve/weihnachtsbaum-kaufen-familienausflug-zum-hof-tillmann-94648622.html",
-   "d": "2026-12-22",
-   "q": "come-on.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Haus Krüdewagen steht seit 13 Jahren leer – Stadt nennt den Grund",
-   "u": "https://www.come-on.de/lennetal/balve/haus-kruedewagen-steht-seit-13-jahren-leer-stadt-nennt-den-grund-94649556.html",
-   "d": "2026-12-22",
-   "q": "come-on.de",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Vegane Topinambur - Suppe mit knusprigen Toppings",
-   "u": "https://www.come-on.de/leben/einfach-tasty/vegane-topinambur-suppe-mit-wurzelgemuese-und-knusprigen-toppings-zr-94649575.html",
-   "d": "2026-12-22",
-   "q": "come-on.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Sanfte Ammoniaksynthese : Luft und elektrische Spannung aktivieren Eisen",
-   "u": "https://www.chemie.de/news/1190625/sanfte-ammoniaksynthese-luft-und-elektrische-spannung-aktivieren-eisen.html",
-   "d": "2026-12-22",
-   "q": "chemie.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Will South - east Asia currencies find relief in 2027 after bruising year under greenback heat ?",
-   "u": "https://www.businesstimes.com.sg/international/asean/will-south-east-asias-currencies-find-relief-2027-after-bruising-year-under-greenbacks-heat",
-   "d": "2026-12-22",
-   "q": "businesstimes.com.sg",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "Oil steadies with vessel attacks , Trump - Eisenkot meeting in focus",
-   "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/oil-steadies-vessel-attacks-trump-eisenkot-meeting-focus",
-   "d": "2026-12-22",
-   "q": "businesstimes.com.sg",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "From Iran war to Trump - Xi - Putin talks : How geopolitics shaped 2026 globally",
-   "u": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html",
-   "d": "2026-12-22",
-   "q": "business-standard.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "König Charles und Idris Elba sorgen mit Internet - Trend für Lacher",
-   "u": "https://www.bunte.de/royals/britisches-koenigshaus/koenig-charles-und-idris-elba-sorgen-mit-netflix-meme-fuer-lacher_f6a9334f-8727-479a-b76c-76306908cdba.html",
-   "d": "2026-12-22",
-   "q": "bunte.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Documenta - Chef Andreas Hoffmann : Ein Loblied auf das Ungewisse",
-   "u": "https://www.bunte.de/family/kunst-kultur/documenta-chef-andreas-hoffmann-ein-loblied-auf-das-ungewisse_b1563973-eee1-436a-9a8b-e65fa334c3c7.html",
-   "d": "2026-12-22",
-   "q": "bunte.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "A7 bei Hüttlingen TG war nach Gasleck fast fünf Stunden gesperrt",
-   "u": "https://www.20min.ch/story/huettlingen-tg-gasaustritt-bei-lastwagen-autobahn-a7-fast-fuenf-stunden-gesperrt-103690199",
-   "d": "2026-12-22",
-   "q": "20min.ch",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
-   "u": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
-   "d": "2026-12-22",
-   "q": "sputnikglobe.com",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "The Canada - U . S . tariff row is The Canadian Press News Story of the Year",
-   "u": "https://panow.com/2026/12/22/the-canada-u-s-tariff-row-is-the-canadian-press-news-story-of-the-year/",
-   "d": "2026-12-22",
-   "q": "panow.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Mounting government debt keeps global bond yields elevated , raises risk of further repricing : IMF",
-   "u": "https://news.webindia123.com/news/Articles/Business/20261222/4536046.html",
-   "d": "2026-12-22",
-   "q": "news.webindia123.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Bangladesh Banks Restore Online Services After Cyber Scare",
-   "u": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears",
-   "d": "2026-12-22",
-   "q": "cointelegraph.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Iran vows to break US naval blockade in Strait of Hormuz",
-   "u": "http://www.iranherald.com/news/279517807/iran-vows-to-break-us-naval-blockade-in-strait-of-hormuz",
-   "d": "2026-12-22",
-   "q": "iranherald.com",
-   "type": "logistik",
-   "c": "as"
   }
  ]
 }
