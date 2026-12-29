@@ -1,8 +1,32 @@
 {
- "stand": "2026-12-28T16:17:00Z",
+ "stand": "2026-12-29T00:58:09Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Indian logistics sector : Top 10 developments of 2026 - The HinduBusinessLine",
+   "u": "https://www.thehindubusinessline.com/economy/logistics/indian-logistics-sector-top-10-developments-of-2026/article71862369.ece",
+   "d": "2026-12-28",
+   "q": "thehindubusinessline.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Global shipping banks on resilience - The HinduBusinessLine",
+   "u": "https://www.thehindubusinessline.com/economy/logistics/global-shipping-banks-on-resilience/article71862333.ece",
+   "d": "2026-12-28",
+   "q": "thehindubusinessline.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "US chem tanker freight rates to remain strong while Asia - US container rates should fall , but volatility remains",
+   "u": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/",
+   "d": "2026-12-28",
+   "q": "hellenicshippingnews.com",
+   "type": "logistik",
+   "c": null
+  },
   {
    "t": "Trump calls Fed the  biggest  US enemy over China or Russia",
    "u": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676",
@@ -26,6 +50,30 @@
    "q": "aol.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Iran says 3 more tankers struck sea mines , caught fire east of Strait of Hormuz",
+   "u": "https://tribune.com.pk/story/2647794/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz",
+   "d": "2026-12-28",
+   "q": "tribune.com.pk",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Australia , India Rewiring Maritime Surveillance As Shipping Shifts In Indian Ocean : Report",
+   "u": "https://idrw.org/australia-india-rewiring-maritime-surveillance-as-shipping-shifts-in-indian-ocean-report/",
+   "d": "2026-12-28",
+   "q": "idrw.org",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Hormuz proved that a port is only as strong as its network",
+   "u": "https://gulfnews.com/business/analysis/hormuz-proved-that-a-port-is-only-as-strong-as-its-network-1.500798067",
+   "d": "2026-12-28",
+   "q": "gulfnews.com",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Shocks And Chaos : Beijing Vows To Hit Back At Trump Chip Bill . Here Are 4 Ways It Could , And How It Could Get Really Ugly",
@@ -761,134 +809,6 @@
    "d": "2026-12-24",
    "q": "parisguardian.com",
    "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Qatar among GCC fastest - growing economies in 2027 with projected 10 . 9 % surge : Fitch",
-   "u": "https://www.zawya.com/en/economy/qatar-among-gccs-fastest-growing-economies-in-2027-with-projected-10.9-surge-fitch-3088885",
-   "d": "2026-12-23",
-   "q": "zawya.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Seltene Erden als „ Zwickmühle  für deutsche Unternehmen : China droht mit Exportstopp",
-   "u": "https://www.wa.de/wirtschaft/seltene-erden-als-zwickmuehle-fuer-deutsche-unternehmen-china-droht-mit-exportstopp-zr-94652731.html",
-   "d": "2026-12-23",
-   "q": "wa.de",
-   "type": "politik",
-   "c": "as"
-  },
-  {
-   "t": "US - Militär vor Kuba : Trump und Rubio erhöhen Druck auf Havanna",
-   "u": "https://www.wa.de/politik/us-militaer-vor-kuba-trump-und-rubio-erhoehen-druck-auf-havanna-zr-94652528.html",
-   "d": "2026-12-23",
-   "q": "wa.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "World shares are mixed after chip stocks sank on Wall Street , while Brent crude falls 3 %",
-   "u": "https://www.sandiegouniontribune.com/2026/12/23/wall-street-chip-stocks-crude-prices/",
-   "d": "2026-12-23",
-   "q": "sandiegouniontribune.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Russian Oil Revenue Set To Drop By 6 %, Lowest Since",
-   "u": "https://www.marinelink.com/news/russian-oil-revenue-set-drop-lowest-545326",
-   "d": "2026-12-23",
-   "q": "marinelink.com",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Oil Prices Drop 3 % After Trump Confirms No Military",
-   "u": "https://www.marinelink.com/news/oil-prices-drop-trump-confirms-military-545327",
-   "d": "2026-12-23",
-   "q": "marinelink.com",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Geht nicht automatisch – Sozialhilfe wird gekürzt , wenn diese Schritte fehlen",
-   "u": "https://www.heute.at/s/sozialhilfe-wird-gekuerzt-wenn-diese-schritte-fehlen-120301320",
-   "d": "2026-12-23",
-   "q": "heute.at",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "MÄRKTE united states / Wall Street vor Hängepartie - PCE - Daten ohne Reaktion",
-   "u": "https://www.finanzen.ch/nachrichten/aktien/maerkte-usa-wall-street-vor-hangepartie-pce-daten-ohne-reaktion-1036851639",
-   "d": "2026-12-23",
-   "q": "finanzen.ch",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "SAP plant die Übernahme von Pigment für KI - gestützte Planung",
-   "u": "https://www.computerworld.ch/themen/kuenstliche-intelligenz-ki/sap-plant-die-uebernahme-von-pigment-fuer-ki-gestuetzte-planung",
-   "d": "2026-12-23",
-   "q": "computerworld.ch",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "US rare earth miners rally after Reuters report on China export curbs",
-   "u": "https://www.933thedrive.com/2026/12/23/us-rare-earth-miners-rally-after-reuters-report-on-china-export-curbs/",
-   "d": "2026-12-23",
-   "q": "933thedrive.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "PCE Report Shows Core Inflation At 3 - Year High | News Talk 99 . 5 WRNO",
-   "u": "https://wrno.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
-   "d": "2026-12-23",
-   "q": "wrno.iheart.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Trump reportedly sees a trade - war fuse in Congress chip - export bill · Digg",
-   "u": "https://digg.com/world-business/vw8koc3f",
-   "d": "2026-12-23",
-   "q": "digg.com",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "Trump Gamble On Nvidia Becoming Deadly Serious After US Chips Reportedly Found In Iranian Drones",
-   "u": "https://dailycaller.com/2026/12/23/iran-drones-american-chips-nvidia-middle-east-trump-lutnick-china/",
-   "d": "2026-12-23",
-   "q": "dailycaller.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "PCE Report Shows Core Inflation At 3 - Year High",
-   "u": "https://570wkbn.iheart.com/content/2026-12-23-pce-report-shows-core-inflation-at-3-year-high/",
-   "d": "2026-12-23",
-   "q": "570wkbn.iheart.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Qatar condemns Iranian attack on Al Shamal LNG carrier , reaffirms right to protect its security",
-   "u": "http://www.iraqsun.com/news/279521343/qatar-condemns-iranian-attack-on-al-shamal-lng-carrier-reaffirms-right-to-protect-its-security",
-   "d": "2026-12-23",
-   "q": "iraqsun.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Trump warns proposed US chip export curbs to China could trigger large - scale trade war",
-   "u": "http://www.iraqsun.com/news/279521219/trump-warns-proposed-us-chip-export-curbs-to-china-could-trigger-large-scale-trade-war",
-   "d": "2026-12-23",
-   "q": "iraqsun.com",
-   "type": "politik",
    "c": "na"
   }
  ]
