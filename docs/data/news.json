@@ -1,8 +1,72 @@
 {
- "stand": "2026-12-29T00:58:09Z",
+ "stand": "2026-12-29T08:06:43Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Bonds to be rangebound amid thin volumes - The HinduBusinessLine",
+   "u": "https://www.thehindubusinessline.com/markets/bonds-to-be-rangebound-amid-thin-volumes/article71867325.ece",
+   "d": "2026-12-29",
+   "q": "thehindubusinessline.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Wheat Falls 2 . 2 % to a 12 - Month Low | Grains Market Report , Dec 28",
+   "u": "https://www.riotimesonline.com/grains-soy-corn-latam-monday-december-28-2026/",
+   "d": "2026-12-29",
+   "q": "riotimesonline.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Trump : Fed . Reserve is nation  biggest and most dangerous enemy",
+   "u": "https://www.oann.com/newsroom/trump-fed-reserve-is-nations-biggest-and-most-dangerous-enemy/",
+   "d": "2026-12-29",
+   "q": "oann.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Lake Region Ag Roundup 2027 press release from NDSU Extension",
+   "u": "https://www.devilslakejournal.com/news/16366/lake-region-ag-roundup-2027-press-release-from-ndsu-extension/",
+   "d": "2026-12-29",
+   "q": "devilslakejournal.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low",
+   "u": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+   "d": "2026-12-29",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Trump kritisiert erneut tiefe Zinsen in der Schweiz",
+   "u": "https://www.watson.ch/schweiz/international/870809208-trump-kritisiert-erneut-tiefe-zinsen-in-der-schweiz",
+   "d": "2026-12-28",
+   "q": "watson.ch",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "What the Healthiest Bread ? Dietitians Reveal No . 1 Pick With Protein and Fiber",
+   "u": "https://www.today.com/health/diet-fitness/healthiest-bread-dietitians-pick-protein-fiber-rcna616776",
+   "d": "2026-12-28",
+   "q": "today.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "THE WHEAT WE IMPORT , THE INDUSTRY WE MUST BUILD – THISDAYLIVE",
+   "u": "https://www.thisdaylive.com/2026/12/28/the-wheat-we-import-the-industry-we-must-build/",
+   "d": "2026-12-28",
+   "q": "thisdaylive.com",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Indian logistics sector : Top 10 developments of 2026 - The HinduBusinessLine",
    "u": "https://www.thehindubusinessline.com/economy/logistics/indian-logistics-sector-top-10-developments-of-2026/article71862369.ece",
@@ -20,11 +84,107 @@
    "c": null
   },
   {
+   "t": "Trump bezeichnet US - Notenbank als » grten und gefährlichsten Feind « der united states",
+   "u": "https://www.spiegel.de/wirtschaft/trump-bezeichnet-us-notenbank-als-groessten-und-gefaehrlichsten-feind-der-usa-a-48356228-1ed3-4e9a-a891-5c19402fb5f5",
+   "d": "2026-12-28",
+   "q": "spiegel.de",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "PNG LNG – From the Highlands to the World",
+   "u": "https://www.postcourier.com.pg/png-lng-from-the-highlands-to-the-world/",
+   "d": "2026-12-28",
+   "q": "postcourier.com.pg",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Lithium Chemicals Industry Worth USD 190 . 23 Billion by 2034",
+   "u": "https://www.openpr.com/news/4725023/lithium-chemicals-industry-worth-usd-190-23-billion-by-2034",
+   "d": "2026-12-28",
+   "q": "openpr.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "From Field to Flour : How to Grow Wheat – Mother Earth News",
+   "u": "https://www.motherearthnews.com/organic-gardening/how-to-grow-wheat-zm0z14amzbla/",
+   "d": "2026-12-28",
+   "q": "motherearthnews.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "China November net gold imports via Hong Kong fall 17 . 8 % m / m",
+   "u": "https://www.mining.com/web/chinas-november-net-gold-imports-via-hong-kong-fall-17-8-m-m/",
+   "d": "2026-12-28",
+   "q": "mining.com",
+   "type": "finanz",
+   "c": "as"
+  },
+  {
+   "t": "Debt mutual funds vs fixed deposits in 2027 : Will higher bond yields make debt funds more attractive for investors ?",
+   "u": "https://www.livemint.com/money/personal-finance/debt-mutual-funds-vs-fixed-deposits-in-2027-will-higher-bond-yields-make-debt-funds-more-attractive-for-investors-11798465542463.html",
+   "d": "2026-12-28",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Gold , Silver prices forecast 2027 : Dollar strength , Fed rate hike bets cloud recovery prospects | Experts shares rates",
+   "u": "https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html",
+   "d": "2026-12-28",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Gold price prediction 2027 : MCX rate 8 % down in 2026 ! ₹1 lakh or ₹1 . 50 lakh ? Where will it go next year ? Explained",
+   "u": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-mcx-rate-8-down-in-2026-rs-1-lakh-or-rs-1-50-lakh-where-will-it-go-next-year-explained-11798435730941.html",
+   "d": "2026-12-28",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Leitzins erhöht - Trump nennt Notenbank Fed „ gefährlichsten Feind",
+   "u": "https://www.krone.at/4427007",
+   "d": "2026-12-28",
+   "q": "krone.at",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "US chem tanker freight rates to remain strong while Asia - US container rates should fall , but volatility remains",
    "u": "https://www.hellenicshippingnews.com/us-chem-tanker-freight-rates-to-remain-strong-while-asia-us-container-rates-should-fall-but-volatility-remains/",
    "d": "2026-12-28",
    "q": "hellenicshippingnews.com",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Franken : SNB - Nullzins schwächt Währung gegenüber Dollar",
+   "u": "https://www.fuw.ch/franken-snb-nullzins-schwaecht-waehrung-gegenueber-dollar-662382965319",
+   "d": "2026-12-28",
+   "q": "fuw.ch",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "When El Niño Strikes , Preparedness Can Make The Difference",
+   "u": "https://www.freepressjournal.in/analysis/when-el-nio-strikes-preparedness-can-make-the-difference",
+   "d": "2026-12-28",
+   "q": "freepressjournal.in",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Ausblick 2027 : Was Experten von Anleihen erwarten | FONDS professionell Österreich",
+   "u": "https://www.fondsprofessionell.at/n/ausblick-2026-was-experten-von-anleihen-erwarten-7c3f1976",
+   "d": "2026-12-28",
+   "q": "fondsprofessionell.at",
+   "type": "finanz",
    "c": null
   },
   {
@@ -36,20 +196,28 @@
    "c": "na"
   },
   {
-   "t": "Arab News | Trump calls Fed the  biggest  US enemy over China or Russia",
-   "u": "https://www.arabnews.com/world/trump-calls-fed-the-biggest-us-enemy-over-china-or-russia-3017998",
+   "t": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+   "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
    "d": "2026-12-28",
-   "q": "arabnews.com",
-   "type": "finanz",
+   "q": "businesstimes.com.sg",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "MP Materials Climbs 4 % and united states Rare Earth Jumps 8 % After Trump Says Hell Let the China Chip Export Bill Become Law Without His Signature",
+   "u": "https://www.aol.com/articles/mp-materials-climbs-4-usa-141313000.html",
+   "d": "2026-12-28",
+   "q": "aol.com",
+   "type": "rohstoffe",
    "c": "na"
   },
   {
-   "t": "Investors eye Fed minutes to close out volatile US stocks year",
-   "u": "https://www.aol.com/articles/investors-eye-fed-minutes-close-012835000.html",
+   "t": "Smart Soil Moisture Management Boosts Cereal Crops | Wisconsin Ag Connection",
+   "u": "https://wisconsinagconnection.com/news/smart-soil-moisture-management-boosts-cereal-crops",
    "d": "2026-12-28",
-   "q": "aol.com",
-   "type": "finanz",
-   "c": "na"
+   "q": "wisconsinagconnection.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Iran says 3 more tankers struck sea mines , caught fire east of Strait of Hormuz",
@@ -57,6 +225,46 @@
    "d": "2026-12-28",
    "q": "tribune.com.pk",
    "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "How oil gains , energy pains , global strains shaped 2026",
+   "u": "https://thesun.ng/how-oil-gains-energy-pains-global-strains-shaped-2026/",
+   "d": "2026-12-28",
+   "q": "thesun.ng",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Russia Kaliningrad Energy Lifeline Under Threat as Partisans Blow Up Major Gas Pipeline  | Peak Oil News and Message Boards",
+   "u": "https://peakoil.com/publicpolicy/russias-kaliningrad-energy-lifeline-under-threat-as-partisans-blow-up-major-gas-pipeline",
+   "d": "2026-12-28",
+   "q": "peakoil.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Nigeria and Algeria Advance $13 Billion Trans - Saharan Gas Pipeline",
+   "u": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+   "d": "2026-12-28",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "af"
+  },
+  {
+   "t": "Vietnam Breaks Ground on $1 . 14 Billion LNG Import Terminal",
+   "u": "https://oilprice.com/Company-News/Vietnam-Breaks-Ground-on-114-Billion-LNG-Import-Terminal.html",
+   "d": "2026-12-28",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "as"
+  },
+  {
+   "t": "From crisis management to energy security : India oil sector outlook 2027",
+   "u": "https://idrw.org/from-crisis-management-to-energy-security-indias-oil-sector-outlook-2027/",
+   "d": "2026-12-28",
+   "q": "idrw.org",
+   "type": "energie",
    "c": "as"
   },
   {
@@ -148,6 +356,14 @@
    "c": "na"
   },
   {
+   "t": "CPI ( M ) wants T . N . govt . to cancel Vettri Thiruvizha , says holding festival amid drought is inappropriate",
+   "u": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
+   "d": "2026-12-27",
+   "q": "thehindu.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Festzuschuesse - beim - Zahnersatz : Wie - sich - die - Gesundheitsreform - auf - Zahnzusatzversicherungen - auswirkt",
    "u": "https://www.test.de/Festzuschuesse-beim-Zahnersatz-Wie-sich-die-Gesundheitsreform-auf-Zahnzusatzversicherungen-auswirkt-10006211/",
    "d": "2026-12-27",
@@ -188,12 +404,28 @@
    "c": null
   },
   {
+   "t": "3 , 5 Prozent Zinsen aufs Tagesgeld : Das Volkswagen - Bank - Angebot im Überblick und , was zu beachten ist",
+   "u": "https://www.rundschau-online.de:443/shoppingwelt/volkswagen-bank-tagesgeld-3-5-prozent-zinsen-fuer-neukunden-26-1415074",
+   "d": "2026-12-27",
+   "q": "rundschau-online.de:443",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "E - Bike - Akku richtig laden & pflegen : 5 Fehler vermeiden",
    "u": "https://www.rundschau-online.de:443/shoppingwelt/e-bike-akku-richtig-laden-pflegen-lebensdauer-verkuerzen-fehler-vermeiden-40-1369421",
    "d": "2026-12-27",
    "q": "rundschau-online.de:443",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "India Oil and Gas Sector 2027 Outlook Focuses on Energy Security",
+   "u": "https://www.rediff.com/business/report/indias-oil-and-gas-sector-2027-outlook-focuses-on-energy-security/20261227.htm",
+   "d": "2026-12-27",
+   "q": "rediff.com",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Over 112 vessels damaged east of Strait of Hormuz after violating Iran regulations : Navy",
@@ -220,10 +452,10 @@
    "c": null
   },
   {
-   "t": "Forecast 2027 : MCX Gold rates on losing streak for 3rd week ; down 31 % from 2026 peak - What do technical indicators say ?",
-   "u": "https://www.livemint.com/market/commodities/forecast-2027-mcx-gold-rates-on-losing-streak-for-3rd-week-down-31-from-2026-peak-what-do-technical-indicators-say-11798369968882.html",
+   "t": "Baufinanzierung : Experte verrät , wann Banken weniger Zinsen verlangen",
+   "u": "https://www.morgenpost.de/ratgeber-wissen/finanzen/article414012250/baufinanzierung-experte-verraet-wann-banken-weniger-zinsen-verlangen.html",
    "d": "2026-12-27",
-   "q": "livemint.com",
+   "q": "morgenpost.de",
    "type": "finanz",
    "c": null
   },
@@ -300,6 +532,14 @@
    "c": "na"
   },
   {
+   "t": "Gold : Steuert aufs schwächste Jahr seit 2013 zu",
+   "u": "https://www.boerse-express.com/news/articles/gold-steuert-aufs-schwaechste-jahr-seit-2013-zu-974706",
+   "d": "2026-12-27",
+   "q": "boerse-express.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "2027 milestones coming down the pipe for Canada energy patch",
    "u": "https://www.bnnbloomberg.ca/investing/commodities/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
    "d": "2026-12-27",
@@ -345,14 +585,6 @@
    "d": "2026-12-27",
    "q": "pmnewsnigeria.com",
    "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Plan aims to bring natural gas to 21 Saskatchewan First Nations without service",
-   "u": "https://panow.com/2026/12/27/plan-aims-to-bring-natural-gas-to-21-saskatchewan-first-nations-without-service/",
-   "d": "2026-12-27",
-   "q": "panow.com",
-   "type": "energie",
    "c": null
   },
   {
