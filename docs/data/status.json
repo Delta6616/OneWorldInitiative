@@ -16,7 +16,7 @@
   "fehler": "1=1/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## 1=1/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## date >= TIMESTAMP '2026-12-10 00:00:00'/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## date >= TIMESTAMP '2026-12-10 00:00:00'/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## CSV portwatch.imf.org: Abruf fehlgeschlagen: HTTP Error 403: Forbidden ## CSV www.arcgis.com: Abruf fehlgeschlagen: HTTP Error 403: Forbidden ## Keine Handdatei data/manual/portwatch.csv vorhanden"
  },
  "gdelt": {
-  "ok": true,
+  "ok": false,
   "zeit": "2026-12-29T16:25:43Z",
   "neu_oder_geaendert": 9,
   "zeilen_gesamt": 2624,
@@ -30,7 +30,9 @@
    "finanz/german: HTTP 429",
    "politik/german: HTTP 429",
    "rohstoffe/german: HTTP 429"
-  ]
+  ],
+  "letzter_versuch": "2026-12-29T22:39:15Z",
+  "fehler": "GDELT lieferte keine Artikel. logistik/english: HTTP 429 | energie/english: HTTP 429 | finanz/english: HTTP 429 | politik/english: HTTP 429 | rohstoffe/english: HTTP 429 | logistik/german: HTTP 429 | energie/german: HTTP 429 | finanz/german: HTTP 429 | politik/german: HTTP 429 | rohstoffe/german: HTTP 429"
  },
  "rohstoffe": {
   "ok": false,
