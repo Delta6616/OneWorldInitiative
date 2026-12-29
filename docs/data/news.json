@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-29T14:06:02Z",
+ "stand": "2026-12-29T16:28:05Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Fico trifft Putin im Kreml : Warnung vor Energiekrise",
+   "u": "https://www.tz.de/politik/fico-trifft-putin-im-kreml-warnung-vor-energiekrise-zr-94657714.html",
+   "d": "2026-12-29",
+   "q": "tz.de",
+   "type": "energie",
+   "c": null
+  },
   {
    "t": "Bonds to be rangebound amid thin volumes - The HinduBusinessLine",
    "u": "https://www.thehindubusinessline.com/markets/bonds-to-be-rangebound-amid-thin-volumes/article71867325.ece",
@@ -26,6 +34,14 @@
    "q": "oann.com",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Milliarden für Moskau – 84 % mehr – Europa lässt bei Putin die Kasse klingeln",
+   "u": "https://www.heute.at/s/84-mehr-europa-laesst-bei-putin-die-kasse-klingeln-120303278",
+   "d": "2026-12-29",
+   "q": "heute.at",
+   "type": "energie",
+   "c": "eu"
   },
   {
    "t": "Lake Region Ag Roundup 2027 press release from NDSU Extension",
@@ -52,6 +68,14 @@
    "c": "na"
   },
   {
+   "t": "Goldpreis , Silberpreis , Ölpreis aktuell – Rohstoffe am 28 . 12 . 2026",
+   "u": "https://www.wallstreet-online.de/nachricht/21894513-rohstoffpreise-ueberblick-goldpreis-silberpreis-oelpreis-aktuell-rohstoffe-28-12-2026",
+   "d": "2026-12-28",
+   "q": "wallstreet-online.de",
+   "type": "energie",
+   "c": null
+  },
+  {
    "t": "Chip - Schmuggel ? : Nvidia - Chips trotz Exportverbot : Megaspeed muss vor Gericht | wallstreetONLINE",
    "u": "https://www.wallstreet-online.de/nachricht/21892056-chip-schmuggel-nvidia-chips-trotz-exportverbot-megaspeed-gericht",
    "d": "2026-12-28",
@@ -74,6 +98,14 @@
    "q": "wa.de",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Kretschmer will Gas und Öl aus Russland wieder beziehen",
+   "u": "https://www.tz.de/politik/kretschmer-fordert-russisches-gas-kritik-an-eu-sanktionen-zr-94657065.html",
+   "d": "2026-12-28",
+   "q": "tz.de",
+   "type": "energie",
+   "c": null
   },
   {
    "t": "What the Healthiest Bread ? Dietitians Reveal No . 1 Pick With Protein and Fiber",
@@ -776,7 +808,7 @@
    "u": "https://www.tz.de/wirtschaft/inflation-koennte-wieder-ueber-drei-prozent-steigen-was-jetzt-auf-verbraucher-zukommt-zr-94652518.html",
    "d": "2026-12-25",
    "q": "tz.de",
-   "type": "energie",
+   "type": "finanz",
    "c": null
   },
   {
