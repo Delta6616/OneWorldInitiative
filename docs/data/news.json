@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T08:06:43Z",
+ "stand": "2026-12-29T14:06:02Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -49,6 +49,30 @@
    "d": "2026-12-28",
    "q": "watson.ch",
    "type": "finanz",
+   "c": "na"
+  },
+  {
+   "t": "Chip - Schmuggel ? : Nvidia - Chips trotz Exportverbot : Megaspeed muss vor Gericht | wallstreetONLINE",
+   "u": "https://www.wallstreet-online.de/nachricht/21892056-chip-schmuggel-nvidia-chips-trotz-exportverbot-megaspeed-gericht",
+   "d": "2026-12-28",
+   "q": "wallstreet-online.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "USA greifen Kuba an : Chronik und Fakten zum Konflikt",
+   "u": "https://www.wa.de/politik/usa-greifen-kuba-an-chronik-und-fakten-zum-konflikt-2026-zr-94656308.html",
+   "d": "2026-12-28",
+   "q": "wa.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "USA gegen Kuba : 70 Jahre Konflikt in Bildern",
+   "u": "https://www.wa.de/politik/usa-gegen-kuba-70-jahre-konflikt-in-bildern-zr-94656217.html",
+   "d": "2026-12-28",
+   "q": "wa.de",
+   "type": "politik",
    "c": "na"
   },
   {
@@ -186,6 +210,22 @@
    "q": "fondsprofessionell.at",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Nach Angriff auf Kuba : Linke Demo gegen „ US - Imperialismus  in Wien – DiePresse . com",
+   "u": "https://www.diepresse.com/41582594/nach-angriff-auf-kuba-linke-demo-gegen-us-imperialismus-in-wien",
+   "d": "2026-12-28",
+   "q": "diepresse.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Clinton warnt vor Trump - Krieg – „ In den nächsten zwei bis vier Wochen",
+   "u": "https://www.derwesten.de/politik/clinton-warnt-trump-kuba-militaer-zwei-bis-vier-wochen-krieg-id302223229.html",
+   "d": "2026-12-28",
+   "q": "derwesten.de",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Trump calls Fed the  biggest  US enemy over China or Russia",
