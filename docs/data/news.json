@@ -1,8 +1,40 @@
 {
- "stand": "2026-12-30T03:26:54Z",
+ "stand": "2026-12-30T11:46:48Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Stärkster Zuwachs seit 2023 : EZB meldet kräftiges Plus bei Unternehmensdarlehen",
+   "u": "https://www.n-tv.de/ticker/EZB-meldet-kraeftiges-Plus-bei-Unternehmensdarlehen-id31689222.html",
+   "d": "2026-12-30",
+   "q": "n-tv.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Flotilla of new ships to tip freight rates in shipper favour , analysts say",
+   "u": "https://www.businesstimes.com.sg/international/flotilla-new-ships-tip-freight-rates-shippers-favour-analysts-say",
+   "d": "2026-12-30",
+   "q": "businesstimes.com.sg",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Disruption serves no one : Iran President Masoud Pezeshkian calls for regional stability around Hormuz",
+   "u": "https://news.webindia123.com/news/Articles/World/20261230/4538478.html",
+   "d": "2026-12-30",
+   "q": "news.webindia123.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Semiconductors , soybeans and Taiwan : inside Trump U - turn on chip exports",
+   "u": "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
+   "d": "2026-12-29",
+   "q": "watoday.com.au",
+   "type": "politik",
+   "c": null
+  },
   {
    "t": "Fico trifft Putin im Kreml : Warnung vor Energiekrise",
    "u": "https://www.tz.de/politik/fico-trifft-putin-im-kreml-warnung-vor-energiekrise-zr-94657714.html",
@@ -10,6 +42,14 @@
    "q": "tz.de",
    "type": "energie",
    "c": null
+  },
+  {
+   "t": "Trump - Xi trade skirmish - The HinduBusinessLine",
+   "u": "https://www.thehindubusinessline.com/opinion/trade-truce-or-war/article71865765.ece",
+   "d": "2026-12-29",
+   "q": "thehindubusinessline.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Bonds to be rangebound amid thin volumes - The HinduBusinessLine",
@@ -36,12 +76,44 @@
    "c": "na"
   },
   {
+   "t": "Doppelmoral zum Jahreswechsel  : Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas",
+   "u": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html",
+   "d": "2026-12-29",
+   "q": "n-tv.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "Milliarden für Moskau – 84 % mehr – Europa lässt bei Putin die Kasse klingeln",
    "u": "https://www.heute.at/s/84-mehr-europa-laesst-bei-putin-die-kasse-klingeln-120303278",
    "d": "2026-12-29",
    "q": "heute.at",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Aktienmärkte : Warum EZB und FED vor Kursverlusten im neuen Jahr warnen",
+   "u": "https://www.handelsblatt.com/unternehmen/aktienmaerkte-warum-ezb-und-fed-vor-kursverlusten-im-neuen-jahr-warnen/100277646.html",
+   "d": "2026-12-29",
+   "q": "handelsblatt.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "Wegen Versorgungsengpässen in Russland : Putin schließt die Faust um LPG - Exporte des Landes",
+   "u": "https://www.focus.de/finanzen/news/wegen-versorgungsengpaessen-in-russland-putin-schliesst-die-faust-um-lpg-exporte-des-landes_1c14b31b-308d-4d4e-8de2-f5bad54a1593.html",
+   "d": "2026-12-29",
+   "q": "focus.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Goldpreis ignoriert Kriegsrisiken : Was Gold jetzt retten kann",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70482129-goldpreis-ignoriert-kriegsrisiken-was-gold-jetzt-retten-kann-102.htm",
+   "d": "2026-12-29",
+   "q": "finanznachrichten.de",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Lake Region Ag Roundup 2027 press release from NDSU Extension",
@@ -52,11 +124,67 @@
    "c": null
   },
   {
+   "t": "Trump says U . S . has  total control  of Hormuz as Iran sets terms for talks",
+   "u": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "d": "2026-12-29",
+   "q": "cnbc.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Tougher U . S . chip curbs put Washington and Beijing trade truce to test",
+   "u": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "d": "2026-12-29",
+   "q": "cnbc.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "EU verbietet Russlands LNG ab Januar : Berliner Gasimporteur Sefe setzt Yamal - Vertrag aus",
+   "u": "https://www.berliner-zeitung.de:443/article/eu-verbietet-russlands-lng-ab-januar-berliner-gasimporteur-sefe-setzt-yamal-vertrag-aus-10742378",
+   "d": "2026-12-29",
+   "q": "berliner-zeitung.de:443",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Bangkok Post - Oil prices rise as Hormuz tanker attacks revive supply concern",
+   "u": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern",
+   "d": "2026-12-29",
+   "q": "bangkokpost.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
    "t": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low",
    "u": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
    "d": "2026-12-29",
    "q": "oilprice.com",
    "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "U . S . Destroys Another Iranian Mine - Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+   "u": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/",
+   "d": "2026-12-29",
+   "q": "gcaptain.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Oil edges up as Hormuz attacks stoke supply concern",
+   "u": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+   "d": "2026-12-29",
+   "q": "economictimes.indiatimes.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Hypotheken in Europa : nach drei EZB - Zinsschritten Baltikum mit höchsten Zinsen",
+   "u": "https://de.euronews.com/2026/12/29/hypotheken-in-europa-nach-drei-ezb-zinsschritten-baltikum-mit-hochsten-zinsen",
+   "d": "2026-12-29",
+   "q": "de.euronews.com",
+   "type": "finanz",
    "c": "eu"
   },
   {
@@ -161,6 +289,22 @@
    "d": "2026-12-28",
    "q": "openpr.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Trump declines to sign  unnecessary  chip bill , citing tariffs and existing authority",
+   "u": "https://www.oann.com/newsroom/trump-declines-to-sign-unnecessary-chip-bill-citing-tariffs-and-existing-authority/",
+   "d": "2026-12-28",
+   "q": "oann.com",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "Chinese State Media Vows US Will  Feel the Pain  After AI Chip Export Ban",
+   "u": "https://www.newsweek.com/chinese-state-media-vows-us-will-feel-pain-after-ai-chip-export-ban-12882507",
+   "d": "2026-12-28",
+   "q": "newsweek.com",
+   "type": "politik",
    "c": null
   },
   {
@@ -289,6 +433,14 @@
    "d": "2026-12-28",
    "q": "wisconsinagconnection.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "The Real Nvidia Chip Scandal Is Trump China Trade War",
+   "u": "https://washingtonmonthly.com/2026/12/28/nvidia-chip-scandal-trump-china-trade-war/",
+   "d": "2026-12-28",
+   "q": "washingtonmonthly.com",
+   "type": "politik",
    "c": null
   },
   {
