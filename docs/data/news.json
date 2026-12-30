@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T11:46:48Z",
+ "stand": "2026-12-30T13:22:30Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,11 +12,27 @@
    "c": null
   },
   {
+   "t": "Argentina Metals Corp .: Super RIGI : Argentinien zündet den nächsten Bergbau - Turbo",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70488020-argentina-metals-corp-super-rigi-argentinien-zuendet-den-naechsten-bergbau-turbo-248.htm",
+   "d": "2026-12-30",
+   "q": "finanznachrichten.de",
+   "type": "rohstoffe",
+   "c": "sa"
+  },
+  {
    "t": "Flotilla of new ships to tip freight rates in shipper favour , analysts say",
    "u": "https://www.businesstimes.com.sg/international/flotilla-new-ships-tip-freight-rates-shippers-favour-analysts-say",
    "d": "2026-12-30",
    "q": "businesstimes.com.sg",
    "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "BÖRSE ONLINE : Börsennachrichten & Aktienanalysen",
+   "u": "https://www.boerse-online.de/dpa-afx/irw-news-miningscout-super-rigi-argentinien-zuendet-den-naechsten-bergbau-turbo-575583.html",
+   "d": "2026-12-30",
+   "q": "boerse-online.de",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -156,6 +172,14 @@
    "c": "as"
   },
   {
+   "t": "Milchpreis , Schweinepreis : Warum der Bauernverband 2027 kaum Entspannung sieht",
+   "u": "https://www.agrarheute.com/markt/tiere/milchpreis-schweinepreis-bauernverband-2027-kaum-entspannung-sieht-644798",
+   "d": "2026-12-29",
+   "q": "agrarheute.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low",
    "u": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
    "d": "2026-12-29",
@@ -186,6 +210,14 @@
    "q": "de.euronews.com",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Kommen die Bauern beim « Bio - Boom » stärker ins Spiel ?",
+   "u": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/wirtschaft_nt/article6b31dc1aa11b8fcd3184b2b5/kommen-die-bauern-beim-bio-boom-staerker-ins-spiel.html",
+   "d": "2026-12-28",
+   "q": "welt.de",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Trump kritisiert erneut tiefe Zinsen in der Schweiz",
@@ -236,6 +268,14 @@
    "c": null
   },
   {
+   "t": "Mit Rauch XCheck die Querverteilung schneller prüfen",
+   "u": "https://www.topagrar.com/technik/news/mit-rauch-xcheck-die-querverteilung-schneller-prufen-20032492.html",
+   "d": "2026-12-28",
+   "q": "topagrar.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "What the Healthiest Bread ? Dietitians Reveal No . 1 Pick With Protein and Fiber",
    "u": "https://www.today.com/health/diet-fitness/healthiest-bread-dietitians-pick-protein-fiber-rcna616776",
    "d": "2026-12-28",
@@ -274,6 +314,14 @@
    "q": "spiegel.de",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Klimawandel 2026 : 20 Milliarden Euro Kosten für Deutschland",
+   "u": "https://www.soester-anzeiger.de/wirtschaft/klimawandel-2026-20-milliarden-euro-kosten-fuer-deutschland-zr-94656639.html",
+   "d": "2026-12-28",
+   "q": "soester-anzeiger.de",
+   "type": "rohstoffe",
+   "c": "eu"
   },
   {
    "t": "PNG LNG – From the Highlands to the World",

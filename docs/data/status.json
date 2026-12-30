@@ -1,32 +1,32 @@
 {
  "worldbank": {
   "ok": true,
-  "zeit": "2026-12-29T13:39:36Z",
+  "zeit": "2026-12-30T12:55:37Z",
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 28044,
   "warnungen": []
  },
  "portwatch": {
-  "ok": false,
-  "zeit": "2026-12-27T11:53:05Z",
-  "neu_oder_geaendert": 0,
-  "zeilen_gesamt": 91140,
-  "warnungen": [],
-  "letzter_versuch": "2026-12-29T13:39:42Z",
-  "fehler": "1=1/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## 1=1/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## year >= 2026/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## date >= TIMESTAMP '2026-12-10 00:00:00'/arcgis/Layer0: {'code': 499, 'message': 'Token Required', 'm ## date >= TIMESTAMP '2026-12-10 00:00:00'/ArcGIS/Layer0: {'code': 499, 'message': 'Token Required', 'm ## CSV portwatch.imf.org: Abruf fehlgeschlagen: HTTP Error 403: Forbidden ## CSV www.arcgis.com: Abruf fehlgeschlagen: HTTP Error 403: Forbidden ## Keine Handdatei data/manual/portwatch.csv vorhanden"
+  "ok": true,
+  "zeit": "2026-12-30T12:56:07Z",
+  "neu_oder_geaendert": 588,
+  "zeilen_gesamt": 91728,
+  "warnungen": []
  },
  "gdelt": {
   "ok": true,
-  "zeit": "2026-12-30T11:43:33Z",
-  "neu_oder_geaendert": 22,
-  "zeilen_gesamt": 2646,
+  "zeit": "2026-12-30T13:19:36Z",
+  "neu_oder_geaendert": 10,
+  "zeilen_gesamt": 2656,
   "warnungen": [
+   "logistik/english: HTTP 429",
    "energie/english: HTTP 429",
    "finanz/english: HTTP 429",
+   "politik/english: HTTP 429",
    "rohstoffe/english: HTTP 429",
    "logistik/german: HTTP 429",
-   "politik/german: HTTP 429",
-   "rohstoffe/german: HTTP 429"
+   "finanz/german: HTTP 429",
+   "politik/german: HTTP 429"
   ]
  },
  "rohstoffe": {
@@ -35,7 +35,7 @@
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 6866,
   "warnungen": [],
-  "letzter_versuch": "2026-12-29T13:39:44Z",
+  "letzter_versuch": "2026-12-30T12:56:10Z",
   "fehler": "Keine Preise erhalten. DCOILBRENTEU: Verbindung: The read operation timed out | DCOILWTICO: Verbindung: The read operation timed out | POILDUBUSDM: Verbindung: The read operation timed out | DHHNGSP: Verbindung: The read operation timed out | PNGASEUUSDM: Verbindung: The read operation timed out | PNGASJPUSDM: Verbindung: The read operation timed out | PCOALAUUSDM: Verbindung: The read operation timed out | PWHEAMTUSDM: Verbindung: The read operation timed out | PMAIZMTUSDM: Verbindung: The read operation timed out | PRICENPQUSDM: Verbindung: The read operation timed out | PSOYBUSDM: Verbindung: The read operation timed out | PPOILUSDM: Verbindung: The read operation timed out | PSUGAISAUSDM: Verbindung: The read operation timed out | PCOFFOTMUSDM: Verbindung: The read operation timed out | PCOCOUSDM: Verbindung: The read operation timed out | PBEEFUSDM: Verbindung: The read operation timed out | PCOPPUSDM: Verbindung: The read operation timed out | PALUMUSDM: Verbindung: The read operation timed out | PNICKUSDM: Verbindung: The read operation timed out | PZINCUSDM: Verbindung: The read operation timed out | PTINUSDM: Verbindung: The read operation timed out | PIORECRUSDM: Verbindung: The read operation timed out | PURANUSDM: Verbindung: The read operation timed out"
  }
 }
