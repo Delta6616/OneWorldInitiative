@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T13:22:30Z",
+ "stand": "2026-12-30T19:24:12Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -10,6 +10,14 @@
    "q": "n-tv.de",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Versorgungsengpässe wegen Drohnenattacken sorgen in Russland dafür , dass Putin die Faust um LPG - Exporte schließt",
+   "u": "https://www.focus.de/finanzen/news/versorgungsengpaesse-wegen-drohnenattacken-sorgen-in-russland-dafuer-dass-putin-die-faust-um-lpg-exporte-schliesst_1c14b31b-308d-4d4e-8de2-f5bad54a1593.html",
+   "d": "2026-12-30",
+   "q": "focus.de",
+   "type": "energie",
+   "c": "eu"
   },
   {
    "t": "Argentina Metals Corp .: Super RIGI : Argentinien zündet den nächsten Bergbau - Turbo",
