@@ -1,8 +1,16 @@
 {
- "stand": "2026-12-31T01:00:20Z",
+ "stand": "2026-12-31T07:53:37Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Panama - Kanal : Mulino widerspricht Trump bei Gipfel in Florida",
+   "u": "https://www.wa.de/politik/panama-kanal-mulino-widerspricht-trump-bei-gipfel-in-florida-zr-94658847.html",
+   "d": "2026-12-30",
+   "q": "wa.de",
+   "type": "logistik",
+   "c": "na"
+  },
   {
    "t": "DBV - Marktbericht 2026 / 2027 : Wo Landwirte 2027 auf bessere Preise hoffen können",
    "u": "https://www.topagrar.com/markt/news/preise-an-den-agrarmarkten-ausserst-unbefriedigend-mit-ausnahmen-20032634.html",
@@ -34,6 +42,14 @@
    "q": "n-tv.de",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Präsident fährt Trump bei Treffen plötzlich in die Parade",
+   "u": "https://www.merkur.de/politik/praesident-faehrt-trump-bei-treffen-ploetzlich-in-die-parade-zr-94658757.html",
+   "d": "2026-12-30",
+   "q": "merkur.de",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "Nikki Haley breaks with Trump over his decision to attack Cuba on Monday",
