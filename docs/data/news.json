@@ -1,8 +1,24 @@
 {
- "stand": "2026-12-31T07:53:37Z",
+ "stand": "2026-12-31T13:40:25Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Nord Stream Down , Ukraine Route Dead , Norway Near Its Limits , And Now Europe Bans Russian LNG",
+   "u": "https://www.zerohedge.com/energy/nord-stream-down-ukraine-route-dead-norway-near-its-limits-and-now-europe-bans-russian-lng",
+   "d": "2026-12-31",
+   "q": "zerohedge.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Euro to Dollar Forecast 2027 : Can the Euro Recover to $1 . 15 ?",
+   "u": "https://www.currencynews.co.uk/forecast/20261231-48077_euro-to-dollar-forecast-2027-can-the-euro-recover-to-1-15.html",
+   "d": "2026-12-31",
+   "q": "currencynews.co.uk",
+   "type": "finanz",
+   "c": null
+  },
   {
    "t": "Panama - Kanal : Mulino widerspricht Trump bei Gipfel in Florida",
    "u": "https://www.wa.de/politik/panama-kanal-mulino-widerspricht-trump-bei-gipfel-in-florida-zr-94658847.html",
@@ -17,6 +33,14 @@
    "d": "2026-12-30",
    "q": "topagrar.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Silver outlook for 2027 : Why do analysts expect volatility ?",
+   "u": "https://www.thehindubusinessline.com/markets/gold/silver-outlook-for-2027-why-do-analysts-expect-volatility/article71871896.ece",
+   "d": "2026-12-30",
+   "q": "thehindubusinessline.com",
+   "type": "finanz",
    "c": null
   },
   {
@@ -36,6 +60,22 @@
    "c": null
   },
   {
+   "t": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+   "u": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/",
+   "d": "2026-12-30",
+   "q": "rigzone.com",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Indian equity markets open higher despite weak global cues",
+   "u": "https://www.prokerala.com/news/articles/a1855166.html",
+   "d": "2026-12-30",
+   "q": "prokerala.com",
+   "type": "finanz",
+   "c": "as"
+  },
+  {
    "t": "Stärkster Zuwachs seit 2023 : EZB meldet kräftiges Plus bei Unternehmensdarlehen",
    "u": "https://www.n-tv.de/ticker/EZB-meldet-kraeftiges-Plus-bei-Unternehmensdarlehen-id31689222.html",
    "d": "2026-12-30",
@@ -44,11 +84,35 @@
    "c": null
   },
   {
+   "t": "Gold price falls Rs 1 , 900 to one - month low in Delhi ; silver loses Rs 3 , 000 on firm dollar , US rate hike worries",
+   "u": "https://www.moneycontrol.com/news/business/personal-finance/gold-price-falls-rs-1-900-to-one-month-low-in-delhi-silver-loses-rs-3-000-on-firm-dollar-us-rate-hike-worries-14114086.html",
+   "d": "2026-12-30",
+   "q": "moneycontrol.com",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Präsident fährt Trump bei Treffen plötzlich in die Parade",
    "u": "https://www.merkur.de/politik/praesident-faehrt-trump-bei-treffen-ploetzlich-in-die-parade-zr-94658757.html",
    "d": "2026-12-30",
    "q": "merkur.de",
    "type": "logistik",
+   "c": "na"
+  },
+  {
+   "t": "U . S . natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+   "u": "https://www.hellenicshippingnews.com/u-s-natural-gas-pipeline-exports-to-mexico-hit-record-high-in-3rd-quarter-2026/",
+   "d": "2026-12-30",
+   "q": "hellenicshippingnews.com",
+   "type": "energie",
+   "c": "na"
+  },
+  {
+   "t": "Gold Prices Fall ₹1 , 900 To One - Month Low Of ₹1 , 26 , 900 Per 10 Grams , Silver Drops ₹3 , 000 Amid Firm US Dollar And Fed Rate Hike Worries",
+   "u": "https://www.freepressjournal.in/business/gold-prices-fall-1900-to-one-month-low-of-126900-per-10-grams-silver-drops-3000-amid-firm-us-dollar-and-fed-rate-hike-worries",
+   "d": "2026-12-30",
+   "q": "freepressjournal.in",
+   "type": "finanz",
    "c": "na"
   },
   {
@@ -76,6 +140,14 @@
    "c": "sa"
   },
   {
+   "t": "$2 . 3B Contract Advances US Natural Gas Export Route Through Mexico",
+   "u": "https://www.enr.com/articles/64629-23b-contract-advances-us-natural-gas-export-route-through-mexico",
+   "d": "2026-12-30",
+   "q": "enr.com",
+   "type": "energie",
+   "c": "na"
+  },
+  {
    "t": "Flotilla of new ships to tip freight rates in shipper favour , analysts say",
    "u": "https://www.businesstimes.com.sg/international/flotilla-new-ships-tip-freight-rates-shippers-favour-analysts-say",
    "d": "2026-12-30",
@@ -92,6 +164,14 @@
    "c": null
   },
   {
+   "t": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low  | Peak Oil News and Message Boards",
+   "u": "https://peakoil.com/publicpolicy/europes-russian-lng-ban-arrives-with-gas-storage-at-five-year-low",
+   "d": "2026-12-30",
+   "q": "peakoil.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "Disruption serves no one : Iran President Masoud Pezeshkian calls for regional stability around Hormuz",
    "u": "https://news.webindia123.com/news/Articles/World/20261230/4538478.html",
    "d": "2026-12-30",
@@ -100,12 +180,28 @@
    "c": "as"
   },
   {
+   "t": "Sensex , Nifty open higher amid continued FII inflows ; global rate concerns cap gains",
+   "u": "https://news.webindia123.com/news/Articles/Business/20261230/4538357.html",
+   "d": "2026-12-30",
+   "q": "news.webindia123.com",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Semiconductors , soybeans and Taiwan : inside Trump U - turn on chip exports",
    "u": "https://www.watoday.com.au/technology/semiconductors-soybeans-and-taiwan-inside-trump-s-u-turn-on-chip-exports-20261229-p61p4o.html",
    "d": "2026-12-29",
    "q": "watoday.com.au",
    "type": "politik",
    "c": null
+  },
+  {
+   "t": "Asian contractor wins $2 . 3 billion contract for major FLNG - led development",
+   "u": "https://www.upstreamonline.com/field-development/asian-contractor-wins-2-3-billion-contract-for-major-flng-led-development/2-1-2093851",
+   "d": "2026-12-29",
+   "q": "upstreamonline.com",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Fico trifft Putin im Kreml : Warnung vor Energiekrise",
@@ -154,6 +250,14 @@
    "q": "n-tv.de",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Gold rebounds after a sharp sell - off , but rate hike fears persist : What does this mean for investors heading into 2027 ?",
+   "u": "https://www.livemint.com/money/personal-finance/gold-rebounds-after-a-sharp-sell-off-but-rate-hike-fears-persist-what-does-this-mean-for-investors-heading-into-2027-11798547637061.html",
+   "d": "2026-12-29",
+   "q": "livemint.com",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Milliarden für Moskau – 84 % mehr – Europa lässt bei Putin die Kasse klingeln",
@@ -234,6 +338,14 @@
    "q": "agrarheute.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Hormuz Tensions Keep Brent Above $90 Into Year - End",
+   "u": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+   "d": "2026-12-29",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low",
@@ -444,14 +556,6 @@
    "c": "na"
   },
   {
-   "t": "Gold price prediction 2027 : MCX rate 8 % down in 2026 ! ₹1 lakh or ₹1 . 50 lakh ? Where will it go next year ? Explained",
-   "u": "https://www.livemint.com/market/commodities/gold-price-prediction-2027-mcx-rate-8-down-in-2026-rs-1-lakh-or-rs-1-50-lakh-where-will-it-go-next-year-explained-11798435730941.html",
-   "d": "2026-12-28",
-   "q": "livemint.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
    "t": "Leitzins erhöht - Trump nennt Notenbank Fed „ gefährlichsten Feind",
    "u": "https://www.krone.at/4427007",
    "d": "2026-12-28",
@@ -516,6 +620,14 @@
    "c": "na"
   },
   {
+   "t": "BT Closing Bell : Sensex , Nifty end higher ; key triggers to watch in final week of 2026",
+   "u": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-higher-key-triggers-to-watch-in-final-week-of-2026-575970-2026-12-28",
+   "d": "2026-12-28",
+   "q": "businesstoday.in",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "Russia to redirect LNG supplies away from Europe as EU ban looms",
    "u": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/russia-redirect-lng-supplies-away-europe-eu-ban-looms",
    "d": "2026-12-28",
@@ -578,14 +690,6 @@
    "q": "oilprice.com",
    "type": "energie",
    "c": "af"
-  },
-  {
-   "t": "Vietnam Breaks Ground on $1 . 14 Billion LNG Import Terminal",
-   "u": "https://oilprice.com/Company-News/Vietnam-Breaks-Ground-on-114-Billion-LNG-Import-Terminal.html",
-   "d": "2026-12-28",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": "as"
   },
   {
    "t": "From crisis management to energy security : India oil sector outlook 2027",
