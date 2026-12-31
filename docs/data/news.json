@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T13:40:25Z",
+ "stand": "2026-12-31T16:18:32Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -12,12 +12,44 @@
    "c": "eu"
   },
   {
+   "t": "Wetterau : Trockenheit und Dürre setzen Landwirten zu – Von Hitze und Hoffnung",
+   "u": "https://www.fnp.de/lokales/wetteraukreis/wetterau-trockenheit-und-duerre-setzen-landwirten-zu-von-hitze-und-hoffnung-94659783.html",
+   "d": "2026-12-31",
+   "q": "fnp.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Euro to Dollar Forecast 2027 : Can the Euro Recover to $1 . 15 ?",
    "u": "https://www.currencynews.co.uk/forecast/20261231-48077_euro-to-dollar-forecast-2027-can-the-euro-recover-to-1-15.html",
    "d": "2026-12-31",
    "q": "currencynews.co.uk",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Wenn heute Nacht Wind weht , sieht es schlecht aus für 2027 : Die Bauernregel zu Silvester",
+   "u": "https://www.berliner-zeitung.de:443/article/wenn-heute-nacht-wind-weht-sieht-es-schlecht-aus-fuer-2027-die-bauernregel-zu-silvester-10748482",
+   "d": "2026-12-31",
+   "q": "berliner-zeitung.de:443",
+   "type": "rohstoffe",
+   "c": "na"
+  },
+  {
+   "t": "Rohstoffe 2026 : Europas Erdgas verteuert sich am stärksten",
+   "u": "https://www.berliner-zeitung.de:443/article/rohstoffe-2026-europas-erdgas-verteuert-sich-am-staerksten-10748184",
+   "d": "2026-12-31",
+   "q": "berliner-zeitung.de:443",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Russland : Putin sendet Neujahrsgre an den Papst , Trump und Schröder – und nur einen EU - Regierungschef",
+   "u": "https://www.welt.de/politik/ausland/article6b3558b3a11b8fcd3184f90a/russland-putin-sendet-neujahrsgruesse-an-den-papst-trump-und-schroeder-und-nur-einen-eu-regierungschef.html",
+   "d": "2026-12-30",
+   "q": "welt.de",
+   "type": "energie",
+   "c": "eu"
   },
   {
    "t": "Panama - Kanal : Mulino widerspricht Trump bei Gipfel in Florida",
@@ -92,6 +124,14 @@
    "c": "na"
   },
   {
+   "t": "Most popular rare earth and critical minerals stories of 2026",
+   "u": "https://www.mining.com/rare-earth-critical-minerals-most-popular-stories-2026/",
+   "d": "2026-12-30",
+   "q": "mining.com",
+   "type": "politik",
+   "c": null
+  },
+  {
    "t": "Präsident fährt Trump bei Treffen plötzlich in die Parade",
    "u": "https://www.merkur.de/politik/praesident-faehrt-trump-bei-treffen-ploetzlich-in-die-parade-zr-94658757.html",
    "d": "2026-12-30",
@@ -148,6 +188,14 @@
    "c": "na"
   },
   {
+   "t": "Erhaltungszucht - Seltener Prinz - Alfred - Hirsch im Kölner Zoo geboren",
+   "u": "https://www.deutschlandfunk.de/seltener-prinz-alfred-hirsch-im-koelner-zoo-geboren-110.html",
+   "d": "2026-12-30",
+   "q": "deutschlandfunk.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
    "t": "Flotilla of new ships to tip freight rates in shipper favour , analysts say",
    "u": "https://www.businesstimes.com.sg/international/flotilla-new-ships-tip-freight-rates-shippers-favour-analysts-say",
    "d": "2026-12-30",
@@ -162,6 +210,14 @@
    "q": "boerse-online.de",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Biomarkt wächst in Deutschland weiter – Boom geht an deutschen Höfen vorbei",
+   "u": "https://www.agrarheute.com/markt/tiere/biomarkt-waechst-deutschland-boom-geht-deutschen-hoefen-vorbei-644807",
+   "d": "2026-12-30",
+   "q": "agrarheute.com",
+   "type": "rohstoffe",
+   "c": "eu"
   },
   {
    "t": "Europe Russian LNG Ban Arrives With Gas Storage at Five - Year Low  | Peak Oil News and Message Boards",
@@ -562,6 +618,14 @@
    "q": "krone.at",
    "type": "finanz",
    "c": "na"
+  },
+  {
+   "t": "Trump Refused To Sign AI Chip Export Bill . But Nvidia Blackwell Chip Sales To China Still Face a Ban From Jan . 1 .",
+   "u": "https://www.ibtimes.com/trump-semiconductor-export-controls-nvidia-chips-china-3811334",
+   "d": "2026-12-28",
+   "q": "ibtimes.com",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "US chem tanker freight rates to remain strong while Asia - US container rates should fall , but volatility remains",
