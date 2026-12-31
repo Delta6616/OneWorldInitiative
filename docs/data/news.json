@@ -1,8 +1,32 @@
 {
- "stand": "2026-12-30T19:24:12Z",
+ "stand": "2026-12-31T01:00:20Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "DBV - Marktbericht 2026 / 2027 : Wo Landwirte 2027 auf bessere Preise hoffen können",
+   "u": "https://www.topagrar.com/markt/news/preise-an-den-agrarmarkten-ausserst-unbefriedigend-mit-ausnahmen-20032634.html",
+   "d": "2026-12-30",
+   "q": "topagrar.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Proofing against geopolitical risks",
+   "u": "https://www.thehindu.com/opinion/proofing-against-geopolitical-risks/article71872622.ece",
+   "d": "2026-12-30",
+   "q": "thehindu.com",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Quarks - Vom Korn zur Kruste : Wie gut ist unser täglich Brot ( Infomagazin ): Mittwoch , 30 . 12 ., 21 : 00 , SWR",
+   "u": "https://www.tele.at/tv-programm/sendungen/199242/quarks-vom-korn-zur-kruste-wie-gut-ist-unser-taglich-brot",
+   "d": "2026-12-30",
+   "q": "tele.at",
+   "type": "rohstoffe",
+   "c": null
+  },
   {
    "t": "Stärkster Zuwachs seit 2023 : EZB meldet kräftiges Plus bei Unternehmensdarlehen",
    "u": "https://www.n-tv.de/ticker/EZB-meldet-kraeftiges-Plus-bei-Unternehmensdarlehen-id31689222.html",
@@ -10,6 +34,14 @@
    "q": "n-tv.de",
    "type": "finanz",
    "c": null
+  },
+  {
+   "t": "Nikki Haley breaks with Trump over his decision to attack Cuba on Monday",
+   "u": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
+   "d": "2026-12-30",
+   "q": "foxnews.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Versorgungsengpässe wegen Drohnenattacken sorgen in Russland dafür , dass Putin die Faust um LPG - Exporte schließt",
@@ -1001,134 +1033,6 @@
    "d": "2026-12-26",
    "q": "edmontonsun.com",
    "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Iran - Krieg : Russland profitiert von globaler Energiekrise",
-   "u": "https://www.tz.de/wirtschaft/iran-krieg-russland-profitiert-von-globaler-energiekrise-zr-94654059.html",
-   "d": "2026-12-25",
-   "q": "tz.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Inflation könnte wieder über drei Prozent steigen – was jetzt auf Verbraucher zukommt",
-   "u": "https://www.tz.de/wirtschaft/inflation-koennte-wieder-ueber-drei-prozent-steigen-was-jetzt-auf-verbraucher-zukommt-zr-94652518.html",
-   "d": "2026-12-25",
-   "q": "tz.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Explosion in Serbien : Trump stellt Russland - Spur infrage",
-   "u": "https://www.tz.de/politik/explosion-in-serbien-trump-stellt-russland-spur-infrage-zr-94654081.html",
-   "d": "2026-12-25",
-   "q": "tz.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Schweiz : Bund stoppt Freigabe der Diesel - Pflichtlager",
-   "u": "https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich",
-   "d": "2026-12-25",
-   "q": "srf.ch",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Schweizer Innovationen : Von Mikrobots bis Flugtreibstoff",
-   "u": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
-   "d": "2026-12-25",
-   "q": "srf.ch",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Woodside Ships First LNG From $12 . 5B Project",
-   "u": "https://www.rigzone.com/news/wire/woodside_ships_first_lng_from_125b_project-25-dec-2026-185387-article/",
-   "d": "2026-12-25",
-   "q": "rigzone.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Neue Gesetze , Fristen und Preise : Das ändert sich 2027 für Verbraucher",
-   "u": "https://www.infranken.de/ratgeber/verbraucher/neue-gesetze-2027-deutschlandticket-fluggastrechte-stromsteuer-fuehrerschein-art-6420327",
-   "d": "2026-12-25",
-   "q": "infranken.de",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Fondueöl nach Weihnachten und Silvester entsorgen : So bleibt der Abfluss frei",
-   "u": "https://www.infranken.de/ratgeber/verbraucher/fondueoel-entsorgen-weihnachten-silvester-abfluss-abloagerungen-verstopfungen-restmuell-art-6419546",
-   "d": "2026-12-25",
-   "q": "infranken.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Trump nennt Zeitrahmen für Militäreinsatz - Entscheidung gegen Kuba",
-   "u": "https://www.gmx.ch/magazine/politik/us-politik/trump-nennt-zeitrahmen-militaereinsatz-entscheidung-kuba-43086334",
-   "d": "2026-12-25",
-   "q": "gmx.ch",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Warum Bargeld nicht abgeschafft werden wird",
-   "u": "https://www.gmx.ch/magazine/politik/oekonomisch-tragbar-bargeld-abgeschafft-43061864",
-   "d": "2026-12-25",
-   "q": "gmx.ch",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Macron calls on Iranian president to stop  hostile action against France – Ghanamma . com",
-   "u": "https://www.ghanamma.com/2026/12/25/macron-calls-on-iranian-president-to-stop-hostile-actions-against-france/",
-   "d": "2026-12-25",
-   "q": "ghanamma.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Schröders Friedensappell ohne ein Wort über Russland",
-   "u": "https://web.de/magazine/politik/inland/schroeders-friedensappell-wort-russland-43086538",
-   "d": "2026-12-25",
-   "q": "web.de",
-   "type": "politik",
-   "c": "eu"
-  },
-  {
-   "t": "Regional Commission Fracking Ban in Gas - Rich Pennsylvania County Heading to Court",
-   "u": "https://townhall.com/columnists/bonner-russell-cohen/2026/12/25/regional-commissions-fracking-ban-in-gas-rich-pennsylvania-county-heading-to-court-n2688554",
-   "d": "2026-12-25",
-   "q": "townhall.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "US Debt Secretary : Iran Abbas Pazouki mocks Bessent over oil reserves , questions American  superpower  status",
-   "u": "http://www.zimbabwestar.com/news/279524327/us-debt-secretary-iran-abbas-pazouki-mocks-bessent-over-oil-reserves-questions-american-superpower-status",
-   "d": "2026-12-25",
-   "q": "zimbabwestar.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Iranian , French presidents discuss regional crisis by phone",
-   "u": "http://www.iranherald.com/news/279524435/iranian-french-presidents-discuss-regional-crisis-by-phone",
-   "d": "2026-12-25",
-   "q": "iranherald.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Trump says he will sign the bill tightening advanced AI chips exports",
-   "u": "http://www.beijingbulletin.com/news/279524161/trump-says-he-will-sign-the-bill-tightening-advanced-ai-chips-exports",
-   "d": "2026-12-25",
-   "q": "beijingbulletin.com",
-   "type": "politik",
    "c": "na"
   }
  ]
