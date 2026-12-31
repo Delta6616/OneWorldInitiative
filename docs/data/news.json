@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T16:18:32Z",
+ "stand": "2026-12-31T22:38:05Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -17,6 +17,14 @@
    "d": "2026-12-31",
    "q": "fnp.de",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Oil prices jump more than 5 % as crude heads for biggest annual gain in five years",
+   "u": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+   "d": "2026-12-31",
+   "q": "euronews.com",
+   "type": "finanz",
    "c": null
   },
   {
