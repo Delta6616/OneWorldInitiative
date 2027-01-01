@@ -1,32 +1,29 @@
 {
  "worldbank": {
   "ok": true,
-  "zeit": "2026-12-31T13:14:06Z",
+  "zeit": "2027-01-01T13:45:49Z",
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 28044,
   "warnungen": []
  },
  "portwatch": {
   "ok": true,
-  "zeit": "2026-12-31T13:14:13Z",
+  "zeit": "2027-01-01T13:46:28Z",
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 91728,
   "warnungen": []
  },
  "gdelt": {
   "ok": true,
-  "zeit": "2027-01-01T12:30:50Z",
-  "neu_oder_geaendert": 5,
-  "zeilen_gesamt": 2710,
+  "zeit": "2027-01-01T14:10:02Z",
+  "neu_oder_geaendert": 23,
+  "zeilen_gesamt": 2733,
   "warnungen": [
    "logistik/english: HTTP 429",
-   "energie/english: HTTP 429",
    "finanz/english: HTTP 429",
    "politik/english: HTTP 429",
    "rohstoffe/english: HTTP 429",
    "logistik/german: HTTP 429",
-   "finanz/german: HTTP 429",
-   "politik/german: HTTP 429",
    "rohstoffe/german: HTTP 429"
   ]
  },
@@ -36,7 +33,7 @@
   "neu_oder_geaendert": 0,
   "zeilen_gesamt": 6866,
   "warnungen": [],
-  "letzter_versuch": "2026-12-31T13:14:26Z",
+  "letzter_versuch": "2027-01-01T13:46:37Z",
   "fehler": "Keine Preise erhalten. DCOILBRENTEU: Verbindung: The read operation timed out | DCOILWTICO: Verbindung: The read operation timed out | POILDUBUSDM: Verbindung: The read operation timed out | DHHNGSP: Verbindung: The read operation timed out | PNGASEUUSDM: Verbindung: The read operation timed out | PNGASJPUSDM: Verbindung: The read operation timed out | PCOALAUUSDM: Verbindung: The read operation timed out | PWHEAMTUSDM: Verbindung: The read operation timed out | PMAIZMTUSDM: Verbindung: The read operation timed out | PRICENPQUSDM: Verbindung: The read operation timed out | PSOYBUSDM: Verbindung: The read operation timed out | PPOILUSDM: Verbindung: The read operation timed out | PSUGAISAUSDM: Verbindung: The read operation timed out | PCOFFOTMUSDM: Verbindung: The read operation timed out | PCOCOUSDM: Verbindung: The read operation timed out | PBEEFUSDM: Verbindung: The read operation timed out | PCOPPUSDM: Verbindung: The read operation timed out | PALUMUSDM: Verbindung: The read operation timed out | PNICKUSDM: Verbindung: The read operation timed out | PZINCUSDM: Verbindung: The read operation timed out | PTINUSDM: Verbindung: The read operation timed out | PIORECRUSDM: Verbindung: The read operation timed out | PURANUSDM: Verbindung: The read operation timed out"
  }
 }

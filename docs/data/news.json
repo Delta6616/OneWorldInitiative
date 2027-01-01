@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T12:33:36Z",
+ "stand": "2027-01-01T14:13:43Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -37,11 +37,43 @@
   },
   {
    "t": "Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
-   "u": "https://www.come-on.de/wirtschaft/fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen-zr-94660691.html",
+   "u": "https://www.finanzen.ch/nachrichten/rohstoffe/fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen-1036858199",
    "d": "2027-01-01",
-   "q": "come-on.de",
+   "q": "finanzen.ch",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "EU ends remaining Russian LNG imports as pipeline ban looms",
+   "u": "https://sana.sy/en/economic/2373011/",
+   "d": "2027-01-01",
+   "q": "sana.sy",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Libya Oil Revival Faces a Crisis of Confidence",
+   "u": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+   "d": "2027-01-01",
+   "q": "oilprice.com",
+   "type": "energie",
+   "c": "af"
+  },
+  {
+   "t": "EU Ban on Russian Natural Gas Imports Officially Takes Effect - Jowhar News Leader",
+   "u": "https://jowhar.com/eus-ban-on-russian-natural-gas-imports-officially-takes-effect/",
+   "d": "2027-01-01",
+   "q": "jowhar.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Anleihen vor Comeback : Warum 2027 zum Wendepunkt für Anleger werden könnte",
+   "u": "https://de.euronews.com/2027/01/01/anleihen-vor-comeback-warum-2027-zum-wendepunkt-fur-anleger-werden-konnte",
+   "d": "2027-01-01",
+   "q": "de.euronews.com",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Nord Stream Down , Ukraine Route Dead , Norway Near Its Limits , And Now Europe Bans Russian LNG",
@@ -50,6 +82,22 @@
    "q": "zerohedge.com",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Gold : Dollar - Diktat !",
+   "u": "https://www.stock-world.de/gold-dollar-diktat/",
+   "d": "2026-12-31",
+   "q": "stock-world.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "OPEC Holds Host of Energy Dialogues in December",
+   "u": "https://www.rigzone.com/news/opec_holds_host_of_energy_dialogues_in_december-31-dec-2026-185444-article/",
+   "d": "2026-12-31",
+   "q": "rigzone.com",
+   "type": "energie",
+   "c": "as"
   },
   {
    "t": "Corn under threat as El Niño , high costs bite",
@@ -68,12 +116,28 @@
    "c": null
   },
   {
+   "t": "Turbulenter Börsenjahrgang 2026 : Wall Street verliert zum Jahresende an Schwung",
+   "u": "https://www.n-tv.de/wirtschaft/Wall-Street-verliert-zum-Jahresende-an-Schwung-id31692551.html",
+   "d": "2026-12-31",
+   "q": "n-tv.de",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Wetterau : Trockenheit und Dürre setzen Landwirten zu – Von Hitze und Hoffnung",
    "u": "https://www.fnp.de/lokales/wetteraukreis/wetterau-trockenheit-und-duerre-setzen-landwirten-zu-von-hitze-und-hoffnung-94659783.html",
    "d": "2026-12-31",
    "q": "fnp.de",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Kuba : Es gibt keinen formellen Dialog mit Washington",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70498492-kuba-es-gibt-keinen-formellen-dialog-mit-washington-016.htm",
+   "d": "2026-12-31",
+   "q": "finanznachrichten.de",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Oil prices jump more than 5 % as crude heads for biggest annual gain in five years",
@@ -148,6 +212,14 @@
    "c": "na"
   },
   {
+   "t": "Vizeaußenminister : Kuba : Es gibt keinen formellen Dialog mit Washington",
+   "u": "https://www.volksstimme.de/deutschland-und-welt/politik/kuba-es-gibt-keinen-formellen-dialog-mit-washington-4380484",
+   "d": "2026-12-30",
+   "q": "volksstimme.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "DBV - Marktbericht 2026 / 2027 : Wo Landwirte 2027 auf bessere Preise hoffen können",
    "u": "https://www.topagrar.com/markt/news/preise-an-den-agrarmarkten-ausserst-unbefriedigend-mit-ausnahmen-20032634.html",
    "d": "2026-12-30",
@@ -180,6 +252,14 @@
    "c": null
   },
   {
+   "t": "Börsenjahr 2026 : Ölpreise und KI geben die Richtung vor",
+   "u": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+   "d": "2026-12-30",
+   "q": "tagesschau.de",
+   "type": "finanz",
+   "c": null
+  },
+  {
    "t": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
    "u": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/",
    "d": "2026-12-30",
@@ -194,6 +274,14 @@
    "q": "prokerala.com",
    "type": "finanz",
    "c": "as"
+  },
+  {
+   "t": "EZB : Kreditvergabe an Firmen im Euroraum mit grtem Plus seit 2023",
+   "u": "https://www.onvista.de/news/2026/12-30-ezb-kreditvergabe-an-firmen-im-euroraum-mit-groesstem-plus-seit-2023-0-20-26598317",
+   "d": "2026-12-30",
+   "q": "onvista.de",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Stärkster Zuwachs seit 2023 : EZB meldet kräftiges Plus bei Unternehmensdarlehen",
@@ -260,6 +348,14 @@
    "c": "eu"
   },
   {
+   "t": "US - Börsen lassen deutlich nach - Ölpreis sinkt stark",
+   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70493499-us-boersen-lassen-deutlich-nach-oelpreis-sinkt-stark-003.htm",
+   "d": "2026-12-30",
+   "q": "finanznachrichten.de",
+   "type": "finanz",
+   "c": "na"
+  },
+  {
    "t": "Argentina Metals Corp .: Super RIGI : Argentinien zündet den nächsten Bergbau - Turbo",
    "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70488020-argentina-metals-corp-super-rigi-argentinien-zuendet-den-naechsten-bergbau-turbo-248.htm",
    "d": "2026-12-30",
@@ -297,6 +393,14 @@
    "d": "2026-12-30",
    "q": "boerse-online.de",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Gold : Markt wettet zu 85 % auf höhere Zinsen",
+   "u": "https://www.boerse-express.com/news/articles/gold-markt-wettet-zu-85-auf-hoehere-zinsen-975115",
+   "d": "2026-12-30",
+   "q": "boerse-express.com",
+   "type": "finanz",
    "c": null
   },
   {
@@ -457,6 +561,22 @@
    "d": "2026-12-29",
    "q": "cnbc.com",
    "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Exportverbot für seltene Erden ? Diese 4 Aktien könnten jetzt profitieren",
+   "u": "https://www.boerse-online.de/nachrichten/aktien/exportverbot-fuer-seltene-erden-diese-4-aktien-koennten-jetzt-profitieren-20480737.html",
+   "d": "2026-12-29",
+   "q": "boerse-online.de",
+   "type": "politik",
+   "c": null
+  },
+  {
+   "t": "Silber Preis : Starker Dollar bremst Erholung",
+   "u": "https://www.boerse-express.com/news/articles/silber-preis-starker-dollar-bremst-erholung-975004",
+   "d": "2026-12-29",
+   "q": "boerse-express.com",
+   "type": "finanz",
    "c": null
   },
   {
@@ -850,14 +970,6 @@
    "q": "peakoil.com",
    "type": "energie",
    "c": "eu"
-  },
-  {
-   "t": "Nigeria and Algeria Advance $13 Billion Trans - Saharan Gas Pipeline",
-   "u": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
-   "d": "2026-12-28",
-   "q": "oilprice.com",
-   "type": "energie",
-   "c": "af"
   },
   {
    "t": "From crisis management to energy security : India oil sector outlook 2027",
