@@ -1,8 +1,48 @@
 {
- "stand": "2027-01-01T03:44:25Z",
+ "stand": "2027-01-01T12:33:36Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Russischer Gashahn wird abgeklemmt – Tanker schwimmen ziellos im Meer",
+   "u": "https://www.watson.ch/international/energie/203289058-russischer-gashahn-wird-abgeklemmt-tanker-schwimmen-ziellos-im-meer",
+   "d": "2027-01-01",
+   "q": "watson.ch",
+   "type": "energie",
+   "c": null
+  },
+  {
+   "t": "Verbot in Kraft : EU verbietet Importe von russischem Flüssiggas",
+   "u": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
+   "d": "2027-01-01",
+   "q": "tagesschau.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Energie : Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
+   "u": "https://www.handelsblatt.com/politik/deutschland/energie-fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen/100281325.html",
+   "d": "2027-01-01",
+   "q": "handelsblatt.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "„ Wir werden nicht darunter leiden : Russland will LNG - Lieferungen von Europa abziehen , da ein EU - Verbot droht",
+   "u": "https://www.focus.de/finanzen/news/wir-werden-nicht-darunter-leiden-russland-will-lng-lieferungen-von-europa-abziehen-da-ein-eu-verbot-droht_8f775c04-4b59-455b-84d2-2b8d1faa4795.html",
+   "d": "2027-01-01",
+   "q": "focus.de",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
+   "t": "Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
+   "u": "https://www.come-on.de/wirtschaft/fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen-zr-94660691.html",
+   "d": "2027-01-01",
+   "q": "come-on.de",
+   "type": "energie",
+   "c": "eu"
+  },
   {
    "t": "Nord Stream Down , Ukraine Route Dead , Norway Near Its Limits , And Now Europe Bans Russian LNG",
    "u": "https://www.zerohedge.com/energy/nord-stream-down-ukraine-route-dead-norway-near-its-limits-and-now-europe-bans-russian-lng",
