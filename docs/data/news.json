@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T22:38:05Z",
+ "stand": "2027-01-01T03:44:25Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -10,6 +10,22 @@
    "q": "zerohedge.com",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Corn under threat as El Niño , high costs bite",
+   "u": "https://www.philstar.com/business/2027/01/01/2580235/corn-under-threat-el-nio-high-costs-bite",
+   "d": "2026-12-31",
+   "q": "philstar.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Durum wheat grown in Wairarapa is an award - winning grain",
+   "u": "https://www.nzherald.co.nz/the-country/news/durum-wheat-grown-in-wairarapa-is-an-award-winning-grain/KN63X4HR3ZH3DHZEIGTH5D6N2A/",
+   "d": "2026-12-31",
+   "q": "nzherald.co.nz",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Wetterau : Trockenheit und Dürre setzen Landwirten zu – Von Hitze und Hoffnung",
@@ -50,6 +66,30 @@
    "q": "berliner-zeitung.de:443",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Study : Snake River dam removal would hike costs , crashes , emissions",
+   "u": "https://wallowa.com/2026/12/31/study-snake-river-dam-removal-would-hike-costs-crashes-emissions/",
+   "d": "2026-12-31",
+   "q": "wallowa.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Syria offers interest - free loans to help farmers boost wheat production",
+   "u": "https://sana.sy/en/economic/2372833/",
+   "d": "2026-12-31",
+   "q": "sana.sy",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
+   "t": "Syria launches interest - free wheat loans , lifts farm machinery import duties",
+   "u": "http://www.bignewsnetwork.com/news/279535828/syria-launches-interest-free-wheat-loans-lifts-farm-machinery-import-duties",
+   "d": "2026-12-31",
+   "q": "bignewsnetwork.com",
+   "type": "rohstoffe",
+   "c": "as"
   },
   {
    "t": "Russland : Putin sendet Neujahrsgre an den Papst , Trump und Schröder – und nur einen EU - Regierungschef",
@@ -442,6 +482,22 @@
    "q": "de.euronews.com",
    "type": "finanz",
    "c": "eu"
+  },
+  {
+   "t": "Nigeria : The Wheat We Import , the Industry We Must Build",
+   "u": "https://allafrica.com/stories/202612290471.html",
+   "d": "2026-12-29",
+   "q": "allafrica.com",
+   "type": "rohstoffe",
+   "c": "af"
+  },
+  {
+   "t": "Critical Metals Jumps 17 % as Trump Lets a China Chip Ban Become Law and Rare - Earth Fears Rise . The Stock Is Still Down 41 % This Year",
+   "u": "https://247wallst.com/investing/2026/12/29/critical-metals-jumps-17-as-trump-lets-a-china-chip-ban-become-law-and-rare-earth-fears-rise-the-stock-is-still-down-41-this-year/",
+   "d": "2026-12-29",
+   "q": "247wallst.com",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Kommen die Bauern beim « Bio - Boom » stärker ins Spiel ?",
@@ -1154,78 +1210,6 @@
    "q": "idahopress.com",
    "type": "logistik",
    "c": null
-  },
-  {
-   "t": "Putins Wirtschaft unter Druck : Russlands Stahlgigant in Not",
-   "u": "https://www.wa.de/wirtschaft/putin-russland-wirtschaft-industriekrise-stahlkonzern-tmk-schulden-zr-94654786.html",
-   "d": "2026-12-26",
-   "q": "wa.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Russlands Elite wagt bei Putin - Treffen den Aufstand",
-   "u": "https://www.wa.de/wirtschaft/kreml-treffen-oligarchen-rechnen-mit-zwei-weiteren-kriegsjahren-zr-94654778.html",
-   "d": "2026-12-26",
-   "q": "wa.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Tages - und Festgeld in Deutschland : Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
-   "u": "https://www.schwarzwaelder-bote.de/wirtschaft/tages-und-festgeld-in-deutschland-steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer-79895453.html",
-   "d": "2026-12-26",
-   "q": "schwarzwaelder-bote.de",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Silvester - Klassiker bei Lidl : Raclette schon ab 8 , 99 Euro bestellen",
-   "u": "https://www.ksta.de:443/shoppingwelt/raclette-grill-silvester-klassiker-bei-lidl-bestellen-drei-silvercrest-raclette-geraete-kompakter-mini-grill-bis-fondue-kombi-im-check-2-1446943",
-   "d": "2026-12-26",
-   "q": "ksta.de:443",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Was geschah am 27 . Dezember ?",
-   "u": "https://www.infranken.de/deutschland/kalenderblatt/was-geschah-am-27-dezember-art-6421126",
-   "d": "2026-12-26",
-   "q": "infranken.de",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "Funky Taurus Media - Music Photo Agency & Products",
-   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=3&XTCsid=digdmu0nts5q027j95vqi14rc4",
-   "d": "2026-12-26",
-   "q": "funkytaurusmedia.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Funky Taurus Media - Music Photo Agency & Products - Liefer - und Versandkosten",
-   "u": "https://www.funkytaurusmedia.com/shop_content.php?coID=1&XTCsid=digdmu0nts5q027j95vqi14rc4",
-   "d": "2026-12-26",
-   "q": "funkytaurusmedia.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Copper One Resources stellt Jahresrückblick für 2026 bereit und beschreibt die Explorationsstrategie 2027 für sein Portfolio an Kupferprojekten in Nordamerika",
-   "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70469824-copper-one-resources-stellt-jahresrueckblick-fuer-2026-bereit-und-beschreibt-die-explorationsstrategie-2027-fuer-sein-portfolio-an-kupferprojekten-in-nor-248.htm",
-   "d": "2026-12-26",
-   "q": "finanznachrichten.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "EDITORIAL : Oil and gas key to Canada prosperity",
-   "u": "https://edmontonsun.com/opinion/editorials/oil-gas-key-to-prosperity-canada-carney/",
-   "d": "2026-12-26",
-   "q": "edmontonsun.com",
-   "type": "energie",
-   "c": "na"
   }
  ]
 }
