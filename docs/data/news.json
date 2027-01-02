@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02T12:49:24Z",
+ "stand": "2027-01-02T16:09:23Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -17,6 +17,22 @@
    "d": "2027-01-02",
    "q": "thehindu.com",
    "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Iran - Angriff durch united states & Israel : Warum greift Donald Trump gerade jetzt an ?",
+   "u": "https://www.t-online.de/nachrichten/ausland/krisen/id_101599776/iran-angriff-durch-usa-israel-warum-greift-donald-trump-gerade-jetzt-an-.html",
+   "d": "2027-01-02",
+   "q": "t-online.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
+   "t": "Trumps Eskalation im Iran - Krieg : Warum gerade jetzt ?",
+   "u": "https://www.sn.at/politik/weltpolitik/trumps-eskalation-im-iran-krieg-warum-gerade-jetzt-art-692087",
+   "d": "2027-01-02",
+   "q": "sn.at",
+   "type": "logistik",
    "c": null
   },
   {
@@ -60,6 +76,14 @@
    "c": null
   },
   {
+   "t": "Trump prüft Iran - Schlag : Mögliche Angriffe treiben den Ölpreis",
+   "u": "https://www.wa.de/politik/trump-prueft-iran-schlag-moegliche-angriffe-treiben-den-oelpreis-zr-94661054.html",
+   "d": "2027-01-01",
+   "q": "wa.de",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "EU ban on Russian LNG imports comes into effect",
    "u": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece",
    "d": "2027-01-01",
@@ -98,6 +122,14 @@
    "q": "news.de",
    "type": "logistik",
    "c": "na"
+  },
+  {
+   "t": "Wie Delfine im Roten Meer an „ Flipper  erinnern",
+   "u": "https://www.mopo.de/hamburg/geschichten-vom-meer/wie-flipper-zurueck-in-mein-leben-kam/5160360",
+   "d": "2027-01-01",
+   "q": "mopo.de",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "Öko - Test prüft Aufbackbrötchen : Ewigkeitschemikalien in allen Proben",
@@ -340,6 +372,14 @@
    "c": null
   },
   {
+   "t": "EU - Kommissar Brunner : Jagd auf Drogenbosse über Grenzen hinweg",
+   "u": "https://www.bild.de/politik/ausland-und-internationales/eu-kommissar-brunner-jagd-auf-drogenbosse-ueber-grenzen-hinweg-6b36202a5a25007e0a372719",
+   "d": "2026-12-31",
+   "q": "bild.de",
+   "type": "logistik",
+   "c": "eu"
+  },
+  {
    "t": "Wenn heute Nacht Wind weht , sieht es schlecht aus für 2027 : Die Bauernregel zu Silvester",
    "u": "https://www.berliner-zeitung.de:443/article/wenn-heute-nacht-wind-weht-sieht-es-schlecht-aus-fuer-2027-die-bauernregel-zu-silvester-10748482",
    "d": "2026-12-31",
@@ -537,6 +577,14 @@
    "d": "2026-12-30",
    "q": "hellenicshippingnews.com",
    "type": "energie",
+   "c": "na"
+  },
+  {
+   "t": "Donald Trump : Warum Panama dem US - Präsidenten öffentlich die Stirn bietet",
+   "u": "https://www.harzkurier.de/politik/article414059865/trump-kassiert-daempfer-jetzt-bieten-ihm-sogar-amerikas-kleine-nachbarn-paroli.html",
+   "d": "2026-12-30",
+   "q": "harzkurier.de",
+   "type": "logistik",
    "c": "na"
   },
   {
