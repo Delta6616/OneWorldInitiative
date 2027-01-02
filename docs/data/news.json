@@ -1,8 +1,16 @@
 {
- "stand": "2027-01-01T20:48:25Z",
+ "stand": "2027-01-02T01:57:32Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
+  {
+   "t": "Japan to support oil imports bypassing Strait of Hormuz under new law – PM",
+   "u": "https://www.trend.az/world/4263454.html",
+   "d": "2027-01-02",
+   "q": "trend.az",
+   "type": "logistik",
+   "c": "as"
+  },
   {
    "t": "Russischer Gashahn wird abgeklemmt – Tanker schwimmen ziellos im Meer",
    "u": "https://www.watson.ch/international/energie/203289058-russischer-gashahn-wird-abgeklemmt-tanker-schwimmen-ziellos-im-meer",
@@ -12,12 +20,28 @@
    "c": null
   },
   {
+   "t": "EU ban on Russian LNG imports comes into effect",
+   "u": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece",
+   "d": "2027-01-01",
+   "q": "thehindu.com",
+   "type": "energie",
+   "c": "eu"
+  },
+  {
    "t": "Verbot in Kraft : EU verbietet Importe von russischem Flüssiggas",
    "u": "https://www.tagesschau.de/ausland/fluessiggas-eu-russland-100.html",
    "d": "2027-01-01",
    "q": "tagesschau.de",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Saudi Arabia intercepts Houthi missile , two drones",
+   "u": "https://www.samaa.tv/2087363193-saudi-arabia-intercepts-cruise-missile-two-drones-explosive-boat",
+   "d": "2027-01-01",
+   "q": "samaa.tv",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Energie : Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
@@ -42,6 +66,14 @@
    "q": "finanzen.ch",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "China and Russia push into the Arctic : melting ice opens a new sea route for Ocean giants that could reshape global trade",
+   "u": "https://www.cronista.com/en/today/china-and-russia-push-into-the-arctic-melting-ice-opens-a-new-sea-route-for-ocean-giants-that-could-reshape-global-trade/",
+   "d": "2027-01-01",
+   "q": "cronista.com",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "EU ends remaining Russian LNG imports as pipeline ban looms",
@@ -124,6 +156,22 @@
    "c": "na"
   },
   {
+   "t": "Hormuz shipping traffic remains 81 percent below pre - war levels",
+   "u": "https://www.hurriyetdailynews.com/hormuz-shipping-traffic-remains-81-percent-below-pre-war-levels-231253",
+   "d": "2026-12-31",
+   "q": "hurriyetdailynews.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
+   "t": "Japanische Taigei - U - Boote nutzen Lithium - Ionen - Batterien statt Stirling - Antrieb : Sie sollen längere Tauchfahrten und schnelleres Laden ermöglichen",
+   "u": "https://www.focus.de/politik/ausland/japanische-taigei-u-boote-nutzen-lithium-ionen-batterien-statt-stirling-antrieb-sie-sollen-laengere-tauchfahrten-und-schnelleres-laden-ermoeglichen_818b73d0-c81b-4fa5-8d32-769ce5303f3a.html",
+   "d": "2026-12-31",
+   "q": "focus.de",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
    "t": "Wetterau : Trockenheit und Dürre setzen Landwirten zu – Von Hitze und Hoffnung",
    "u": "https://www.fnp.de/lokales/wetteraukreis/wetterau-trockenheit-und-duerre-setzen-landwirten-zu-von-hitze-und-hoffnung-94659783.html",
    "d": "2026-12-31",
@@ -172,12 +220,28 @@
    "c": "eu"
   },
   {
+   "t": "The Houthis Are Turning Saudi Arabia Ports Into Weapons of Economic Pressure ; Israel Is Next",
+   "u": "https://www.algemeiner.com/2026/12/31/houthis-turning-saudi-arabias-ports-weapons-economic-pressure-israel-next/",
+   "d": "2026-12-31",
+   "q": "algemeiner.com",
+   "type": "logistik",
+   "c": "as"
+  },
+  {
    "t": "Study : Snake River dam removal would hike costs , crashes , emissions",
    "u": "https://wallowa.com/2026/12/31/study-snake-river-dam-removal-would-hike-costs-crashes-emissions/",
    "d": "2026-12-31",
    "q": "wallowa.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "At least 22 ships attacked in Strait of Hormuz in December",
+   "u": "https://sana.sy/en/middle-east/2372834/",
+   "d": "2026-12-31",
+   "q": "sana.sy",
+   "type": "logistik",
+   "c": "as"
   },
   {
    "t": "Syria offers interest - free loans to help farmers boost wheat production",
@@ -218,6 +282,14 @@
    "q": "volksstimme.de",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Economic outlook uncertain amid tensions",
+   "u": "https://www.tribuneindia.com/news/comment/economic-outlook-uncertain-amid-tensions/",
+   "d": "2026-12-30",
+   "q": "tribuneindia.com",
+   "type": "logistik",
+   "c": null
   },
   {
    "t": "DBV - Marktbericht 2026 / 2027 : Wo Landwirte 2027 auf bessere Preise hoffen können",
@@ -340,6 +412,14 @@
    "c": "na"
   },
   {
+   "t": "Japans Taigei - U - Boote nutzen Lithium - Ionen - Batterien statt Stirling - Antrieb : Sie sollen längere Tauchfahrten und schnelleres Laden ermöglichen",
+   "u": "https://www.focus.de/politik/ausland/japans-taigei-u-boote-nutzen-lithium-ionen-batterien-statt-stirling-antrieb-sie-sollen-laengere-tauchfahrten-und-schnelleres-laden-ermoeglichen_818b73d0-c81b-4fa5-8d32-769ce5303f3a.html",
+   "d": "2026-12-30",
+   "q": "focus.de",
+   "type": "rohstoffe",
+   "c": "as"
+  },
+  {
    "t": "Versorgungsengpässe wegen Drohnenattacken sorgen in Russland dafür , dass Putin die Faust um LPG - Exporte schließt",
    "u": "https://www.focus.de/finanzen/news/versorgungsengpaesse-wegen-drohnenattacken-sorgen-in-russland-dafuer-dass-putin-die-faust-um-lpg-exporte-schliesst_1c14b31b-308d-4d4e-8de2-f5bad54a1593.html",
    "d": "2026-12-30",
@@ -404,6 +484,14 @@
    "c": null
   },
   {
+   "t": "Houthis of the Caribbean : Could Cuba threaten shipping as the US claims ? | US - Cuba crisis News",
+   "u": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims",
+   "d": "2026-12-30",
+   "q": "aljazeera.com",
+   "type": "logistik",
+   "c": null
+  },
+  {
    "t": "Biomarkt wächst in Deutschland weiter – Boom geht an deutschen Höfen vorbei",
    "u": "https://www.agrarheute.com/markt/tiere/biomarkt-waechst-deutschland-boom-geht-deutschen-hoefen-vorbei-644807",
    "d": "2026-12-30",
@@ -433,6 +521,14 @@
    "d": "2026-12-30",
    "q": "news.webindia123.com",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "10 Things Were Watching in Maritime Heading Into 2027",
+   "u": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/",
+   "d": "2026-12-30",
+   "q": "gcaptain.com",
+   "type": "logistik",
    "c": null
   },
   {
@@ -994,374 +1090,6 @@
    "q": "gulfnews.com",
    "type": "logistik",
    "c": "as"
-  },
-  {
-   "t": "Shocks And Chaos : Beijing Vows To Hit Back At Trump Chip Bill . Here Are 4 Ways It Could , And How It Could Get Really Ugly",
-   "u": "https://www.zerohedge.com/markets/shocks-and-chaos-beijing-vows-hit-back-trumps-chip-bill-here-are-4-ways-it-could-and-how-it",
-   "d": "2026-12-27",
-   "q": "zerohedge.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "Diebe stehlen Kreuze und Figuren von Friedhöfen",
-   "u": "https://www.welt.de/regionales/rheinland-pfalz-saarland/article6b3148ae625fcca3b820e4ca/diebe-stehlen-kreuze-und-figuren-von-friedhoefen.html",
-   "d": "2026-12-27",
-   "q": "welt.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Díaz - Canel : Kuba würde sich bei einem US - Angriff nicht ergeben",
-   "u": "https://www.watson.ch/international/usa/397772915-diaz-canel-kuba-wuerde-sich-bei-einem-us-angriff-nicht-ergeben",
-   "d": "2026-12-27",
-   "q": "watson.ch",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Tankrabatt endet : Lieber noch mal vollmachen - und dann ? | wallstreetONLINE",
-   "u": "https://www.wallstreet-online.de/nachricht/21889584-tankrabatt-endet-lieber-vollmachen-dann",
-   "d": "2026-12-27",
-   "q": "wallstreet-online.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Spannungen united states - Kuba : Kuba schließt Kapitulation vor den united states aus",
-   "u": "https://www.volksstimme.de/deutschland-und-welt/politik/kuba-schliesst-kapitulation-vor-den-usa-aus-4379986",
-   "d": "2026-12-27",
-   "q": "volksstimme.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Wirtschaftsjahr : Teuerung , KI und Firmenpleiten",
-   "u": "https://www.vol.at/wirtschaftsjahr-teuerung-ki-und-firmenpleiten/11701109",
-   "d": "2026-12-27",
-   "q": "vol.at",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Gaspreis 2027 : Warum Erdgas sogar teurer werden könnte",
-   "u": "https://www.topagrar.com/markt/news/warum-gas-2027-teurer-werden-konnte-20032584.html",
-   "d": "2026-12-27",
-   "q": "topagrar.com",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Traktor Führerschein : Wann reicht Klasse T , wann ist der Lkw Führerschein Pflicht ?",
-   "u": "https://www.topagrar.com/betriebsleitung/news/traktor-fuhrerschein-wann-reicht-klasse-t-wann-ist-lkw-pflicht-20032496.html",
-   "d": "2026-12-27",
-   "q": "topagrar.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Trump : Was hat der US - Präsident gegen Kuba ? Ein Grund wurmt ihn enorm",
-   "u": "https://www.thueringer-allgemeine.de/politik/article414037022/was-hat-trump-gegen-kuba-zehn-gruende-warum-er-das-regime-stuerzen-will.html",
-   "d": "2026-12-27",
-   "q": "thueringer-allgemeine.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "CPI ( M ) wants T . N . govt . to cancel Vettri Thiruvizha , says holding festival amid drought is inappropriate",
-   "u": "https://www.thehindu.com/news/national/tamil-nadu/cpim-wants-tn-govt-to-cancel-vettri-thiruvizha-says-holding-festival-amid-drought-is-inappropriate/article71861889.ece",
-   "d": "2026-12-27",
-   "q": "thehindu.com",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Festzuschuesse - beim - Zahnersatz : Wie - sich - die - Gesundheitsreform - auf - Zahnzusatzversicherungen - auswirkt",
-   "u": "https://www.test.de/Festzuschuesse-beim-Zahnersatz-Wie-sich-die-Gesundheitsreform-auf-Zahnzusatzversicherungen-auswirkt-10006211/",
-   "d": "2026-12-27",
-   "q": "test.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Cuba says it will not surrender to US aggression",
-   "u": "https://www.straitstimes.com/world/cuban-president-says-country-will-not-surrender-in-face-of-us-aggression",
-   "d": "2026-12-27",
-   "q": "straitstimes.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Tatort Friedhof : Warum Grabgegenstände fette Beute sind",
-   "u": "https://www.stimme.de/baden-wuerttemberg/nachrichten/tatort-friedhof-warum-grabgegenstaende-fette-beute-sind-art-5250561",
-   "d": "2026-12-27",
-   "q": "stimme.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "Pakistan 2026 energy crisis : Oil shock sends petrol to Rs458 per litre",
-   "u": "https://www.samaa.tv/2087362955-pakistan-s-2026-energy-crisis-oil-shock-sends-petrol-to-rs458-per-litre",
-   "d": "2026-12-27",
-   "q": "samaa.tv",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Rhein im Wandel – Was kommt auf Menschen und Umwelt zu ?",
-   "u": "https://www.rundschau-online.de:443/wirtschaft/rhein-im-wandel-was-kommt-auf-menschen-und-umwelt-zu-1448749",
-   "d": "2026-12-27",
-   "q": "rundschau-online.de:443",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "3 , 5 Prozent Zinsen aufs Tagesgeld : Das Volkswagen - Bank - Angebot im Überblick und , was zu beachten ist",
-   "u": "https://www.rundschau-online.de:443/shoppingwelt/volkswagen-bank-tagesgeld-3-5-prozent-zinsen-fuer-neukunden-26-1415074",
-   "d": "2026-12-27",
-   "q": "rundschau-online.de:443",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "E - Bike - Akku richtig laden & pflegen : 5 Fehler vermeiden",
-   "u": "https://www.rundschau-online.de:443/shoppingwelt/e-bike-akku-richtig-laden-pflegen-lebensdauer-verkuerzen-fehler-vermeiden-40-1369421",
-   "d": "2026-12-27",
-   "q": "rundschau-online.de:443",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "India Oil and Gas Sector 2027 Outlook Focuses on Energy Security",
-   "u": "https://www.rediff.com/business/report/indias-oil-and-gas-sector-2027-outlook-focuses-on-energy-security/20261227.htm",
-   "d": "2026-12-27",
-   "q": "rediff.com",
-   "type": "energie",
-   "c": "as"
-  },
-  {
-   "t": "Over 112 vessels damaged east of Strait of Hormuz after violating Iran regulations : Navy",
-   "u": "https://www.presstv.co.uk/Detail/2026/12/27/784200/mo-than-112-vessels-damaged-east-of-strait-of-hormuz-for-violating-irans-regulations-navy",
-   "d": "2026-12-27",
-   "q": "presstv.co.uk",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Seltene Vögel am Futterhaus : Mit diesen Zutaten locken Sie sie an",
-   "u": "https://www.op-online.de/leben/wohnen/seltene-voegel-am-futterhaus-mit-diesen-zutaten-locken-sie-sie-an-zr-94653815.html",
-   "d": "2026-12-27",
-   "q": "op-online.de",
-   "type": "rohstoffe",
-   "c": "na"
-  },
-  {
-   "t": "LUNR Aerospace gibt die Fertigstellung des Flüssigerdgas - Tanks für „ Anchor 1  bekannt und treibt die Vorbereitungen für den ENGINE - 0 - Test voran • onvista",
-   "u": "https://www.onvista.de/news/2026/12-26-lunr-aerospace-gibt-die-fertigstellung-des-fluessigerdgas-tanks-fuer-anchor-1-bekannt-und-treibt-die-vorbereitungen-fuer-den-engine-0-test-voran-0-37-26597095",
-   "d": "2026-12-27",
-   "q": "onvista.de",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "Baufinanzierung : Experte verrät , wann Banken weniger Zinsen verlangen",
-   "u": "https://www.morgenpost.de/ratgeber-wissen/finanzen/article414012250/baufinanzierung-experte-verraet-wann-banken-weniger-zinsen-verlangen.html",
-   "d": "2026-12-27",
-   "q": "morgenpost.de",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus",
-   "u": "https://www.ksl.com:443/article/51654820/as-trump-considers-military-intervention-the-rocky-us-cuba-relationship-comes-into-focus",
-   "d": "2026-12-27",
-   "q": "ksl.com:443",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Federal Reserve takes its fight against inflation into 2027",
-   "u": "https://www.hurriyetdailynews.com/federal-reserve-takes-its-fight-against-inflation-into-2027-231060",
-   "d": "2026-12-27",
-   "q": "hurriyetdailynews.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "International Business : Investors seek rate signals as volatile year draws to close",
-   "u": "https://www.gdnonline.com:443/Details/1416956/Investors-seek-rate-signals-as-volatile-year-draws-to-close",
-   "d": "2026-12-27",
-   "q": "gdnonline.com:443",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "Kuba schließt Kapitulation vor den united states aus",
-   "u": "https://www.freiepresse.de/nachrichten/welt/kuba-schliesst-kapitulation-vor-den-usa-aus-artikel14533544",
-   "d": "2026-12-27",
-   "q": "freiepresse.de",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Why Micron Stock Could Soar in 2027 | The Motley Fool",
-   "u": "https://www.fool.com/investing/2026/12/27/why-micron-stock-could-soar-in-2027/?source=iedfolrf0000001",
-   "d": "2026-12-27",
-   "q": "fool.com",
-   "type": "politik",
-   "c": null
-  },
-  {
-   "t": "South Africa urges US and Cuba to return to dialogue",
-   "u": "https://www.ewn.co.za/2026/12/27/south-africa-urges-us-and-cuba-to-return-to-dialogue",
-   "d": "2026-12-27",
-   "q": "ewn.co.za",
-   "type": "politik",
-   "c": "af"
-  },
-  {
-   "t": "Putins Öl - Dilemma : Russland muss mehr Kraftstoff importieren",
-   "u": "https://www.come-on.de/wirtschaft/putin-russland-oel-kraftstoffimporte-benzin-diesel-ukraine-krieg-zr-94654941.html",
-   "d": "2026-12-27",
-   "q": "come-on.de",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "Greenback heads for best year since 2022 on Fed rate outlook , renminbi gains",
-   "u": "https://www.businesstimes.com.sg/international/greenback-heads-best-year-2022-fed-rate-outlook-renminbi-gains",
-   "d": "2026-12-27",
-   "q": "businesstimes.com.sg",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-   "u": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
-   "d": "2026-12-27",
-   "q": "businesstimes.com.sg",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Gold : Steuert aufs schwächste Jahr seit 2013 zu",
-   "u": "https://www.boerse-express.com/news/articles/gold-steuert-aufs-schwaechste-jahr-seit-2013-zu-974706",
-   "d": "2026-12-27",
-   "q": "boerse-express.com",
-   "type": "finanz",
-   "c": null
-  },
-  {
-   "t": "2027 milestones coming down the pipe for Canada energy patch",
-   "u": "https://www.bnnbloomberg.ca/investing/commodities/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
-   "d": "2026-12-27",
-   "q": "bnnbloomberg.ca",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Russia unveils 506 new weapons in 2026 as global energy crisis boosts oil revenue",
-   "u": "https://www.bankingnews.gr/diethni/articles/919388/russia-unveils-506-new-weapons-in-2026-as-global-energy-crisis-boosts-oil-revenue%20title=",
-   "d": "2026-12-27",
-   "q": "bankingnews.gr",
-   "type": "energie",
-   "c": "eu"
-  },
-  {
-   "t": "NRW - Landwirte ziehen gemischte Zwischenbilanz",
-   "u": "https://www.azonline.de/nrw/nrw-landwirte-ziehen-gemischte-zwischenbilanz-3772665",
-   "d": "2026-12-27",
-   "q": "azonline.de",
-   "type": "rohstoffe",
-   "c": null
-  },
-  {
-   "t": "AEC warns against proposed UN oil and gas surtax",
-   "u": "https://tradearabia.com:443/News/491542/AEC-warns-against-proposed-UN-oil-and-gas-surtax",
-   "d": "2026-12-27",
-   "q": "tradearabia.com:443",
-   "type": "energie",
-   "c": null
-  },
-  {
-   "t": "The key milestones coming down the pipe in 2027 for Canada energy patch",
-   "u": "https://toronto.citynews.ca/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
-   "d": "2026-12-27",
-   "q": "toronto.citynews.ca",
-   "type": "energie",
-   "c": "na"
-  },
-  {
-   "t": "Mideast seeks way out of turmoil",
-   "u": "https://pmnewsnigeria.com/2026/12/27/mideast-seeks-way-out-of-turmoil/",
-   "d": "2026-12-27",
-   "q": "pmnewsnigeria.com",
-   "type": "logistik",
-   "c": null
-  },
-  {
-   "t": "France Debt , Europe Headache – HotAir",
-   "u": "https://hotair.com/headlines/2026/12/27/frances-debt-europes-headache-n3822243",
-   "d": "2026-12-27",
-   "q": "hotair.com",
-   "type": "finanz",
-   "c": "eu"
-  },
-  {
-   "t": "Saudi - Led Coalition Targets Four More Ships Accused of Supplying Houthis",
-   "u": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
-   "d": "2026-12-27",
-   "q": "gcaptain.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
-   "u": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
-   "d": "2026-12-27",
-   "q": "gcaptain.com",
-   "type": "logistik",
-   "c": "as"
-  },
-  {
-   "t": "U . S . Stock Market : S & P 500 , Nasdaq , Dow Jones set to be driven by key factors on last Monday of 2026 , check Wall Street outlook for January , 2027",
-   "u": "https://economictimes.indiatimes.com/world/business/u-s-stock-market-sp-500-nasdaq-dow-jones-set-to-be-driven-by-key-factors-on-last-monday-of-2026-check-wall-street-outlook-for-january-2027/articleshow/137086486.cms",
-   "d": "2026-12-27",
-   "q": "economictimes.indiatimes.com",
-   "type": "finanz",
-   "c": "na"
-  },
-  {
-   "t": "Hitze in Bolivien , Flut in Paraguay : El Niño trifft Südamerika mit voller Wucht",
-   "u": "https://de.euronews.com/2026/12/27/hitze-bolivien-flut-paraguay-el-nino-sudamerika",
-   "d": "2026-12-27",
-   "q": "de.euronews.com",
-   "type": "rohstoffe",
-   "c": "sa"
-  },
-  {
-   "t": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
-   "u": "http://www.londonmercury.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
-   "d": "2026-12-27",
-   "q": "londonmercury.com",
-   "type": "finanz",
-   "c": "as"
-  },
-  {
-   "t": "Crumbling IRGC leadership is lying : US Treasury Secretary Bessent hits out over claims of oil tankers hitting mines",
-   "u": "http://www.londonmercury.com/news/279524235/crumbling-irgc-leadership-is-lying-us-treasury-secretary-bessent-hits-out-over-claims-of-oil-tankers-hitting-mines",
-   "d": "2026-12-27",
-   "q": "londonmercury.com",
-   "type": "logistik",
-   "c": "na"
-  },
-  {
-   "t": "Eisenkot vows a  firm hand  after violent anti - government protests , and other Mideast news",
-   "u": "http://www.idahopress.com/news/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-mideast-news/article_c6244920-e697-58f8-9158-9480af98931e.html",
-   "d": "2026-12-27",
-   "q": "idahopress.com",
-   "type": "logistik",
-   "c": null
   }
  ]
 }

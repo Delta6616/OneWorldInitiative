@@ -14,20 +14,18 @@
   "warnungen": []
  },
  "gdelt": {
-  "ok": false,
-  "zeit": "2027-01-01T14:10:02Z",
-  "neu_oder_geaendert": 23,
-  "zeilen_gesamt": 2733,
+  "ok": true,
+  "zeit": "2027-01-02T01:54:26Z",
+  "neu_oder_geaendert": 16,
+  "zeilen_gesamt": 2749,
   "warnungen": [
-   "logistik/english: HTTP 429",
    "finanz/english: HTTP 429",
    "politik/english: HTTP 429",
    "rohstoffe/english: HTTP 429",
    "logistik/german: HTTP 429",
-   "rohstoffe/german: HTTP 429"
-  ],
-  "letzter_versuch": "2027-01-01T20:46:22Z",
-  "fehler": "GDELT lieferte keine Artikel. logistik/english: HTTP 429 | energie/english: HTTP 429 | finanz/english: HTTP 429 | politik/english: HTTP 429 | rohstoffe/english: HTTP 429 | logistik/german: HTTP 429 | energie/german: HTTP 429 | finanz/german: HTTP 429 | politik/german: HTTP 429 | rohstoffe/german: HTTP 429"
+   "finanz/german: HTTP 429",
+   "politik/german: HTTP 429"
+  ]
  },
  "rohstoffe": {
   "ok": false,
