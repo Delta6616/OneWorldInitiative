@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02T01:57:32Z",
+ "stand": "2027-01-02T09:01:34Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -10,6 +10,30 @@
    "q": "trend.az",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "What are the mitigation plans for drought - hit States ? | Explained",
+   "u": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece",
+   "d": "2027-01-02",
+   "q": "thehindu.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Why Critical Metals Stock Rocketed 27 % Higher This Week",
+   "u": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?source=iedfolrf0000001",
+   "d": "2027-01-02",
+   "q": "fool.com",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Von KI - Hype , Zinsschritten und neuen Gesichtern",
+   "u": "https://kurier.at/wirtschaft/wirtschaft-jahresausblick-sam-altman-ki-oebb/403216984",
+   "d": "2027-01-02",
+   "q": "kurier.at",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Russischer Gashahn wird abgeklemmt – Tanker schwimmen ziellos im Meer",
@@ -42,6 +66,14 @@
    "q": "samaa.tv",
    "type": "logistik",
    "c": "as"
+  },
+  {
+   "t": "Donald Trump blamiert sich : US - Präsident binnen Sekunden als Lügner bloßgestellt",
+   "u": "https://www.news.de/politik/860308822/donald-trump-blamiert-sich-mit-falscher-aussage-zu-panama-kanal-praesident-jose-raul-mulino-stellt-the-don-als-luegner-bloss/1/",
+   "d": "2027-01-01",
+   "q": "news.de",
+   "type": "logistik",
+   "c": "na"
   },
   {
    "t": "Energie : Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
@@ -186,6 +218,14 @@
    "q": "finanznachrichten.de",
    "type": "politik",
    "c": "na"
+  },
+  {
+   "t": "Tagesgeld Volkswagen Bank : 3 , 5 % Zinsen für Neukunden im Check",
+   "u": "https://www.express.de:443/shoppingwelt/tagesgeld-volkswagen-bank-3-5-prozent-zinsen-neukunden-konditionen-check-sparen-25-1405755",
+   "d": "2026-12-31",
+   "q": "express.de:443",
+   "type": "finanz",
+   "c": null
   },
   {
    "t": "Oil prices jump more than 5 % as crude heads for biggest annual gain in five years",
