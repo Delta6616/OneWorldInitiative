@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02T09:01:34Z",
+ "stand": "2027-01-02T12:49:24Z",
  "quelle": "GDELT Project (gdeltproject.org)",
  "hinweis": "Automatisch gesammelte Schlagzeilen, ungeprüft. Thema und Kontinent werden aus Suchbegriffen und Stichwörtern im Titel abgeleitet und können danebenliegen.",
  "items": [
@@ -26,6 +26,22 @@
    "q": "fool.com",
    "type": "rohstoffe",
    "c": null
+  },
+  {
+   "t": "Lörracher Bürgermeisterin zählt Hitze und Trockenheit zu bedrückendsten Erfahrungen des Jahres 2026",
+   "u": "https://www.badische-zeitung.de/loerracher-buergermeisterin-zaehlt-hitze-und-trockenheit-zu-bedrueckendsten-erfahrungen-des-jahres-2",
+   "d": "2027-01-02",
+   "q": "badische-zeitung.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Donald Trump says he will not sign US export controls bill on chips that will ban China access to US chip ; what will happen if he does not veto the bill by January 8",
+   "u": "https://timesofindia.indiatimes.com/technology/tech-news/donald-trump-says-he-will-not-sign-us-export-controls-bill-on-chips-that-will-ban-chinas-access-to-us-chip-what-will-happen-if-he-does-not-veto-the-bill-by-january-8/articleshow/137239332.cms",
+   "d": "2027-01-02",
+   "q": "timesofindia.indiatimes.com",
+   "type": "politik",
+   "c": "na"
   },
   {
    "t": "Von KI - Hype , Zinsschritten und neuen Gesichtern",
@@ -68,6 +84,14 @@
    "c": "as"
   },
   {
+   "t": "The 7 top power brokers on Capitol Hill that Europe needs to know",
+   "u": "https://www.politico.eu/article/the-7-top-power-brokers-on-capitol-hill-that-europe-needs-to-know/",
+   "d": "2027-01-01",
+   "q": "politico.eu",
+   "type": "politik",
+   "c": "eu"
+  },
+  {
    "t": "Donald Trump blamiert sich : US - Präsident binnen Sekunden als Lügner bloßgestellt",
    "u": "https://www.news.de/politik/860308822/donald-trump-blamiert-sich-mit-falscher-aussage-zu-panama-kanal-praesident-jose-raul-mulino-stellt-the-don-als-luegner-bloss/1/",
    "d": "2027-01-01",
@@ -76,12 +100,36 @@
    "c": "na"
   },
   {
+   "t": "Öko - Test prüft Aufbackbrötchen : Ewigkeitschemikalien in allen Proben",
+   "u": "https://www.infranken.de/ratgeber/verbraucher/aufbackbroetchen-semmeln-rueckruf-oekotest-pfas-ewigkeitschemikalie-art-6422003",
+   "d": "2027-01-01",
+   "q": "infranken.de",
+   "type": "rohstoffe",
+   "c": null
+  },
+  {
+   "t": "Beijing vows  countermeasure after US bans Chinese car sales",
+   "u": "https://www.hurriyetdailynews.com/beijing-vows-countermeasures-after-us-bans-chinese-car-sales-231276",
+   "d": "2027-01-01",
+   "q": "hurriyetdailynews.com",
+   "type": "politik",
+   "c": "as"
+  },
+  {
    "t": "Energie : Flüssigerdgas aus Russland darf nicht mehr in EU kommen",
    "u": "https://www.handelsblatt.com/politik/deutschland/energie-fluessigerdgas-aus-russland-darf-nicht-mehr-in-eu-kommen/100281325.html",
    "d": "2027-01-01",
    "q": "handelsblatt.com",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Silvesterblasen auf Schloss Augustusburg : Wie Anna und August die Politik aufs Korn nehmen",
+   "u": "https://www.freiepresse.de/mittelsachsen/floeha/silvesterblasen-auf-schloss-augustusburg-wie-anna-und-august-die-politik-aufs-korn-nehmen-artikel14538936",
+   "d": "2027-01-01",
+   "q": "freiepresse.de",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "„ Wir werden nicht darunter leiden : Russland will LNG - Lieferungen von Europa abziehen , da ein EU - Verbot droht",
@@ -100,6 +148,14 @@
    "c": "eu"
   },
   {
+   "t": "Clinton warnt vor Trump - Krieg – „ In den nächsten zwei bis vier Wochen",
+   "u": "https://www.derwesten.de/politik/clinton-warnt-trump-kuba-militaer-zwei-bis-vier-wochen-hillary-id302223229.html",
+   "d": "2027-01-01",
+   "q": "derwesten.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "China and Russia push into the Arctic : melting ice opens a new sea route for Ocean giants that could reshape global trade",
    "u": "https://www.cronista.com/en/today/china-and-russia-push-into-the-arctic-melting-ice-opens-a-new-sea-route-for-ocean-giants-that-could-reshape-global-trade/",
    "d": "2027-01-01",
@@ -108,12 +164,36 @@
    "c": null
   },
   {
+   "t": "Democrats to combat tariffs in Congress , but have limited sway over Trump auto rate hikes",
+   "u": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037",
+   "d": "2027-01-01",
+   "q": "cbc.ca",
+   "type": "politik",
+   "c": "na"
+  },
+  {
+   "t": "US - Angriff auf Havanna : Corona und Trump stürzen Kuba in seine schwerste Krise",
+   "u": "https://taz.de/US-Angriff-auf-Havanna/!6242346/",
+   "d": "2027-01-01",
+   "q": "taz.de",
+   "type": "politik",
+   "c": "na"
+  },
+  {
    "t": "EU ends remaining Russian LNG imports as pipeline ban looms",
    "u": "https://sana.sy/en/economic/2373011/",
    "d": "2027-01-01",
    "q": "sana.sy",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Congres chip crackdown is just getting started",
+   "u": "https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/",
+   "d": "2027-01-01",
+   "q": "reason.com",
+   "type": "politik",
+   "c": null
   },
   {
    "t": "Libya Oil Revival Faces a Crisis of Confidence",
@@ -132,6 +212,14 @@
    "c": "eu"
   },
   {
+   "t": "China AI Draft Law Allows Response to Foreign Restrictions",
+   "u": "https://econotimes.com/China-AI-Draft-Law-Allows-Response-to-Foreign-Restrictions-1791325",
+   "d": "2027-01-01",
+   "q": "econotimes.com",
+   "type": "politik",
+   "c": "as"
+  },
+  {
    "t": "Anleihen vor Comeback : Warum 2027 zum Wendepunkt für Anleger werden könnte",
    "u": "https://de.euronews.com/2027/01/01/anleihen-vor-comeback-warum-2027-zum-wendepunkt-fur-anleger-werden-konnte",
    "d": "2027-01-01",
@@ -146,6 +234,14 @@
    "q": "zerohedge.com",
    "type": "energie",
    "c": "eu"
+  },
+  {
+   "t": "Gluten : Wer auf Weizenmehl verzichten sollte – und warum",
+   "u": "https://www.t-online.de/gesundheit/krankheiten-symptome/darmgesundheit/id_92336096/gluten-wer-auf-weizenmehl-verzichten-sollte-und-warum.html",
+   "d": "2026-12-31",
+   "q": "t-online.de",
+   "type": "rohstoffe",
+   "c": null
   },
   {
    "t": "Gold : Dollar - Diktat !",
@@ -369,6 +465,14 @@
    "d": "2026-12-30",
    "q": "tagesschau.de",
    "type": "finanz",
+   "c": null
+  },
+  {
+   "t": "TFA in Nudeln , Brötchen , Mehl : ALLE Weizenprodukte im Öko - Test belastet ! Wie gefährlich ist das ?",
+   "u": "https://www.rtl.de/leben/essen-trinken/tfa-in-nudeln-broetchen-mehl-alle-weizenprodukte-im-oeko-test-belastet-wie-gefaehrlich-ist-das-id31689601.html",
+   "d": "2026-12-30",
+   "q": "rtl.de",
+   "type": "rohstoffe",
    "c": null
   },
   {
@@ -1024,14 +1128,6 @@
    "u": "https://www.diepresse.com/41582594/nach-angriff-auf-kuba-linke-demo-gegen-us-imperialismus-in-wien",
    "d": "2026-12-28",
    "q": "diepresse.com",
-   "type": "politik",
-   "c": "na"
-  },
-  {
-   "t": "Clinton warnt vor Trump - Krieg – „ In den nächsten zwei bis vier Wochen",
-   "u": "https://www.derwesten.de/politik/clinton-warnt-trump-kuba-militaer-zwei-bis-vier-wochen-krieg-id302223229.html",
-   "d": "2026-12-28",
-   "q": "derwesten.de",
    "type": "politik",
    "c": "na"
   },
